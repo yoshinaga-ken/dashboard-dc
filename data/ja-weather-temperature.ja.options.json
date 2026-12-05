@@ -1,0 +1,247 @@
+{
+  "title": "日本の12主要都市の気象データ(🌡️平均気温や☔降水量等)の変化 @1986~(40 Years)",
+  "description": "日本の12主要都市の、気象データ(🌡️平均気温(℃),☔降水量(mm),💨平均風速(m/s),❄️降雪量合計(cm),💧平均湿度(％),☁️平均雲量(10分比),♨️平均蒸気圧(hPa),🔄平均現地気圧(hPa),☀️日照時間(時間),🌨️雪日数(日),⚡雷日数(日),🌫️霧日数(日),気温(℃)等)の時系列の変化の多次元分析",
+  "dataReference": {
+    "過去の気象データ・ダウンロード@気象庁": "https://www.data.jma.go.jp/risk/obsdl"
+  },
+  "common": {
+    "#cntColumn": "select",
+    "cntColumn": [3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "valueUnit": "℃",
+    "stackedChart": {
+      "filterLinkedColumns": [1],
+      "columns": [3, 4, 5],
+      "defaultColumn": 1
+    },
+    "aggregation": {
+      "initial": "avg",
+      "modes": ["avg", "sum", "count"],
+      "labels": {
+        "avg": { "name": "平均気温", "unit": "℃" },
+        "sum": { "name": "合計気温", "unit": "℃" },
+        "count": { "name": "レコード数", "unit": "件" }
+      }
+    }
+  },
+  "data": {
+    "#url": "/dashboard-dc/data/ja-weather-temperature-3.csv",
+    "###url": "/dashboard-dc/data/ja-weather-temperature.csv",
+    "#####url": "https://docs.google.com/spreadsheets/d/{DOCUMENT_ID}/edit?usp=sharing"
+  },
+  "chartDate": {
+    "defaultVisible": 1,
+    "chartType": "line",
+    "options": {
+      "renderArea": 0
+    },
+    "keyLabelFormatDate": "YYYY",
+    "valueLabelType": "minMax",
+    "#scale": "3months",
+    "showStackSelector": 1,
+    "rangeChart": {
+      "type": "scrollbar",
+      "height": 30
+    },
+    "diffCharts": {
+      "cntColumn": [3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+      "chartColumns": [13, 10]
+    },
+    "#focusChart": "chart7"
+  },
+  "chartYear": {
+    "defaultVisible": 1,
+    "showLegend": true,
+    "chartType": "line",
+    "elasticY": "minMax",
+    "keyLabelFormatDate": "[']YY",
+    "showStackSelector": 1
+  },
+  "chartMonth": {
+    "defaultVisible": 1,
+    "#chartType": "line",
+    "showStackSelector": 0
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "defaultVisible": 0,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "name": "🏢都道府県",
+    "showLabelFilter": 1
+  },
+  "chart2": {
+    "name": "🏙️市区町村",
+    "defaultVisible": 0
+  },
+  "chart3": {
+    "name": "☔降水量(mm)",
+    "defaultVisible": 1,
+    "chartType": "bar",
+    "scale": 100,
+    "order": "keyAsc",
+    "aggregation": "count",
+    "#keyLabelTemplate": "${scaleVal}mm",
+    "showStackSelector": 0,
+    "valueUnit": "mm"
+  },
+  "chart4": {
+    "name": "💨平均風速(m/s)",
+    "defaultVisible": 0,
+    "scale": 1,
+    "valueUnit": "m/s"
+  },
+  "chart5": {
+    "name": "🧭最多風向(16方位)",
+    "defaultVisible": 1
+  },
+  "chart6": {
+    "name": "未使用1",
+    "exclude": true
+  },
+  "chart7": {
+    "name": "年月(フォーカス)",
+    "exclude": 1,
+    "defaultVisible": 1,
+    "valueLabelType": "minMax"
+  },
+  "chart8": {
+    "name": "❄️降雪量合計(cm)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "scale": 50,
+    "showLegend": 0,
+    "valueUnit": "cm"
+  },
+  "chart9": {
+    "name": "💧平均湿度(％)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 10,
+    "valueUnit": "%"
+  },
+  "chart10": {
+    "name": "☁️平均雲量(10分比)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 1,
+    "scale": 0.5
+  },
+  "chart11": {
+    "name": "♨️平均蒸気圧(hPa)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}hPa",
+    "valueUnit": "hPa"
+  },
+  "chart12": {
+    "name": "🔄平均現地気圧(hPa)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}hPa",
+    "valueUnit": "hPa"
+  },
+  "chart13": {
+    "name": "☀️日照時間(時間)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 50,
+    "valueUnit": "時間"
+  },
+  "chart14": {
+    "name": "🌨️雪日数(日)",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 5,
+    "valueUnit": "日"
+  },
+  "chart15": {
+    "name": "⚡雷日数(日)",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 5,
+    "valueUnit": "日"
+  },
+  "chart16": {
+    "name": "🌫️霧日数(日)",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "scale": 5,
+    "valueUnit": "日"
+  },
+  "chartMap": {
+    "defaultVisible": 1,
+    "zoomOnSelect": 0,
+    "mapScope": "JP"
+  },
+  "layout": {
+    "height": "110%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "panel": "chart1",
+                "size": 40
+              },
+              {
+                "panel": "map",
+                "size": 60
+              }
+            ],
+            "size": 38
+          },
+          {
+            "column": [
+              {
+                "tabs": ["date", "year"],
+                "active": "date",
+                "size": 75
+              },
+              {
+                "row": [
+                  {
+                    "panel": "month",
+                    "size": 76
+                  },
+                  {
+                    "panel": "season",
+                    "size": 24
+                  }
+                ],
+                "size": 25
+              }
+            ],
+            "size": 62
+          }
+        ],
+        "size": 74
+      },
+      {
+        "row": [
+          {
+            "panel": "chart3",
+            "size": 50
+          },
+          {
+            "panel": "chart5",
+            "size": 50
+          }
+        ],
+        "size": 26
+      }
+    ]
+  }
+}

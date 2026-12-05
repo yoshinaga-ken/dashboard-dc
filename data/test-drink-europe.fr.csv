@@ -1,0 +1,501 @@
+﻿Date,Région,Produit,Genre,Âge,⭐Évaluation,Profession,Inutilisé,🏢Fabricant > 🔖Catégorie,🏢Fabricant,❄️Froid/🔥Chaud,🔖Catégorie,Saison > Profession,Unités vendues
+2025-12-01,Provence-Alpes-Côte d'Azur,Acqua Panna Eau Plate,1,21,4,🛍️Commerce et services,,,Nestlé,❄️Froid,Eau minérale,,28
+2025-12-01,Salzburg,Nespresso Volluto,1,60,5,🧑‍🍳Personne au foyer,,,Nestlé,🔥Chaud,Café,,87
+2025-12-02,Uusimaa,Irn-Bru,2,44,5,🧑‍🎓Étudiant,,,A.G. Barr,❄️Froid,Boissons gazeuses,,116
+2025-12-02,North Rhine-Westphalia,Gerolsteiner Eau Gazeuse,2,53,4,👨‍💼Employé de bureau,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,112
+2025-12-03,South Moravian Region,Vittel Eau Minérale Naturelle,2,23,4,🧑‍💼Travailleur indépendant,,,Nestlé,❄️Froid,Eau minérale,,115
+2025-12-03,Lower Saxony,Pepsi Max,2,67,5,🧓Retraité,,,PepsiCo,❄️Froid,Boissons gazeuses,,65
+2025-12-04,Vienna,Volvic Eau Minérale Naturelle,1,31,4,🧑‍🏫Enseignant,,,Danone,❄️Froid,Eau minérale,,38
+2025-12-04,Veneto,Tropicana Pur Jus Orange,2,58,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Jus de fruits,,123
+2025-12-05,Castilla-La Mancha,Nescafé Dolce Gusto Expresso,1,41,5,👨‍💼Employé de bureau,,,Nestlé,🔥Chaud,Café,,87
+2025-12-05,Campania,Pepsi Max,2,69,4,🧑‍💼Travailleur indépendant,,,PepsiCo,❄️Froid,Boissons gazeuses,,155
+2025-12-05,Balearic Islands,Solán de Cabras,0,36,5,🧑‍🎓Étudiant,,,Mahou San Miguel,❄️Froid,Eau minérale,,43
+2025-12-05,Scotland,Lipton Ice Tea Pêche,2,20,4,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Thé,,161
+2025-12-05,Lazio,Coca-Cola Original,2,40,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,136
+2025-12-06,Region of Murcia,Solán de Cabras,2,31,4,👨‍💼Employé de bureau,,,Mahou San Miguel,❄️Froid,Eau minérale,,79
+2025-12-07,South Holland,Lavazza Qualità Oro,2,53,5,🧑‍⚕️Professionnel de santé,,,Lavazza,🔥Chaud,Café,,178
+2025-12-10,Northern Ireland,Kusmi Tea Anastasia,2,33,5,🧑‍🏫Enseignant,,,Orientis Gourmet,🔥Chaud,Thé,,40
+2025-12-11,Brussels-Capital Region,Nespresso Volluto,1,18,4,🧑‍🎓Étudiant,,,Nestlé,🔥Chaud,Café,,215
+2025-12-11,Centre-Val de Loire,Vittel Eau Minérale Naturelle,1,24,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,119
+2025-12-11,Hesse,Solán de Cabras,1,30,5,💻Ingénieur / Informatique,,,Mahou San Miguel,❄️Froid,Eau minérale,,91
+2025-12-12,Region of Southern Denmark,Monster Energy Vert,2,28,5,💻Ingénieur / Informatique,,,Monster Beverage,❄️Froid,Boissons énergisantes,,115
+2025-12-13,Île-de-France,Fuze Tea Thé Vert Mangue,2,33,5,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Thé,,136
+2025-12-14,Wales,PG Tips Original,2,28,5,👨‍💼Employé de bureau,,,Lipton Teas and Infusions,🔥Chaud,Thé,,55
+2025-12-14,Lesser Poland Voivodeship,Lucozade Energy Orange,2,46,5,👨‍💼Employé de bureau,,,Suntory,❄️Froid,Boissons énergisantes,,136
+2025-12-14,Zürich,Monster Energy Vert,2,23,5,🧑‍💼Travailleur indépendant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,73
+2025-12-15,Capital Region of Denmark,Starbucks Frappuccino Moka,2,47,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Café,,43
+2025-12-15,Masovian Voivodeship,Nestea Thé Glacé Citron,2,39,4,🧓Retraité,,,Nestlé,❄️Froid,Thé,,91
+2025-12-16,Zürich,Red Bull Sans Sucres,2,24,5,👨‍💼Employé de bureau,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,77
+2025-12-17,Aragon,7UP Sans Sucre,1,72,3,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Boissons gazeuses,,39
+2025-12-17,Brittany,Sprite Citron-Citron Vert,2,40,5,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,162
+2025-12-17,Northern Ireland,Nestea Thé Glacé Citron,2,22,5,🧑‍🏫Enseignant,,,Nestlé,❄️Froid,Thé,,51
+2025-12-18,Sicily,NOCCO BCAA Caraïbes,2,36,4,🧑‍💼Travailleur indépendant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,53
+2025-12-20,Canary Islands,Lavazza Qualità Oro,1,35,4,👨‍💼Employé de bureau,,,Lavazza,🔥Chaud,Café,,207
+2025-12-20,Saxony-Anhalt,Fuze Tea Thé Vert Mangue,2,34,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Thé,,120
+2025-12-20,Scotland,Illy Classico Expresso,1,32,5,🛍️Commerce et services,,,Illycaffè,🔥Chaud,Café,,184
+2025-12-21,Moravian-Silesian Region,7UP Sans Sucre,2,43,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,99
+2025-12-22,England,Red Bull Boisson Énergisante,2,18,4,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,63
+2025-12-22,Pomeranian Voivodeship,Red Bull Sans Sucres,2,51,5,🧑‍💼Travailleur indépendant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,128
+2025-12-23,Centre-Val de Loire,Monster Ultra Blanc,2,31,4,🧑‍💼Travailleur indépendant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,91
+2025-12-23,England,Fuze Tea Thé Vert Mangue,2,26,5,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Thé,,100
+2025-12-24,Bern,Acqua Panna Eau Plate,2,51,4,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Eau minérale,,82
+2025-12-26,Saarland,Nespresso Volluto,1,45,4,💻Ingénieur / Informatique,,,Nestlé,🔥Chaud,Café,,202
+2025-12-27,South Holland,Costa Coffee Latte Caramel,1,45,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,🔥Chaud,Café,,100
+2025-12-27,Sardinia,Pepsi Max,1,24,3,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,148
+2025-12-29,Nouvelle-Aquitaine,San Pellegrino Eau Pétillante,2,34,4,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Eau minérale,,155
+2025-12-29,Flanders,NOCCO BCAA Caraïbes,1,16,4,🧑‍🎓Étudiant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,94
+2025-12-29,Saxony-Anhalt,Lipton Ice Tea Pêche,1,57,5,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Thé,,139
+2026-01-02,Sardinia,Vitamin Well Hydrate,1,28,4,🧑‍🏫Enseignant,,,Vitamin Well,❄️Froid,Eau fonctionnelle,,95
+2026-01-02,Grand Est,Fuze Tea Thé Noir Pêche,1,51,4,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Thé,,135
+2026-01-03,Bourgogne-Franche-Comté,Capri-Sun Orange,2,36,5,🧑‍💼Travailleur indépendant,,,Capri Sun Group,❄️Froid,Jus de fruits,,153
+2026-01-04,Lombardy,Illy Classico Expresso,1,31,5,👨‍💼Employé de bureau,,,Illycaffè,🔥Chaud,Café,,156
+2026-01-05,Aargau,Club-Mate Original,1,38,4,🧑‍🎓Étudiant,,,Loscher,❄️Froid,Boissons gazeuses,,30
+2026-01-06,Aragon,Irn-Bru,2,44,4,💻Ingénieur / Informatique,,,A.G. Barr,❄️Froid,Boissons gazeuses,,87
+2026-01-06,Lombardy,Pepsi Max,2,59,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,138
+2026-01-07,Piedmont,Hell Energy Classique,1,45,5,🧑‍🎓Étudiant,,,Hell Energy,❄️Froid,Boissons énergisantes,,51
+2026-01-07,Bourgogne-Franche-Comté,Red Bull Sans Sucres,1,29,4,🧓Retraité,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,68
+2026-01-07,Île-de-France,Starbucks Doubleshot Expresso,2,43,3,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Café,,34
+2026-01-07,North Rhine-Westphalia,Acqua Panna Eau Plate,1,21,5,🏛️Fonctionnaire,,,Nestlé,❄️Froid,Eau minérale,,81
+2026-01-08,Northern Ireland,Nescafé Dolce Gusto Expresso,1,40,5,💻Ingénieur / Informatique,,,Nestlé,🔥Chaud,Café,,69
+2026-01-08,Saarland,Illy Classico Expresso,2,43,5,🧑‍💼Travailleur indépendant,,,Illycaffè,🔥Chaud,Café,,145
+2026-01-08,Community of Madrid,Perrier Eau Pétillante,1,72,4,🧓Retraité,,,Nestlé,❄️Froid,Eau minérale,,72
+2026-01-08,Tuscany,Gerolsteiner Eau Gazeuse,1,65,5,🧓Retraité,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,140
+2026-01-08,Greater Poland Voivodeship,Vittel Eau Minérale Naturelle,2,43,4,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Eau minérale,,67
+2026-01-09,Sicily,Hell Energy Classique,1,21,4,🧑‍⚕️Professionnel de santé,,,Hell Energy,❄️Froid,Boissons énergisantes,,71
+2026-01-09,Sardinia,Solán de Cabras,2,56,5,👨‍💼Employé de bureau,,,Mahou San Miguel,❄️Froid,Eau minérale,,97
+2026-01-13,Hauts-de-France,Kusmi Tea Anastasia,2,44,4,🧑‍⚕️Professionnel de santé,,,Orientis Gourmet,🔥Chaud,Thé,,112
+2026-01-15,Thuringia,Red Bull Boisson Énergisante,2,27,4,🧑‍🍳Personne au foyer,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,152
+2026-01-17,Östergötland County,Schweppes Indian Tonic,1,35,4,👨‍💼Employé de bureau,,,Suntory,❄️Froid,Boissons gazeuses,,77
+2026-01-17,Piedmont,Pepsi Max,1,32,5,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Boissons gazeuses,,71
+2026-01-17,Lesser Poland Voivodeship,Monster Energy Vert,2,35,4,🧑‍🏫Enseignant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,178
+2026-01-21,Emilia-Romagna,Monster Energy Vert,1,18,5,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,124
+2026-01-21,Flanders,Nespresso Volluto,2,43,5,🧑‍🏫Enseignant,,,Nestlé,🔥Chaud,Café,,187
+2026-01-21,Uppsala County,Nespresso Volluto,2,54,5,🧑‍🏫Enseignant,,,Nestlé,🔥Chaud,Café,,207
+2026-01-22,Centre-Val de Loire,Lipton Ice Tea Citron,1,41,4,🧑‍💼Travailleur indépendant,,,PepsiCo,❄️Froid,Thé,,57
+2026-01-22,Scotland,Starbucks Doubleshot Expresso,1,29,5,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Café,,108
+2026-01-24,Schleswig-Holstein,Lipton Ice Tea Citron,1,42,4,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Thé,,52
+2026-01-24,Sicily,Starbucks Frappuccino Moka,1,38,4,🛍️Commerce et services,,,PepsiCo,❄️Froid,Café,,76
+2026-01-25,Campania,Red Bull Sans Sucres,1,17,4,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,124
+2026-01-25,Lazio,Fuze Tea Thé Vert Mangue,0,42,4,🧑‍🏫Enseignant,,,The Coca-Cola Company,❄️Froid,Thé,,68
+2026-01-27,Thuringia,Oasis Tropical,1,77,5,🧓Retraité,,,Suntory,❄️Froid,Jus de fruits,,139
+2026-01-29,Aveiro,Irn-Bru,1,75,3,🧓Retraité,,,A.G. Barr,❄️Froid,Boissons gazeuses,,32
+2026-01-29,Schleswig-Holstein,San Pellegrino Eau Pétillante,1,24,4,🧑‍⚕️Professionnel de santé,,,Nestlé,❄️Froid,Eau minérale,,86
+2026-01-30,Apulia,Kusmi Tea Anastasia,2,28,4,💻Ingénieur / Informatique,,,Orientis Gourmet,🔥Chaud,Thé,,130
+2026-01-30,Lublin Voivodeship,Volvic Eau Minérale Naturelle,1,33,4,🧓Retraité,,,Danone,❄️Froid,Eau minérale,,112
+2026-02-02,Liguria,Twinings Earl Grey,1,35,5,🧑‍⚕️Professionnel de santé,,,Associated British Foods,🔥Chaud,Thé,,91
+2026-02-03,Castile and León,Lucozade Energy Orange,1,16,5,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons énergisantes,,97
+2026-02-03,Lower Silesian Voivodeship,NOCCO BCAA Caraïbes,1,17,5,🧑‍🎓Étudiant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,82
+2026-02-07,Basque Country,Nestea Thé Glacé Citron,1,60,4,🧑‍🍳Personne au foyer,,,Nestlé,❄️Froid,Thé,,32
+2026-02-07,Normandy,Red Bull Sans Sucres,2,25,4,🛍️Commerce et services,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,67
+2026-02-08,Braga,Sprite Citron-Citron Vert,1,36,4,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,86
+2026-02-08,Scotland,Twinings English Breakfast,2,44,5,🧑‍🍳Personne au foyer,,,Associated British Foods,🔥Chaud,Thé,,124
+2026-02-08,Geneva,Kusmi Tea Anastasia,0,51,3,👨‍💼Employé de bureau,,,Orientis Gourmet,❄️Froid,Thé,,30
+2026-02-08,North Holland,Starbucks Doubleshot Expresso,1,23,5,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Café,,81
+2026-02-09,Pomeranian Voivodeship,Lipton Ice Tea Pêche,1,18,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Thé,,105
+2026-02-09,Wallonia,Orangina Original,1,25,4,👨‍💼Employé de bureau,,,Suntory,❄️Froid,Boissons gazeuses,,91
+2026-02-09,Sardinia,Red Bull Boisson Énergisante,1,33,4,🧓Retraité,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,193
+2026-02-10,Rhineland-Palatinate,Perrier Eau Pétillante,2,78,5,🧓Retraité,,,Nestlé,❄️Froid,Eau minérale,,127
+2026-02-11,Lower Silesian Voivodeship,Volvic Eau Minérale Naturelle,1,36,5,🧑‍🎓Étudiant,,,Danone,❄️Froid,Eau minérale,,99
+2026-02-12,Centre-Val de Loire,Capri-Sun Orange,1,23,5,🧑‍🎓Étudiant,,,Capri Sun Group,❄️Froid,Jus de fruits,,68
+2026-02-13,Normandy,Lipton Ice Tea Pêche,2,15,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Thé,,111
+2026-02-13,Berlin,Red Bull Boisson Énergisante,1,24,5,🧑‍💼Travailleur indépendant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,160
+2026-02-14,Schleswig-Holstein,Schweppes Indian Tonic,2,32,5,🧑‍💼Travailleur indépendant,,,Suntory,❄️Froid,Boissons gazeuses,,58
+2026-02-17,Aragon,Monster Ultra Blanc,1,33,5,🛍️Commerce et services,,,Monster Beverage,❄️Froid,Boissons énergisantes,,94
+2026-02-17,Brittany,Lipton Ice Tea Citron,1,71,4,🧑‍🍳Personne au foyer,,,PepsiCo,❄️Froid,Thé,,59
+2026-02-19,Northern Ireland,Oasis Tropical,2,28,5,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Jus de fruits,,58
+2026-02-19,Saxony,Nestea Thé Glacé Citron,0,28,5,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Thé,,74
+2026-02-19,Grand Est,Vittel Eau Minérale Naturelle,2,44,5,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Eau minérale,,36
+2026-02-20,Lower Silesian Voivodeship,Monster Ultra Blanc,1,39,5,🧑‍💼Travailleur indépendant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,187
+2026-02-21,Lower Saxony,Lucozade Energy Orange,2,36,4,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons énergisantes,,60
+2026-02-23,Grand Est,Monster Ultra Blanc,2,29,4,🧑‍🏫Enseignant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,83
+2026-02-23,Catalonia,Red Bull Boisson Énergisante,1,19,4,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,105
+2026-02-23,Saxony,Lucozade Energy Orange,1,22,5,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons énergisantes,,100
+2026-02-24,Campania,Coca-Cola Original,1,53,4,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,150
+2026-02-24,Capital Region of Denmark,Pepsi Max,1,32,4,🧓Retraité,,,PepsiCo,❄️Froid,Boissons gazeuses,,159
+2026-02-25,Lesser Poland Voivodeship,Nestea Thé Glacé Citron,1,48,4,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Thé,,97
+2026-02-27,Saarland,Starbucks Doubleshot Expresso,1,47,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Café,,107
+2026-02-28,Hamburg,Twinings Earl Grey,2,21,5,💻Ingénieur / Informatique,,,Associated British Foods,🔥Chaud,Thé,,93
+2026-02-28,Valencian Community,Red Bull Boisson Énergisante,2,16,5,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,233
+2026-03-03,Pays de la Loire,Lipton Ice Tea Citron,2,31,4,🛍️Commerce et services,,,PepsiCo,❄️Froid,Thé,,58
+2026-03-03,Baden-Württemberg,Starbucks Frappuccino Moka,1,52,5,🧓Retraité,,,PepsiCo,❄️Froid,Café,,134
+2026-03-04,Catalonia,Lavazza Qualità Oro,1,42,5,🛍️Commerce et services,,,Lavazza,🔥Chaud,Café,,90
+2026-03-06,Northern Ireland,Nescafé Dolce Gusto Expresso,2,36,5,👨‍💼Employé de bureau,,,Nestlé,🔥Chaud,Café,,145
+2026-03-07,Northern Ireland,Kusmi Tea Anastasia,2,59,5,👨‍💼Employé de bureau,,,Orientis Gourmet,🔥Chaud,Thé,,70
+2026-03-09,Aveiro,Pepsi Max,2,21,3,🛍️Commerce et services,,,PepsiCo,❄️Froid,Boissons gazeuses,,130
+2026-03-12,North Ostrobothnia,Monster Ultra Blanc,1,23,4,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,148
+2026-03-12,Plzeň Region,Red Bull Sans Sucres,2,19,5,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,201
+2026-03-13,Gelderland,Coca-Cola Original,2,18,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,198
+2026-03-13,Prague,Fuze Tea Thé Noir Pêche,2,37,4,🧓Retraité,,,The Coca-Cola Company,❄️Froid,Thé,,130
+2026-03-14,Flanders,Club-Mate Original,2,48,4,👨‍💼Employé de bureau,,,Loscher,❄️Froid,Boissons gazeuses,,118
+2026-03-14,North Ostrobothnia,Illy Classico Expresso,1,44,4,🧑‍💼Travailleur indépendant,,,Illycaffè,🔥Chaud,Café,,56
+2026-03-16,Overijssel,Perrier Eau Pétillante,2,38,4,🧑‍⚕️Professionnel de santé,,,Nestlé,❄️Froid,Eau minérale,,72
+2026-03-17,Valencian Community,Irn-Bru,2,20,5,👨‍💼Employé de bureau,,,A.G. Barr,❄️Froid,Boissons gazeuses,,98
+2026-03-18,Castilla-La Mancha,Granini Jus d'Orange,2,41,5,🧑‍⚕️Professionnel de santé,,,Eckes-Granini,❄️Froid,Jus de fruits,,73
+2026-03-19,Castile and León,Starbucks Frappuccino Moka,2,24,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Café,,73
+2026-03-19,Lower Austria,Solán de Cabras,2,44,5,🏛️Fonctionnaire,,,Mahou San Miguel,❄️Froid,Eau minérale,,128
+2026-03-19,Lesser Poland Voivodeship,Starbucks Doubleshot Expresso,2,25,5,🛍️Commerce et services,,,PepsiCo,❄️Froid,Café,,169
+2026-03-20,Veneto,Fanta Orange,2,21,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,121
+2026-03-24,England,Fanta Orange,1,44,4,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,108
+2026-03-24,Northern Ireland,PG Tips Original,1,46,5,🛍️Commerce et services,,,Lipton Teas and Infusions,🔥Chaud,Thé,,52
+2026-03-24,Basque Country,Innocent Smoothie Mangue & Passion,1,42,4,🧑‍🍳Personne au foyer,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,139
+2026-03-24,Bavaria,Nestea Thé Glacé Citron,2,77,5,🧓Retraité,,,Nestlé,❄️Froid,Thé,,121
+2026-03-25,Basque Country,Costa Coffee Latte Caramel,1,30,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,🔥Chaud,Café,,114
+2026-03-25,Apulia,Twinings Earl Grey,1,24,4,💻Ingénieur / Informatique,,,Associated British Foods,🔥Chaud,Thé,,102
+2026-03-26,Basque Country,Club-Mate Original,2,18,3,🧑‍🎓Étudiant,,,Loscher,❄️Froid,Boissons gazeuses,,69
+2026-03-27,Scotland,Lipton Ice Tea Citron,1,32,4,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Thé,,147
+2026-03-29,Rhineland-Palatinate,Pepsi Max,1,48,5,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Boissons gazeuses,,219
+2026-04-01,South Holland,Volvic Eau Minérale Naturelle,1,31,3,👨‍💼Employé de bureau,,,Danone,❄️Froid,Eau minérale,,51
+2026-04-01,Bourgogne-Franche-Comté,Coca-Cola Sans Sucres,0,34,4,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,237
+2026-04-01,Provence-Alpes-Côte d'Azur,Starbucks Doubleshot Expresso,2,58,4,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Café,,154
+2026-04-02,Bourgogne-Franche-Comté,Sprite Citron-Citron Vert,1,24,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,133
+2026-04-02,Berlin,Gerolsteiner Eau Gazeuse,2,23,4,🧑‍⚕️Professionnel de santé,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,68
+2026-04-03,Brussels-Capital Region,Lipton Ice Tea Citron,2,22,5,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Thé,,62
+2026-04-05,Hesse,Twinings English Breakfast,1,25,5,🏛️Fonctionnaire,,,Associated British Foods,🔥Chaud,Thé,,40
+2026-04-06,Lower Silesian Voivodeship,Vitamin Well Hydrate,1,32,4,🏛️Fonctionnaire,,,Vitamin Well,❄️Froid,Eau fonctionnelle,,94
+2026-04-06,Sardinia,San Pellegrino Eau Pétillante,2,38,4,🧑‍⚕️Professionnel de santé,,,Nestlé,❄️Froid,Eau minérale,,127
+2026-04-06,Northern Ireland,Coca-Cola Sans Sucres,1,72,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,189
+2026-04-06,Silesian Voivodeship,Gerolsteiner Eau Gazeuse,1,38,5,🧑‍🎓Étudiant,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,121
+2026-04-07,Pays de la Loire,Granini Jus d'Orange,1,50,5,🧑‍💼Travailleur indépendant,,,Eckes-Granini,❄️Froid,Jus de fruits,,117
+2026-04-07,Mecklenburg-Vorpommern,Fuze Tea Thé Noir Pêche,2,49,4,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Thé,,92
+2026-04-08,Tyrol,Oasis Tropical,2,45,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Jus de fruits,,93
+2026-04-09,Occitanie,Lipton Ice Tea Citron,2,57,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Thé,,69
+2026-04-10,Hesse,Red Bull Boisson Énergisante,1,40,5,💻Ingénieur / Informatique,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,138
+2026-04-12,Stockholm County,PG Tips Original,1,14,4,🧑‍🎓Étudiant,,,Lipton Teas and Infusions,🔥Chaud,Thé,,58
+2026-04-13,Masovian Voivodeship,7UP Sans Sucre,0,25,5,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Boissons gazeuses,,52
+2026-04-13,Scotland,Red Bull Sans Sucres,2,54,4,👨‍💼Employé de bureau,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,156
+2026-04-14,Bremen,Red Bull Sans Sucres,2,23,4,👨‍💼Employé de bureau,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,75
+2026-04-15,Lombardy,Vittel Eau Minérale Naturelle,2,50,4,🛍️Commerce et services,,,Nestlé,❄️Froid,Eau minérale,,97
+2026-04-16,Northern Ireland,Coca-Cola Sans Sucres,1,23,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,115
+2026-04-21,Greater Poland Voivodeship,NOCCO BCAA Caraïbes,2,59,4,🧑‍🏫Enseignant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,79
+2026-04-22,Bremen,Fuze Tea Thé Vert Mangue,1,31,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Thé,,92
+2026-04-22,Łódź Voivodeship,Kusmi Tea Anastasia,1,14,5,🧑‍🎓Étudiant,,,Orientis Gourmet,❄️Froid,Thé,,76
+2026-04-22,Île-de-France,Starbucks Doubleshot Expresso,1,57,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Café,,97
+2026-04-23,Overijssel,PG Tips Original,1,65,5,🧓Retraité,,,Lipton Teas and Infusions,🔥Chaud,Thé,,114
+2026-04-23,Scotland,Kusmi Tea Anastasia,2,38,4,🧑‍💼Travailleur indépendant,,,Orientis Gourmet,❄️Froid,Thé,,74
+2026-04-25,Wallonia,Irn-Bru,1,67,5,🧓Retraité,,,A.G. Barr,❄️Froid,Boissons gazeuses,,126
+2026-04-25,Northern Ireland,Costa Coffee Latte Caramel,2,67,5,🧓Retraité,,,The Coca-Cola Company,❄️Froid,Café,,58
+2026-04-26,Provence-Alpes-Côte d'Azur,Starbucks Doubleshot Expresso,2,37,4,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Café,,138
+2026-04-26,Piedmont,Vittel Eau Minérale Naturelle,1,58,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,94
+2026-04-27,Masovian Voivodeship,Granini Jus d'Orange,2,22,4,🧑‍💼Travailleur indépendant,,,Eckes-Granini,❄️Froid,Jus de fruits,,82
+2026-04-27,Rhineland-Palatinate,Innocent Smoothie Mangue & Passion,2,54,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,100
+2026-04-28,North Denmark Region,Orangina Original,2,38,4,👨‍💼Employé de bureau,,,Suntory,❄️Froid,Boissons gazeuses,,93
+2026-04-28,Aveiro,Evian Eau Minérale Naturelle,1,49,4,🏛️Fonctionnaire,,,Danone,❄️Froid,Eau minérale,,95
+2026-04-29,Veneto,Club-Mate Original,1,36,5,💻Ingénieur / Informatique,,,Loscher,❄️Froid,Boissons gazeuses,,105
+2026-04-29,Lesser Poland Voivodeship,Illy Classico Expresso,2,43,5,👨‍💼Employé de bureau,,,Illycaffè,🔥Chaud,Café,,105
+2026-04-29,Baden-Württemberg,Orangina Original,2,28,4,🧑‍💼Travailleur indépendant,,,Suntory,❄️Froid,Boissons gazeuses,,121
+2026-05-01,Calabria,Pepsi Max,1,53,5,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Boissons gazeuses,,98
+2026-05-04,Basque Country,Solán de Cabras,1,72,4,🧓Retraité,,,Mahou San Miguel,❄️Froid,Eau minérale,,107
+2026-05-04,Northern Ireland,Volvic Eau Minérale Naturelle,1,36,5,🧑‍🎓Étudiant,,,Danone,❄️Froid,Eau minérale,,152
+2026-05-04,Provence-Alpes-Côte d'Azur,Starbucks Frappuccino Moka,2,45,4,🏛️Fonctionnaire,,,PepsiCo,❄️Froid,Café,,82
+2026-05-05,Andalusia,Gerolsteiner Eau Gazeuse,2,27,5,🛍️Commerce et services,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,176
+2026-05-07,Hauts-de-France,Schweppes Indian Tonic,2,77,5,🧓Retraité,,,Suntory,❄️Froid,Boissons gazeuses,,158
+2026-05-07,Hesse,PG Tips Original,0,14,5,🧑‍🎓Étudiant,,,Lipton Teas and Infusions,🔥Chaud,Thé,,62
+2026-05-07,North Holland,Monster Ultra Blanc,1,33,5,👨‍💼Employé de bureau,,,Monster Beverage,❄️Froid,Boissons énergisantes,,238
+2026-05-08,Castilla-La Mancha,Fuze Tea Thé Noir Pêche,1,23,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Thé,,113
+2026-05-08,Castilla-La Mancha,Tropicana Pur Jus Orange,2,21,4,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Jus de fruits,,97
+2026-05-10,Berlin,Starbucks Doubleshot Expresso,1,55,4,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Café,,51
+2026-05-10,Bern,Monster Energy Vert,2,20,4,🛍️Commerce et services,,,Monster Beverage,❄️Froid,Boissons énergisantes,,134
+2026-05-10,Galicia,Evian Eau Minérale Naturelle,1,29,5,👨‍💼Employé de bureau,,,Danone,❄️Froid,Eau minérale,,174
+2026-05-11,Lower Austria,7UP Sans Sucre,2,28,4,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Boissons gazeuses,,102
+2026-05-11,Östergötland County,Acqua Panna Eau Plate,1,43,5,🧑‍⚕️Professionnel de santé,,,Nestlé,❄️Froid,Eau minérale,,50
+2026-05-11,Uppsala County,PG Tips Original,2,49,4,👨‍💼Employé de bureau,,,Lipton Teas and Infusions,🔥Chaud,Thé,,55
+2026-05-13,Castilla-La Mancha,Capri-Sun Orange,1,33,5,🛍️Commerce et services,,,Capri Sun Group,❄️Froid,Jus de fruits,,195
+2026-05-13,Bremen,Lavazza Qualità Oro,2,30,5,🧑‍🎓Étudiant,,,Lavazza,🔥Chaud,Café,,181
+2026-05-13,Västra Götaland County,Twinings English Breakfast,1,14,5,🧑‍🎓Étudiant,,,Associated British Foods,🔥Chaud,Thé,,120
+2026-05-15,Region of Southern Denmark,Lipton Ice Tea Pêche,1,20,5,🛍️Commerce et services,,,PepsiCo,❄️Froid,Thé,,94
+2026-05-15,Berlin,Coca-Cola Sans Sucres,2,53,5,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,238
+2026-05-16,Porto,Evian Eau Minérale Naturelle,1,31,4,👨‍💼Employé de bureau,,,Danone,❄️Froid,Eau minérale,,176
+2026-05-17,Lower Silesian Voivodeship,Sprite Citron-Citron Vert,1,40,5,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,94
+2026-05-17,Västra Götaland County,Orangina Original,2,45,5,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons gazeuses,,154
+2026-05-17,Vienna,Oasis Tropical,1,41,5,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Jus de fruits,,120
+2026-05-19,Saxony,Schweppes Indian Tonic,1,38,4,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons gazeuses,,139
+2026-05-19,Bremen,Monster Energy Vert,2,33,4,👨‍💼Employé de bureau,,,Monster Beverage,❄️Froid,Boissons énergisantes,,155
+2026-05-19,Aargau,Red Bull Boisson Énergisante,1,18,5,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,254
+2026-05-19,Scotland,Starbucks Doubleshot Expresso,1,57,3,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Café,,119
+2026-05-19,Calabria,Lavazza Qualità Oro,2,43,4,👨‍💼Employé de bureau,,,Lavazza,🔥Chaud,Café,,141
+2026-05-20,Wallonia,Twinings Earl Grey,2,24,5,🧑‍🎓Étudiant,,,Associated British Foods,🔥Chaud,Thé,,135
+2026-05-21,Bavaria,Tropicana Pur Jus Orange,1,42,4,🧓Retraité,,,PepsiCo,❄️Froid,Jus de fruits,,107
+2026-05-23,Valencian Community,PG Tips Original,2,59,3,🧑‍🏫Enseignant,,,Lipton Teas and Infusions,🔥Chaud,Thé,,93
+2026-05-24,Vienna,Hell Energy Classique,1,19,3,🧑‍🎓Étudiant,,,Hell Energy,❄️Froid,Boissons énergisantes,,105
+2026-05-24,Bremen,Lipton Ice Tea Citron,2,43,4,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Thé,,71
+2026-05-25,North Denmark Region,Gerolsteiner Eau Gazeuse,2,27,5,👨‍💼Employé de bureau,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,133
+2026-05-26,North Ostrobothnia,Monster Ultra Blanc,1,26,5,🧑‍🍳Personne au foyer,,,Monster Beverage,❄️Froid,Boissons énergisantes,,115
+2026-05-27,Hesse,Red Bull Boisson Énergisante,1,17,4,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,244
+2026-05-27,North Denmark Region,Fanta Orange,2,61,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,148
+2026-05-28,England,Costa Coffee Latte Caramel,1,21,5,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,🔥Chaud,Café,,141
+2026-05-28,Bourgogne-Franche-Comté,Monster Energy Vert,2,23,4,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,86
+2026-05-29,Bourgogne-Franche-Comté,Orangina Original,1,45,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons gazeuses,,82
+2026-05-30,Hesse,Lipton Ice Tea Pêche,2,56,5,🛍️Commerce et services,,,PepsiCo,❄️Froid,Thé,,210
+2026-05-31,Pays de la Loire,PG Tips Original,1,76,5,🧓Retraité,,,Lipton Teas and Infusions,🔥Chaud,Thé,,67
+2026-06-01,South Holland,Nestea Thé Glacé Citron,1,47,5,🧑‍💼Travailleur indépendant,,,Nestlé,❄️Froid,Thé,,78
+2026-06-02,Lazio,Lucozade Energy Orange,1,20,3,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons énergisantes,,86
+2026-06-02,Pomeranian Voivodeship,Orangina Original,2,21,4,🛍️Commerce et services,,,Suntory,❄️Froid,Boissons gazeuses,,101
+2026-06-02,Łódź Voivodeship,Fanta Orange,2,50,4,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,114
+2026-06-02,South Moravian Region,Lavazza Qualità Oro,1,46,4,👨‍💼Employé de bureau,,,Lavazza,🔥Chaud,Café,,105
+2026-06-03,Veneto,Lucozade Energy Orange,1,35,5,🛍️Commerce et services,,,Suntory,❄️Froid,Boissons énergisantes,,198
+2026-06-03,Vienna,Coca-Cola Original,1,51,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,261
+2026-06-04,Occitanie,Coca-Cola Original,2,23,5,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,267
+2026-06-04,Hamburg,Vittel Eau Minérale Naturelle,1,33,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,107
+2026-06-05,Northern Ireland,Tropicana Pur Jus Orange,2,43,4,🏛️Fonctionnaire,,,PepsiCo,❄️Froid,Jus de fruits,,149
+2026-06-05,Vaud,Twinings English Breakfast,2,48,4,🧑‍🎓Étudiant,,,Associated British Foods,🔥Chaud,Thé,,55
+2026-06-06,Schleswig-Holstein,PG Tips Original,1,37,4,💻Ingénieur / Informatique,,,Lipton Teas and Infusions,🔥Chaud,Thé,,122
+2026-06-07,Rhineland-Palatinate,Club-Mate Original,2,52,5,🧑‍💼Travailleur indépendant,,,Loscher,❄️Froid,Boissons gazeuses,,162
+2026-06-07,Region of Murcia,Nespresso Volluto,0,36,5,💻Ingénieur / Informatique,,,Nestlé,🔥Chaud,Café,,109
+2026-06-07,Community of Madrid,Lucozade Energy Orange,0,32,4,🧑‍💼Travailleur indépendant,,,Suntory,❄️Froid,Boissons énergisantes,,74
+2026-06-07,Limburg,Hell Energy Classique,1,44,4,🛍️Commerce et services,,,Hell Energy,❄️Froid,Boissons énergisantes,,82
+2026-06-08,Scotland,Acqua Panna Eau Plate,2,37,4,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Eau minérale,,60
+2026-06-09,North Rhine-Westphalia,Lipton Ice Tea Citron,1,53,5,🧓Retraité,,,PepsiCo,❄️Froid,Thé,,111
+2026-06-09,Campania,Red Bull Sans Sucres,1,41,4,👨‍💼Employé de bureau,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,159
+2026-06-10,Northern Ireland,Schweppes Indian Tonic,2,37,4,🧑‍💼Travailleur indépendant,,,Suntory,❄️Froid,Boissons gazeuses,,77
+2026-06-10,Berlin,Illy Classico Expresso,2,48,4,👨‍💼Employé de bureau,,,Illycaffè,🔥Chaud,Café,,121
+2026-06-10,Masovian Voivodeship,San Pellegrino Eau Pétillante,2,31,5,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,123
+2026-06-11,Northern Ireland,Innocent Smoothie Mangue & Passion,2,30,5,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,115
+2026-06-13,Bern,Illy Classico Expresso,2,48,5,👨‍💼Employé de bureau,,,Illycaffè,🔥Chaud,Café,,144
+2026-06-13,Mecklenburg-Vorpommern,Innocent Smoothie Mangue & Passion,1,30,5,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,96
+2026-06-13,Scotland,Monster Ultra Blanc,1,16,5,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,280
+2026-06-14,Southwest Finland,NOCCO BCAA Caraïbes,1,23,4,💻Ingénieur / Informatique,,,Vitamin Well,❄️Froid,Boissons énergisantes,,187
+2026-06-14,Northern Ireland,Twinings Earl Grey,1,42,4,🛍️Commerce et services,,,Associated British Foods,🔥Chaud,Thé,,108
+2026-06-17,Île-de-France,Twinings Earl Grey,1,36,4,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,70
+2026-06-17,Apulia,Nescafé Dolce Gusto Expresso,1,37,5,💻Ingénieur / Informatique,,,Nestlé,🔥Chaud,Café,,187
+2026-06-22,Occitanie,Red Bull Boisson Énergisante,2,27,4,💻Ingénieur / Informatique,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,134
+2026-06-23,Thuringia,Twinings English Breakfast,2,23,5,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,54
+2026-06-24,Castilla-La Mancha,Sprite Citron-Citron Vert,0,36,4,🏛️Fonctionnaire,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,61
+2026-06-24,Lower Saxony,Fuze Tea Thé Vert Mangue,2,14,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Thé,,111
+2026-06-25,Greater Poland Voivodeship,Vittel Eau Minérale Naturelle,1,21,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,90
+2026-06-25,Canary Islands,Innocent Smoothie Mangue & Passion,1,17,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,105
+2026-06-26,North Rhine-Westphalia,Fuze Tea Thé Noir Pêche,1,63,4,🧓Retraité,,,The Coca-Cola Company,❄️Froid,Thé,,189
+2026-06-27,Central Denmark Region,Coca-Cola Sans Sucres,2,26,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,255
+2026-06-27,Rhineland-Palatinate,Nestea Thé Glacé Citron,2,24,4,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Thé,,75
+2026-06-28,Region of Murcia,Coca-Cola Original,2,27,4,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,121
+2026-06-28,Balearic Islands,Oasis Tropical,2,34,4,👨‍💼Employé de bureau,,,Suntory,❄️Froid,Jus de fruits,,116
+2026-06-29,Lombardy,Oasis Tropical,1,46,5,🧑‍⚕️Professionnel de santé,,,Suntory,❄️Froid,Jus de fruits,,63
+2026-06-29,North Rhine-Westphalia,NOCCO BCAA Caraïbes,2,24,5,🧑‍🎓Étudiant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,148
+2026-06-29,Pays de la Loire,Costa Coffee Latte Caramel,2,27,4,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Café,,169
+2026-06-30,Masovian Voivodeship,Twinings English Breakfast,1,42,4,🧑‍⚕️Professionnel de santé,,,Associated British Foods,🔥Chaud,Thé,,88
+2026-06-30,Capital Region of Denmark,Starbucks Doubleshot Expresso,1,23,4,🧑‍🍳Personne au foyer,,,PepsiCo,❄️Froid,Café,,174
+2026-06-30,Hesse,Coca-Cola Sans Sucres,1,24,4,🏛️Fonctionnaire,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,250
+2026-07-01,Pays de la Loire,Hell Energy Classique,1,23,4,💻Ingénieur / Informatique,,,Hell Energy,❄️Froid,Boissons énergisantes,,158
+2026-07-02,Île-de-France,Tropicana Pur Jus Orange,1,64,5,🧓Retraité,,,PepsiCo,❄️Froid,Jus de fruits,,163
+2026-07-02,Prague,Sprite Citron-Citron Vert,2,18,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,210
+2026-07-03,Castile and León,Lavazza Qualità Oro,1,28,5,👨‍💼Employé de bureau,,,Lavazza,🔥Chaud,Café,,132
+2026-07-04,Limburg,Vittel Eau Minérale Naturelle,1,30,5,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Eau minérale,,85
+2026-07-05,Baden-Württemberg,Gerolsteiner Eau Gazeuse,1,35,5,👨‍💼Employé de bureau,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,120
+2026-07-05,England,Acqua Panna Eau Plate,2,14,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,123
+2026-07-07,Saarland,Red Bull Sans Sucres,1,16,5,🛍️Commerce et services,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,180
+2026-07-08,Bourgogne-Franche-Comté,Lavazza Qualità Oro,1,78,5,🧓Retraité,,,Lavazza,🔥Chaud,Café,,170
+2026-07-10,Canary Islands,Schweppes Indian Tonic,1,48,5,🧑‍⚕️Professionnel de santé,,,Suntory,❄️Froid,Boissons gazeuses,,81
+2026-07-11,Castile and León,Fuze Tea Thé Vert Mangue,2,58,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Thé,,100
+2026-07-12,Campania,Twinings Earl Grey,1,42,4,💻Ingénieur / Informatique,,,Associated British Foods,🔥Chaud,Thé,,50
+2026-07-12,Limburg,Starbucks Doubleshot Expresso,1,50,5,🧑‍🏫Enseignant,,,PepsiCo,❄️Froid,Café,,106
+2026-07-12,North Rhine-Westphalia,Acqua Panna Eau Plate,2,38,4,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Eau minérale,,60
+2026-07-12,Central Bohemian Region,Red Bull Sans Sucres,2,21,4,🧓Retraité,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,243
+2026-07-12,South Holland,Lucozade Energy Orange,2,17,4,🛍️Commerce et services,,,Suntory,❄️Froid,Boissons énergisantes,,169
+2026-07-13,Flanders,Capri-Sun Orange,1,61,4,👨‍💼Employé de bureau,,,Capri Sun Group,❄️Froid,Jus de fruits,,154
+2026-07-13,Emilia-Romagna,Lavazza Qualità Oro,1,39,5,🧑‍🎓Étudiant,,,Lavazza,🔥Chaud,Café,,145
+2026-07-13,Greater Poland Voivodeship,Red Bull Sans Sucres,1,21,5,🧑‍🏫Enseignant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,115
+2026-07-13,Lesser Poland Voivodeship,Fanta Orange,2,33,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,219
+2026-07-14,England,Perrier Eau Pétillante,1,56,5,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Eau minérale,,177
+2026-07-14,Wales,Monster Energy Vert,1,31,4,🛍️Commerce et services,,,Monster Beverage,❄️Froid,Boissons énergisantes,,196
+2026-07-17,North Rhine-Westphalia,7UP Sans Sucre,1,18,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,115
+2026-07-17,Centre-Val de Loire,Lucozade Energy Orange,2,17,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons énergisantes,,53
+2026-07-18,North Brabant,Gerolsteiner Eau Gazeuse,1,39,5,🧑‍🎓Étudiant,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,187
+2026-07-18,Nouvelle-Aquitaine,Schweppes Indian Tonic,1,59,5,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons gazeuses,,88
+2026-07-18,Pirkanmaa,Monster Ultra Blanc,2,20,4,🏛️Fonctionnaire,,,Monster Beverage,❄️Froid,Boissons énergisantes,,229
+2026-07-19,Stockholm County,Nespresso Volluto,2,39,4,👨‍💼Employé de bureau,,,Nestlé,🔥Chaud,Café,,83
+2026-07-19,Community of Madrid,Twinings Earl Grey,1,20,4,🧑‍🎓Étudiant,,,Associated British Foods,🔥Chaud,Thé,,132
+2026-07-20,Saarland,Capri-Sun Orange,1,26,4,🛍️Commerce et services,,,Capri Sun Group,❄️Froid,Jus de fruits,,210
+2026-07-21,Wales,Oasis Tropical,1,39,5,🛍️Commerce et services,,,Suntory,❄️Froid,Jus de fruits,,123
+2026-07-22,Wales,Illy Classico Expresso,2,49,4,👨‍💼Employé de bureau,,,Illycaffè,🔥Chaud,Café,,140
+2026-07-22,Vienna,Pepsi Max,0,24,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,226
+2026-07-22,Pays de la Loire,Twinings Earl Grey,2,35,5,💻Ingénieur / Informatique,,,Associated British Foods,🔥Chaud,Thé,,61
+2026-07-24,Grand Est,Evian Eau Minérale Naturelle,2,34,4,🧑‍🎓Étudiant,,,Danone,❄️Froid,Eau minérale,,156
+2026-07-24,North Rhine-Westphalia,Fanta Orange,1,15,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,124
+2026-07-25,Nouvelle-Aquitaine,PG Tips Original,2,25,4,🛍️Commerce et services,,,Lipton Teas and Infusions,🔥Chaud,Thé,,55
+2026-07-26,Sardinia,Tropicana Pur Jus Orange,1,15,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Jus de fruits,,93
+2026-07-27,Wales,7UP Sans Sucre,2,34,4,🧑‍💼Travailleur indépendant,,,PepsiCo,❄️Froid,Boissons gazeuses,,170
+2026-07-28,Geneva,Coca-Cola Sans Sucres,2,23,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,284
+2026-07-28,Sicily,Lipton Ice Tea Citron,2,22,4,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Thé,,163
+2026-07-30,Brandenburg,Coca-Cola Original,1,34,4,🏛️Fonctionnaire,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,239
+2026-07-31,Grand Est,Costa Coffee Latte Caramel,1,57,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Café,,123
+2026-08-01,Sardinia,Schweppes Indian Tonic,1,16,5,🛍️Commerce et services,,,Suntory,❄️Froid,Boissons gazeuses,,189
+2026-08-02,Mecklenburg-Vorpommern,Starbucks Frappuccino Moka,1,41,5,🏛️Fonctionnaire,,,PepsiCo,❄️Froid,Café,,211
+2026-08-05,Hauts-de-France,Innocent Smoothie Mangue & Passion,1,30,5,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,90
+2026-08-06,Auvergne-Rhône-Alpes,Coca-Cola Original,1,27,5,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,306
+2026-08-07,Provence-Alpes-Côte d'Azur,Irn-Bru,1,59,4,👨‍💼Employé de bureau,,,A.G. Barr,❄️Froid,Boissons gazeuses,,67
+2026-08-09,Geneva,Coca-Cola Sans Sucres,2,29,5,🏛️Fonctionnaire,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,297
+2026-08-11,Aargau,Coca-Cola Original,2,41,5,🧑‍🏫Enseignant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,273
+2026-08-11,Scotland,Schweppes Indian Tonic,2,41,4,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons gazeuses,,49
+2026-08-12,Flanders,Lipton Ice Tea Pêche,2,28,4,🧑‍💼Travailleur indépendant,,,PepsiCo,❄️Froid,Thé,,152
+2026-08-13,Apulia,Innocent Smoothie Mangue & Passion,1,43,4,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,134
+2026-08-14,Tuscany,Red Bull Sans Sucres,1,18,4,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,181
+2026-08-14,Apulia,Tropicana Pur Jus Orange,2,15,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Jus de fruits,,68
+2026-08-16,Campania,Perrier Eau Pétillante,1,35,4,🧑‍💼Travailleur indépendant,,,Nestlé,❄️Froid,Eau minérale,,173
+2026-08-17,Västra Götaland County,Illy Classico Expresso,1,41,4,🧑‍💼Travailleur indépendant,,,Illycaffè,🔥Chaud,Café,,119
+2026-08-17,Provence-Alpes-Côte d'Azur,Tropicana Pur Jus Orange,1,53,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Jus de fruits,,159
+2026-08-17,Brittany,Capri-Sun Orange,2,35,4,💻Ingénieur / Informatique,,,Capri Sun Group,❄️Froid,Jus de fruits,,169
+2026-08-18,Hamburg,Sprite Citron-Citron Vert,1,16,5,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,175
+2026-08-18,Piedmont,Capri-Sun Orange,2,32,5,👨‍💼Employé de bureau,,,Capri Sun Group,❄️Froid,Jus de fruits,,147
+2026-08-19,Northern Ireland,Perrier Eau Pétillante,1,37,5,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Eau minérale,,78
+2026-08-19,Rhineland-Palatinate,Solán de Cabras,1,38,5,🧓Retraité,,,Mahou San Miguel,❄️Froid,Eau minérale,,148
+2026-08-20,Community of Madrid,Red Bull Sans Sucres,2,44,5,🧑‍🏫Enseignant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,274
+2026-08-20,Mecklenburg-Vorpommern,Red Bull Boisson Énergisante,1,49,5,🧑‍💼Travailleur indépendant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,231
+2026-08-21,Łódź Voivodeship,Granini Jus d'Orange,2,38,5,👨‍💼Employé de bureau,,,Eckes-Granini,❄️Froid,Jus de fruits,,208
+2026-08-23,Lombardy,Nescafé Dolce Gusto Expresso,1,50,4,🛍️Commerce et services,,,Nestlé,🔥Chaud,Café,,127
+2026-08-25,Aargau,Club-Mate Original,2,58,4,🧑‍💼Travailleur indépendant,,,Loscher,❄️Froid,Boissons gazeuses,,122
+2026-08-25,Emilia-Romagna,Oasis Tropical,1,34,3,🛍️Commerce et services,,,Suntory,❄️Froid,Jus de fruits,,86
+2026-08-27,Lazio,Fuze Tea Thé Vert Mangue,2,21,5,🏛️Fonctionnaire,,,The Coca-Cola Company,❄️Froid,Thé,,222
+2026-08-29,Skåne County,Starbucks Frappuccino Moka,1,15,4,🛍️Commerce et services,,,PepsiCo,❄️Froid,Café,,215
+2026-08-29,England,Nescafé Dolce Gusto Expresso,1,44,5,🧑‍🎓Étudiant,,,Nestlé,🔥Chaud,Café,,92
+2026-08-30,Pomeranian Voivodeship,Coca-Cola Original,2,66,5,🧓Retraité,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,307
+2026-08-31,Lesser Poland Voivodeship,Fanta Orange,1,21,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,199
+2026-08-31,Overijssel,Perrier Eau Pétillante,2,67,3,🧓Retraité,,,Nestlé,❄️Froid,Eau minérale,,205
+2026-09-01,England,Starbucks Doubleshot Expresso,2,54,4,🛍️Commerce et services,,,PepsiCo,❄️Froid,Café,,146
+2026-09-02,Lower Silesian Voivodeship,Vitamin Well Hydrate,2,54,5,💻Ingénieur / Informatique,,,Vitamin Well,❄️Froid,Eau fonctionnelle,,82
+2026-09-02,Gelderland,7UP Sans Sucre,2,49,3,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Boissons gazeuses,,102
+2026-09-03,Hamburg,Coca-Cola Sans Sucres,1,43,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,223
+2026-09-04,Bourgogne-Franche-Comté,Lucozade Energy Orange,1,18,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons énergisantes,,40
+2026-09-05,Calabria,San Pellegrino Eau Pétillante,1,53,5,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Eau minérale,,186
+2026-09-05,Lower Saxony,Twinings English Breakfast,2,54,4,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,67
+2026-09-06,Normandy,Vittel Eau Minérale Naturelle,1,48,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,123
+2026-09-08,Lower Saxony,Gerolsteiner Eau Gazeuse,1,27,5,💻Ingénieur / Informatique,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,66
+2026-09-08,Brittany,Lavazza Qualità Oro,2,24,5,🧑‍💼Travailleur indépendant,,,Lavazza,🔥Chaud,Café,,105
+2026-09-09,Wales,Orangina Original,0,50,4,🧑‍🏫Enseignant,,,Suntory,❄️Froid,Boissons gazeuses,,113
+2026-09-09,Mecklenburg-Vorpommern,Pepsi Max,2,31,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,199
+2026-09-09,Castile and León,Sprite Citron-Citron Vert,2,26,4,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,171
+2026-09-10,Bremen,Lipton Ice Tea Pêche,2,44,4,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Thé,,134
+2026-09-10,Vienna,Capri-Sun Orange,2,50,4,🧑‍🎓Étudiant,,,Capri Sun Group,❄️Froid,Jus de fruits,,176
+2026-09-10,North Rhine-Westphalia,Monster Ultra Blanc,1,20,5,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,76
+2026-09-10,Catalonia,Oasis Tropical,2,45,4,🛍️Commerce et services,,,Suntory,❄️Froid,Jus de fruits,,130
+2026-09-10,Gelderland,Capri-Sun Orange,2,32,4,🛍️Commerce et services,,,Capri Sun Group,❄️Froid,Jus de fruits,,86
+2026-09-11,Canary Islands,Lucozade Energy Orange,1,24,5,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons énergisantes,,156
+2026-09-11,Berlin,Nescafé Dolce Gusto Expresso,2,42,5,💻Ingénieur / Informatique,,,Nestlé,🔥Chaud,Café,,187
+2026-09-12,Upper Austria,Coca-Cola Sans Sucres,1,37,4,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,83
+2026-09-12,South Moravian Region,Lavazza Qualità Oro,1,48,5,🧑‍🏫Enseignant,,,Lavazza,🔥Chaud,Café,,187
+2026-09-12,Apulia,Gerolsteiner Eau Gazeuse,2,76,4,🧓Retraité,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,151
+2026-09-13,Northern Ireland,Lipton Ice Tea Citron,2,38,5,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Thé,,60
+2026-09-13,Plzeň Region,Schweppes Indian Tonic,2,20,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons gazeuses,,107
+2026-09-14,Wales,Kusmi Tea Anastasia,1,21,5,🏛️Fonctionnaire,,,Orientis Gourmet,❄️Froid,Thé,,80
+2026-09-15,Berlin,Granini Jus d'Orange,2,20,5,🧑‍🎓Étudiant,,,Eckes-Granini,❄️Froid,Jus de fruits,,130
+2026-09-16,Provence-Alpes-Côte d'Azur,Nescafé Dolce Gusto Expresso,1,22,5,👨‍💼Employé de bureau,,,Nestlé,🔥Chaud,Café,,192
+2026-09-16,Brussels-Capital Region,Fuze Tea Thé Vert Mangue,2,48,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Thé,,144
+2026-09-17,Aveiro,Fuze Tea Thé Noir Pêche,1,30,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Thé,,80
+2026-09-18,Region of Murcia,Sprite Citron-Citron Vert,2,45,5,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,186
+2026-09-19,Sardinia,Schweppes Indian Tonic,2,59,4,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons gazeuses,,97
+2026-09-19,Apulia,Lucozade Energy Orange,1,28,4,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Boissons énergisantes,,79
+2026-09-20,Piedmont,Fanta Orange,1,32,5,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,87
+2026-09-21,Region of Murcia,Twinings Earl Grey,1,46,4,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,129
+2026-09-21,Hauts-de-France,Coca-Cola Sans Sucres,1,15,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,232
+2026-09-21,Saxony,Fuze Tea Thé Noir Pêche,2,30,4,🧑‍🏫Enseignant,,,The Coca-Cola Company,❄️Froid,Thé,,163
+2026-09-22,Greater Poland Voivodeship,Orangina Original,2,44,4,🛍️Commerce et services,,,Suntory,❄️Froid,Boissons gazeuses,,57
+2026-09-23,North Ostrobothnia,Lucozade Energy Orange,2,25,4,🧑‍💼Travailleur indépendant,,,Suntory,❄️Froid,Boissons énergisantes,,91
+2026-09-25,Bourgogne-Franche-Comté,Oasis Tropical,2,40,4,🧑‍⚕️Professionnel de santé,,,Suntory,❄️Froid,Jus de fruits,,74
+2026-09-26,Sardinia,Kusmi Tea Anastasia,1,25,4,🧑‍⚕️Professionnel de santé,,,Orientis Gourmet,❄️Froid,Thé,,56
+2026-09-27,Lower Silesian Voivodeship,Coca-Cola Sans Sucres,2,43,5,🏛️Fonctionnaire,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,163
+2026-09-27,Hauts-de-France,Perrier Eau Pétillante,2,33,4,💻Ingénieur / Informatique,,,Nestlé,❄️Froid,Eau minérale,,149
+2026-09-28,Apulia,Starbucks Doubleshot Expresso,1,21,4,🏛️Fonctionnaire,,,PepsiCo,❄️Froid,Café,,165
+2026-10-01,Centre-Val de Loire,Red Bull Sans Sucres,2,35,5,💻Ingénieur / Informatique,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,196
+2026-10-01,Łódź Voivodeship,Nespresso Volluto,2,38,4,🧑‍🎓Étudiant,,,Nestlé,🔥Chaud,Café,,130
+2026-10-01,Wales,Fuze Tea Thé Noir Pêche,1,23,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Thé,,204
+2026-10-01,Saxony-Anhalt,Fuze Tea Thé Noir Pêche,2,49,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Thé,,99
+2026-10-02,Berlin,Twinings Earl Grey,2,32,5,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,120
+2026-10-02,Northern Ireland,Oasis Tropical,2,33,5,🏛️Fonctionnaire,,,Suntory,❄️Froid,Jus de fruits,,70
+2026-10-02,Bavaria,Coca-Cola Sans Sucres,0,32,4,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,102
+2026-10-02,Emilia-Romagna,Red Bull Boisson Énergisante,2,68,5,🧓Retraité,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,228
+2026-10-03,Castilla-La Mancha,Perrier Eau Pétillante,1,17,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,158
+2026-10-06,Pays de la Loire,San Pellegrino Eau Pétillante,2,30,5,🧑‍⚕️Professionnel de santé,,,Nestlé,❄️Froid,Eau minérale,,187
+2026-10-06,Hauts-de-France,Gerolsteiner Eau Gazeuse,1,42,5,👨‍💼Employé de bureau,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,182
+2026-10-06,England,Nespresso Volluto,1,55,5,👨‍💼Employé de bureau,,,Nestlé,🔥Chaud,Café,,140
+2026-10-07,Wales,7UP Sans Sucre,2,46,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,132
+2026-10-07,Geneva,Capri-Sun Orange,1,53,5,👨‍💼Employé de bureau,,,Capri Sun Group,❄️Froid,Jus de fruits,,100
+2026-10-07,Masovian Voivodeship,Kusmi Tea Anastasia,1,44,5,👨‍💼Employé de bureau,,,Orientis Gourmet,🔥Chaud,Thé,,40
+2026-10-08,Piedmont,Solán de Cabras,2,22,5,👨‍💼Employé de bureau,,,Mahou San Miguel,❄️Froid,Eau minérale,,72
+2026-10-08,Gelderland,Lipton Ice Tea Citron,2,41,4,🧑‍🏫Enseignant,,,PepsiCo,❄️Froid,Thé,,113
+2026-10-09,Lazio,Schweppes Indian Tonic,1,26,5,🧑‍🍳Personne au foyer,,,Suntory,❄️Froid,Boissons gazeuses,,87
+2026-10-09,Auvergne-Rhône-Alpes,Solán de Cabras,2,30,4,💻Ingénieur / Informatique,,,Mahou San Miguel,❄️Froid,Eau minérale,,59
+2026-10-11,Community of Madrid,Twinings Earl Grey,1,37,5,🧑‍💼Travailleur indépendant,,,Associated British Foods,🔥Chaud,Thé,,42
+2026-10-11,Pomeranian Voivodeship,Volvic Eau Minérale Naturelle,1,15,4,🧑‍🎓Étudiant,,,Danone,❄️Froid,Eau minérale,,106
+2026-10-11,South Holland,Orangina Original,2,53,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons gazeuses,,68
+2026-10-12,Hauts-de-France,Lipton Ice Tea Pêche,2,57,5,💻Ingénieur / Informatique,,,PepsiCo,❄️Froid,Thé,,92
+2026-10-13,Hesse,Gerolsteiner Eau Gazeuse,1,45,4,💻Ingénieur / Informatique,,,Gerolsteiner Brunnen,❄️Froid,Eau minérale,,122
+2026-10-13,Saarland,Innocent Smoothie Mangue & Passion,2,24,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,66
+2026-10-15,Piedmont,PG Tips Original,2,43,4,👨‍💼Employé de bureau,,,Lipton Teas and Infusions,🔥Chaud,Thé,,86
+2026-10-17,Hauts-de-France,Red Bull Sans Sucres,1,21,4,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,144
+2026-10-17,Northern Ireland,Perrier Eau Pétillante,1,30,5,🛍️Commerce et services,,,Nestlé,❄️Froid,Eau minérale,,72
+2026-10-18,Valencian Community,Twinings English Breakfast,2,43,5,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,70
+2026-10-18,Hauts-de-France,Granini Jus d'Orange,2,56,4,🧓Retraité,,,Eckes-Granini,❄️Froid,Jus de fruits,,154
+2026-10-18,Wales,Red Bull Sans Sucres,1,35,4,🧑‍💼Travailleur indépendant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,168
+2026-10-18,Lower Silesian Voivodeship,Kusmi Tea Anastasia,1,24,4,🏛️Fonctionnaire,,,Orientis Gourmet,❄️Froid,Thé,,40
+2026-10-19,Aragon,Coca-Cola Sans Sucres,1,31,5,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,153
+2026-10-22,Auvergne-Rhône-Alpes,Irn-Bru,2,44,4,🧑‍⚕️Professionnel de santé,,,A.G. Barr,❄️Froid,Boissons gazeuses,,115
+2026-10-24,Rhineland-Palatinate,Club-Mate Original,1,25,5,💻Ingénieur / Informatique,,,Loscher,❄️Froid,Boissons gazeuses,,126
+2026-10-24,Region Zealand,Perrier Eau Pétillante,1,48,4,🧑‍🎓Étudiant,,,Nestlé,❄️Froid,Eau minérale,,161
+2026-10-24,Centre-Val de Loire,Twinings Earl Grey,2,36,5,🧑‍🎓Étudiant,,,Associated British Foods,🔥Chaud,Thé,,105
+2026-10-25,Bern,NOCCO BCAA Caraïbes,1,38,5,🧑‍💼Travailleur indépendant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,104
+2026-10-25,Southwest Finland,Coca-Cola Sans Sucres,1,35,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,130
+2026-10-26,South Holland,Coca-Cola Original,2,50,5,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,282
+2026-10-27,Lower Saxony,Red Bull Sans Sucres,1,21,4,👨‍💼Employé de bureau,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,137
+2026-10-27,Scotland,Twinings Earl Grey,2,16,4,🧑‍🎓Étudiant,,,Associated British Foods,🔥Chaud,Thé,,95
+2026-10-27,Hamburg,Starbucks Doubleshot Expresso,1,52,5,👨‍💼Employé de bureau,,,PepsiCo,❄️Froid,Café,,57
+2026-10-29,Masovian Voivodeship,Kusmi Tea Anastasia,2,59,5,🛍️Commerce et services,,,Orientis Gourmet,❄️Froid,Thé,,75
+2026-10-29,Scotland,NOCCO BCAA Caraïbes,1,24,4,👨‍💼Employé de bureau,,,Vitamin Well,❄️Froid,Boissons énergisantes,,40
+2026-10-29,England,Coca-Cola Sans Sucres,1,20,4,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,110
+2026-10-29,Bourgogne-Franche-Comté,Club-Mate Original,1,31,4,👨‍💼Employé de bureau,,,Loscher,❄️Froid,Boissons gazeuses,,126
+2026-10-29,Bremen,PG Tips Original,2,49,4,👨‍💼Employé de bureau,,,Lipton Teas and Infusions,🔥Chaud,Thé,,40
+2026-10-30,Provence-Alpes-Côte d'Azur,Nespresso Volluto,1,46,4,🧑‍🎓Étudiant,,,Nestlé,🔥Chaud,Café,,139
+2026-10-30,Sardinia,Vitamin Well Hydrate,2,55,4,👨‍💼Employé de bureau,,,Vitamin Well,❄️Froid,Eau fonctionnelle,,62
+2026-10-31,Lower Austria,Monster Ultra Blanc,1,25,5,🧑‍⚕️Professionnel de santé,,,Monster Beverage,❄️Froid,Boissons énergisantes,,98
+2026-11-01,North Holland,Starbucks Doubleshot Expresso,2,46,4,🧑‍⚕️Professionnel de santé,,,PepsiCo,❄️Froid,Café,,130
+2026-11-01,Silesian Voivodeship,Costa Coffee Latte Caramel,1,49,5,🧑‍💼Travailleur indépendant,,,The Coca-Cola Company,🔥Chaud,Café,,133
+2026-11-02,Braga,Monster Energy Vert,1,24,4,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,200
+2026-11-02,Aargau,Starbucks Frappuccino Moka,2,31,4,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Café,,140
+2026-11-02,Castilla-La Mancha,Fanta Orange,2,17,4,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,167
+2026-11-02,Aveiro,Sprite Citron-Citron Vert,1,39,4,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,74
+2026-11-04,Braga,Coca-Cola Original,1,43,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,99
+2026-11-04,Valencian Community,Monster Ultra Blanc,1,18,5,🧑‍🎓Étudiant,,,Monster Beverage,❄️Froid,Boissons énergisantes,,106
+2026-11-06,Upper Austria,Innocent Smoothie Mangue & Passion,2,20,4,🧑‍🏫Enseignant,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,85
+2026-11-06,Styria,Red Bull Boisson Énergisante,2,36,5,🧑‍🎓Étudiant,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,254
+2026-11-08,Rhineland-Palatinate,7UP Sans Sucre,1,20,3,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Boissons gazeuses,,112
+2026-11-09,Brandenburg,Fanta Orange,1,48,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,167
+2026-11-09,Wales,Twinings English Breakfast,1,28,4,🧑‍🍳Personne au foyer,,,Associated British Foods,🔥Chaud,Thé,,80
+2026-11-09,Scotland,NOCCO BCAA Caraïbes,1,23,5,🧑‍💼Travailleur indépendant,,,Vitamin Well,❄️Froid,Boissons énergisantes,,114
+2026-11-09,Northern Ireland,Fuze Tea Thé Vert Mangue,1,16,3,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Thé,,98
+2026-11-10,Bourgogne-Franche-Comté,Pepsi Max,1,17,4,🛍️Commerce et services,,,PepsiCo,❄️Froid,Boissons gazeuses,,85
+2026-11-10,Limburg,Nespresso Volluto,1,41,4,💻Ingénieur / Informatique,,,Nestlé,🔥Chaud,Café,,179
+2026-11-10,Grand Est,Twinings Earl Grey,2,73,5,🧓Retraité,,,Associated British Foods,🔥Chaud,Thé,,121
+2026-11-11,Castile and León,Volvic Eau Minérale Naturelle,2,49,3,🛍️Commerce et services,,,Danone,❄️Froid,Eau minérale,,43
+2026-11-12,South Moravian Region,Fuze Tea Thé Vert Mangue,1,45,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Thé,,162
+2026-11-12,Gelderland,Schweppes Indian Tonic,2,31,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons gazeuses,,97
+2026-11-12,Bavaria,Oasis Tropical,1,44,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Jus de fruits,,56
+2026-11-13,Bremen,Volvic Eau Minérale Naturelle,1,48,4,👨‍💼Employé de bureau,,,Danone,❄️Froid,Eau minérale,,152
+2026-11-14,Uppsala County,Nespresso Volluto,2,72,4,🧓Retraité,,,Nestlé,🔥Chaud,Café,,178
+2026-11-14,Moravian-Silesian Region,Costa Coffee Latte Caramel,1,46,3,🧑‍🎓Étudiant,,,The Coca-Cola Company,🔥Chaud,Café,,135
+2026-11-15,Wales,Nestea Thé Glacé Citron,1,25,4,👨‍💼Employé de bureau,,,Nestlé,❄️Froid,Thé,,125
+2026-11-16,Skåne County,Orangina Original,2,36,4,👨‍💼Employé de bureau,,,Suntory,❄️Froid,Boissons gazeuses,,133
+2026-11-16,Faro,Oasis Tropical,2,24,5,💻Ingénieur / Informatique,,,Suntory,❄️Froid,Jus de fruits,,48
+2026-11-17,Scotland,Costa Coffee Latte Caramel,1,28,5,💻Ingénieur / Informatique,,,The Coca-Cola Company,🔥Chaud,Café,,142
+2026-11-17,Bourgogne-Franche-Comté,Capri-Sun Orange,2,15,5,🧑‍🎓Étudiant,,,Capri Sun Group,❄️Froid,Jus de fruits,,103
+2026-11-17,Piedmont,Monster Ultra Blanc,2,33,4,💻Ingénieur / Informatique,,,Monster Beverage,❄️Froid,Boissons énergisantes,,113
+2026-11-18,Community of Madrid,Lipton Ice Tea Pêche,1,23,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Thé,,205
+2026-11-18,Schleswig-Holstein,Volvic Eau Minérale Naturelle,1,26,4,🧑‍⚕️Professionnel de santé,,,Danone,❄️Froid,Eau minérale,,73
+2026-11-19,Plzeň Region,Vitamin Well Hydrate,1,32,4,👨‍💼Employé de bureau,,,Vitamin Well,❄️Froid,Eau fonctionnelle,,89
+2026-11-20,Lublin Voivodeship,Fanta Orange,2,18,4,🛍️Commerce et services,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,134
+2026-11-20,Sicily,NOCCO BCAA Caraïbes,1,18,4,🛍️Commerce et services,,,Vitamin Well,❄️Froid,Boissons énergisantes,,63
+2026-11-20,Nouvelle-Aquitaine,Tropicana Pur Jus Orange,1,23,5,🧑‍🎓Étudiant,,,PepsiCo,❄️Froid,Jus de fruits,,130
+2026-11-20,Central Bohemian Region,Monster Ultra Blanc,1,48,5,🛍️Commerce et services,,,Monster Beverage,❄️Froid,Boissons énergisantes,,157
+2026-11-22,Lazio,Sprite Citron-Citron Vert,2,14,4,🧑‍🎓Étudiant,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,55
+2026-11-22,Occitanie,Innocent Smoothie Mangue & Passion,2,24,5,👨‍💼Employé de bureau,,,The Coca-Cola Company,❄️Froid,Jus de fruits,,109
+2026-11-23,Canary Islands,Coca-Cola Original,2,72,4,🧓Retraité,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,182
+2026-11-23,Region of Murcia,Sprite Citron-Citron Vert,1,23,4,💻Ingénieur / Informatique,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,163
+2026-11-24,Normandy,Tropicana Pur Jus Orange,1,17,5,🛍️Commerce et services,,,PepsiCo,❄️Froid,Jus de fruits,,146
+2026-11-24,Castile and León,Twinings English Breakfast,2,29,4,👨‍💼Employé de bureau,,,Associated British Foods,🔥Chaud,Thé,,51
+2026-11-25,Rhineland-Palatinate,Costa Coffee Latte Caramel,2,49,4,👨‍💼Employé de bureau,,,The Coca-Cola Company,🔥Chaud,Café,,85
+2026-11-25,Mecklenburg-Vorpommern,Granini Jus d'Orange,2,19,4,🧑‍🎓Étudiant,,,Eckes-Granini,❄️Froid,Jus de fruits,,130
+2026-11-26,Setúbal,Red Bull Sans Sucres,1,25,5,👨‍💼Employé de bureau,,,Red Bull GmbH,❄️Froid,Boissons énergisantes,,169
+2026-11-26,Lublin Voivodeship,Granini Jus d'Orange,1,57,4,👨‍💼Employé de bureau,,,Eckes-Granini,❄️Froid,Jus de fruits,,62
+2026-11-26,Scotland,Nespresso Volluto,1,57,4,🏛️Fonctionnaire,,,Nestlé,🔥Chaud,Café,,111
+2026-11-26,Provence-Alpes-Côte d'Azur,Schweppes Indian Tonic,2,47,4,🧑‍🎓Étudiant,,,Suntory,❄️Froid,Boissons gazeuses,,74
+2026-11-27,Lombardy,Lavazza Qualità Oro,1,23,5,💻Ingénieur / Informatique,,,Lavazza,🔥Chaud,Café,,165
+2026-11-27,Saxony-Anhalt,7UP Sans Sucre,2,78,3,🧓Retraité,,,PepsiCo,❄️Froid,Boissons gazeuses,,83
+2026-11-29,Wallonia,Lucozade Energy Orange,1,22,4,🧑‍💼Travailleur indépendant,,,Suntory,❄️Froid,Boissons énergisantes,,69
+2026-11-29,Veneto,Coca-Cola Original,2,31,4,🧑‍⚕️Professionnel de santé,,,The Coca-Cola Company,❄️Froid,Boissons gazeuses,,125
+2026-11-30,Limburg,Acqua Panna Eau Plate,1,34,4,🧑‍⚕️Professionnel de santé,,,Nestlé,❄️Froid,Eau minérale,,86
