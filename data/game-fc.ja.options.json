@@ -1,0 +1,285 @@
+{
+  "title": "「ファミコン」ソフト一覧",
+  "locale": "ja",
+  "common": {
+    "valueUnit": "タイトル",
+    "stackedBarChart": {
+      "filterLinkedColumns": [1],
+      "columns": [4, 5]
+    },
+    "aggregation": {
+      "initial": "count",
+      "modes": ["sum", "count"],
+      "syncOrder": true,
+      "labels": {
+        "sum": {
+          "name": "売上本数",
+          "unit": "万本"
+        },
+        "count": {
+          "name": "タイトル数",
+          "unit": "タイトル"
+        }
+      }
+    }
+  },
+  "dataReference": "<ul><li><a target='_blank' href='http://pasofami.game.coocan.jp/game/game.htm'>各種ゲーム機 カセット・ソフトタイトルリスト@pasofami</a></li><li><a target='_blank' href='https://www.gavas.jp/user_data/famicom_game_ranking.php'>ファミコン＆ディスクシステム歴代ソフト売上ランキング＠ピコピコ大百科</a></li><li><a target='_blank' href='https://www.nintendo.com/jp/famicom/vote/index.html'>ファミコン国民投票＠Nitendo</a></li><li><a target='_blank' href='https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E4%B8%80%E8%A6%A7'>ファミリーコンピュータのゲームタイトル一覧＠Wikipedia</a></li></ul>",
+  "chartTube": {
+    "defaultVisible": 1,
+    "searchPrefix": "ファミコン",
+    "searchTriggerColumns": [1, 2, 5, 10, 11, 12, 13, 14, 15],
+    "youtubeApiKey": "AIzaSyCI_4NUN-TJkQBHalkRrEqR5Br67gBbarI"
+  },
+  "chartMap": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartDate": {
+    "elasticY": 0,
+    "#width": 1000,
+    "valueLabelType": "max",
+    "keyLabelFormatDate": "YYYY",
+    "scale": "week"
+  },
+  "chartYear": {
+    "defaultVisible": true,
+    "elasticY": 1,
+    "showLegend": true,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chartMonth": {
+    "defaultVisible": 1,
+    "showLegend": 1,
+    "margins": {
+      "left": 100
+    }
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "defaultVisible": 1
+  },
+  "chart1": {
+    "i": 1,
+    "name": "メーカー",
+    "imageTooltip": "img",
+    "orderCycle": ["valueDesc", "dateAsc"]
+  },
+  "chart2": {
+    "i": 2,
+    "name": "タイトル",
+    "imagePath": "https://sakanaclub.xsrv.jp/img/game/fc/${d[2]}.jpg",
+    "imageTooltip": "all",
+    "orderCycle": ["dateAsc", "valueDesc", "keyAsc"],
+    "order": "dateAsc",
+    "aggregation": "sum",
+    "imageSize": 40
+  },
+  "chart3": {
+    "name": "⭐クロスレビュー(評価)",
+    "chartType": "bar",
+    "unit": null,
+    "showLegend": 1,
+    "margins": {
+      "left": 100
+    }
+  },
+  "chart4": {
+    "name": "容量(bit)",
+    "unit": ["不明", "128K", "256K", "512K", "1M", "2M", "4M", "💾512K", "💾1M", "💾2M"]
+  },
+  "chart5": {
+    "name": "ジャンル"
+  },
+  "chart6": {
+    "name": "価格",
+    "order": "valueDesc"
+  },
+  "chart7": {
+    "name": "価格帯",
+    "order": "valueDesc"
+  },
+  "chart8": {
+    "name": "ハード",
+    "defaultVisible": 1,
+    "chartType": "row",
+    "showLegend": 0,
+    "unit": ["不明", "ファミコン", "💾ディスクシステム"]
+  },
+  "chart9": {
+    "name": "👥クリエイターズ👨‍💼👨‍💻🎨",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "👨‍💼$10/👨‍💻$11/🎨$12"
+    },
+    "isDetailLink": 1
+  },
+  "chart10": {
+    "i": 10,
+    "name": "👨‍💼ディレクター",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "isDetailLink": 1
+  },
+  "chart11": {
+    "name": "👨‍💻プログラマー",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart12": {
+    "name": "🎨デザイナー/美術",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart13": {
+    "name": "🎵音楽",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart14": {
+    "name": "📝シナリオ",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart15": {
+    "name": "💼プロデューサー",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart16": {
+    "name": "カセットカラー",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart17": {
+    "name": "ラベル",
+    "defaultVisible": 1,
+    "showLegend": false
+  },
+  "chart18": {
+    "name": "「対戦」といえば？",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart19": {
+    "name": "「ハイスコア」といえば？",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart20": {
+    "name": "「クリアできなかった」といえば？",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "layout": {
+    "height": "130%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "column": [
+                      {
+                        "panel": "chart8",
+                        "size": 22
+                      },
+                      {
+                        "panel": "chart1",
+                        "size": 78
+                      }
+                    ],
+                    "size": 43
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 57
+                  }
+                ],
+                "size": 51
+              },
+              {
+                "panel": "tube",
+                "size": 49
+              }
+            ],
+            "size": 40
+          },
+          {
+            "column": [
+              {
+                "tabs": ["date", "year"],
+                "active": "year",
+                "size": 25
+              },
+              {
+                "row": [
+                  {
+                    "tabs": ["month", "season"],
+                    "active": "month",
+                    "size": 66
+                  },
+                  {
+                    "panel": "week",
+                    "size": 34
+                  }
+                ],
+                "size": 26
+              },
+              {
+                "tabs": ["chart3", "chart4", "chart5"],
+                "active": "chart5",
+                "size": 23
+              },
+              {
+                "tabs": ["chart7", "chart6"],
+                "active": "chart7",
+                "size": 26
+              }
+            ],
+            "size": 60
+          }
+        ],
+        "size": 61
+      },
+      {
+        "row": [
+          {
+            "panel": "chart9",
+            "size": 41
+          },
+          {
+            "column": [
+              {
+                "tabs": ["chart10", "chart11", "chart12", "chart13", "chart14", "chart15"],
+                "active": "chart10",
+                "size": 50
+              },
+              {
+                "tabs": ["chart20", "chart18", "chart19", "chart16", "chart17"],
+                "active": "chart19",
+                "size": 50
+              }
+            ],
+            "size": 59
+          }
+        ],
+        "size": 39
+      }
+    ]
+  }
+}

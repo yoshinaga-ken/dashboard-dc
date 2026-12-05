@@ -1,0 +1,218 @@
+{
+  "title": "新型コロナウイルス 日本国内 感染状況",
+  "locale": "ja",
+  "common": {
+    "valueName": "感染状況",
+    "valueUnit": "人",
+    "stackedBarChart": {
+      "columns": [4, 5, 7],
+      "filterLinkedColumns": [1, 2],
+      "defaultColumn": 4,
+      "emptyFilterSeries": "total"
+    }
+  },
+  "chartMap": {
+    "i": 1,
+    "mapType": "JP",
+    "defaultVisible": 1,
+    "zoomOnSelect": 0
+  },
+  "chartDate": {
+    "keyLabelFormatDate": "YYYY-MM",
+    "valueLabelType": "minMax",
+    "#scale": "2days",
+    "##scale": "week"
+  },
+  "chartYear": {
+    "defaultVisible": 0,
+    "showLegend": true
+  },
+  "chartMonth": {
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "name": "都道府県",
+    "orderCycle": ["valueDesc", "valueAsc"],
+    "imagePath": "/dashboard-dc/img/icon/jp",
+    "imageExt": "png"
+  },
+  "chart2": {
+    "name": "市区町村",
+    "orderCycle": ["valueDesc", "valueAsc", "keyAsc"],
+    "showLabelFilter": 1
+  },
+  "chart3": {
+    "name": "性別",
+    "unit": ["不明", "♂男", "♀女"],
+    "showStackSelector": 0,
+    "chartType": "pie"
+  },
+  "chart4": {
+    "name": "年齢",
+    "showLegend": 0,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}代",
+    "chartType": "bar"
+  },
+  "chart5": {
+    "name": "状態",
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart6": {
+    "name": "状態(詳細)",
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "order": "valueDesc"
+  },
+  "chart7": {
+    "name": "職業",
+    "order": "valueDesc",
+    "unit": [
+      "不明",
+      "無職",
+      "教職員",
+      "学生",
+      "園児",
+      "入所者",
+      "医師",
+      "看護師",
+      "看護職員",
+      "医療従事者",
+      "介護職員",
+      "福祉事業従事者",
+      "保育園職員",
+      "歯医者勤務",
+      "警察官",
+      "自衛・消防官",
+      "公務員",
+      "団体職員",
+      "経営者・役員",
+      "運転手",
+      "運送業",
+      "飲食業",
+      "飲食店従業員",
+      "接客業",
+      "サービス業",
+      "パート・アルバイト",
+      "自営業",
+      "製造業",
+      "土木建築業",
+      "スポーツ選手",
+      "会社員",
+      "事務職員"
+    ]
+  },
+  "chart8": {
+    "name": "都道府県 > 年齢",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "chartType": "sunburst",
+    "showStackSelector": 0,
+    "options": {
+      "keyIndex": "$1/$4",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.04
+    }
+  },
+  "layout": {
+    "height": "85%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 46
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 54
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "panel": "map",
+                "size": 50
+              }
+            ],
+            "size": 34
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 41
+              },
+              {
+                "row": [
+                  {
+                    "panel": "season",
+                    "size": 20
+                  },
+                  {
+                    "panel": "month",
+                    "size": 44
+                  },
+                  {
+                    "panel": "week",
+                    "size": 36
+                  }
+                ],
+                "size": 27
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart3",
+                    "size": 17
+                  },
+                  {
+                    "panel": "chart4",
+                    "size": 51
+                  },
+                  {
+                    "panel": "chart5",
+                    "size": 32
+                  }
+                ],
+                "size": 32
+              }
+            ],
+            "size": 66
+          }
+        ],
+        "size": 72
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 25
+          },
+          {
+            "panel": "chart7",
+            "size": 43
+          },
+          {
+            "panel": "chart6",
+            "size": 32
+          }
+        ],
+        "size": 28
+      }
+    ]
+  }
+}

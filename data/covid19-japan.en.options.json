@@ -1,0 +1,215 @@
+{
+  "title": "COVID-19 Situation in Japan",
+  "common": {
+    "valueName": "Cases",
+    "valueUnit": "people",
+    "stackedBarChart": {
+      "columns": [4, 5, 7],
+      "filterLinkedColumns": [1, 2],
+      "defaultColumn": 4,
+      "emptyFilterSeries": "total"
+    }
+  },
+  "chartMap": {
+    "i": 1,
+    "mapType": "JP",
+    "defaultVisible": 1,
+    "zoomOnSelect": 0
+  },
+  "chartDate": {
+    "keyLabelFormatDate": "YYYY-MM",
+    "valueLabelType": "minMax",
+    "#scale": "2days",
+    "##scale": "week"
+  },
+  "chartYear": {
+    "defaultVisible": 0,
+    "showLegend": true
+  },
+  "chartMonth": {
+    "showStackSelector": 0
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "name": "Prefecture",
+    "orderCycle": ["valueDesc", "valueAsc"],
+    "imagePath": "/dashboard-dc/img/icon/jp",
+    "imageExt": "png"
+  },
+  "chart2": {
+    "name": "Municipality",
+    "orderCycle": ["valueDesc", "valueAsc", "keyAsc"],
+    "showLabelFilter": 1
+  },
+  "chart3": {
+    "name": "Sex",
+    "unit": ["Unknown", "♂Male", "♀Female"],
+    "showStackSelector": 0,
+    "chartType": "pie"
+  },
+  "chart4": {
+    "name": "Age",
+    "showLegend": 0,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}s",
+    "chartType": "bar"
+  },
+  "chart5": {
+    "name": "Status",
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart6": {
+    "name": "Status (Detail)",
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "order": "valueDesc"
+  },
+  "chart7": {
+    "name": "Occupation",
+    "order": "valueDesc",
+    "unit": [
+      "Unknown",
+      "Unemployed",
+      "Teacher/Faculty",
+      "Student",
+      "Kindergarten child",
+      "Facility resident",
+      "Doctor",
+      "Nurse",
+      "Nursing staff",
+      "Healthcare worker",
+      "Care worker",
+      "Welfare worker",
+      "Nursery staff",
+      "Dental clinic staff",
+      "Police officer",
+      "SDF/Firefighter",
+      "Public servant",
+      "Organization staff",
+      "Executive/Officer",
+      "Driver",
+      "Transport industry",
+      "Food service industry",
+      "Restaurant staff",
+      "Customer service",
+      "Service industry",
+      "Part-time worker",
+      "Self-employed",
+      "Manufacturing",
+      "Construction",
+      "Athlete",
+      "Company employee",
+      "Office worker"
+    ]
+  },
+  "chart8": {
+    "name": "Prefecture > Age",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "chartType": "sunburst",
+    "showStackSelector": 0,
+    "options": {
+      "keyIndex": "$1/$4",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.04
+    }
+  },
+  "layout": {
+    "height": "85%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 46
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 54
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "panel": "map",
+                "size": 50
+              }
+            ],
+            "size": 34
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 41
+              },
+              {
+                "row": [
+                  {
+                    "panel": "season",
+                    "size": 20
+                  },
+                  {
+                    "panel": "month",
+                    "size": 44
+                  },
+                  {
+                    "panel": "week",
+                    "size": 36
+                  }
+                ],
+                "size": 27
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart3",
+                    "size": 17
+                  },
+                  {
+                    "panel": "chart4",
+                    "size": 51
+                  },
+                  {
+                    "panel": "chart5",
+                    "size": 32
+                  }
+                ],
+                "size": 32
+              }
+            ],
+            "size": 66
+          }
+        ],
+        "size": 72
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 25
+          },
+          {
+            "panel": "chart7",
+            "size": 43
+          },
+          {
+            "panel": "chart6",
+            "size": 32
+          }
+        ],
+        "size": 28
+      }
+    ]
+  }
+}

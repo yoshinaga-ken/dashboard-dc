@@ -1,0 +1,232 @@
+{
+  "title": "🎵邦楽ヒット曲ランキング",
+  "locale": "ja",
+  "description": "年代流行の邦楽ヒット曲（1950年〜2025年）。順位・歌手・曲名・売上枚数・ドラマ主題歌・特集曲（夏/LOVE/ウェディング/卒業/応援）で分析",
+  "dataReference": {
+    "邦楽ヒット曲ランキング@年代流行": "https://nendai-ryuukou.com/song.html",
+    "ドラマ主題歌CD売上枚数ランキング@年代流行": "https://nendai-ryuukou.com/article/023.html",
+    "夏の曲ランキング@年代流行": "https://nendai-ryuukou.com/article/075.html",
+    "LOVEソングランキング@年代流行": "https://nendai-ryuukou.com/article/080.html",
+    "結婚式・ウェディングソング@年代流行": "https://nendai-ryuukou.com/article/148.html",
+    "卒業ソングランキング@年代流行": "https://nendai-ryuukou.com/article/084.html",
+    "応援ソングランキング@年代流行": "https://nendai-ryuukou.com/article/151.html"
+  },
+  "common": {
+    "valueUnit": "曲",
+    "valueName": "作品数",
+    "stackedBarChart": {
+      "filterLinkedColumns": [1],
+      "columns": [5],
+      "defaultColumn": 1
+    },
+    "aggregation": {
+      "initial": "count",
+      "modes": ["sum", "count"],
+      "labels": {
+        "sum": {
+          "name": "売上枚数",
+          "unit": "万枚"
+        },
+        "count": {
+          "name": "作品数",
+          "unit": "曲"
+        }
+      }
+    }
+  },
+  "chartTube": {
+    "exclude": 0,
+    "defaultVisible": 1,
+    "searchPrefix": "邦楽",
+    "youtubeApiKey": "AIzaSyCI_4NUN-TJkQBHalkRrEqR5Br67gBbarI"
+  },
+  "chartMap": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartDate": {
+    "keyLabelFormatDate": "YYYY"
+  },
+  "chartYear": {
+    "name": "年度",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": true,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chartMonth": {
+    "exclude": 1,
+    "defaultVisible": 0,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chartSeason": {
+    "exclude": 1,
+    "defaultVisible": 0,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chartWeek": {
+    "exclude": 1,
+    "defaultVisible": 0,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chart1": {
+    "name": "歌手名",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "imageTooltip": "all",
+    "orderCycle": true,
+    "order": "valueDesc"
+  },
+  "chart2": {
+    "name": "曲名",
+    "order": "valueDesc",
+    "orderCycle": ["valueDesc", "keyAsc", "dateAsc"],
+    "aggregation": "sum",
+    "imagePath": "info",
+    "imageTooltip": "all"
+  },
+  "chart3": {
+    "name": "順位",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "chartType": "bar",
+    "scale": 2,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chart4": {
+    "name": "未使用",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "display": "none"
+  },
+  "chart5": {
+    "name": "種類",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chart6": {
+    "name": "年代",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "keyLabelTemplate": "${scaleVal}代"
+  },
+  "chart7": {
+    "name": "未使用3",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart8": {
+    "i": 8,
+    "name": "ドラマ主題歌",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chart9": {
+    "i": 9,
+    "name": "夏の曲",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chart10": {
+    "i": 10,
+    "name": "LOVEソング",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chart11": {
+    "i": 11,
+    "name": "結婚式・ウェディングソング",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chart12": {
+    "i": 12,
+    "name": "卒業ソング",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chart13": {
+    "i": 13,
+    "name": "応援ソング",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "layout": {
+    "height": "100%",
+    "panels": [
+      {
+        "row": [
+          {
+            "panel": "chart1",
+            "size": 15
+          },
+          {
+            "panel": "chart2",
+            "size": 19
+          },
+          {
+            "panel": "tube",
+            "size": 66
+          }
+        ],
+        "size": 46
+      },
+      {
+        "row": [
+          {
+            "panel": "chart3",
+            "size": 50
+          },
+          {
+            "panel": "chart8",
+            "size": 50
+          }
+        ],
+        "size": 21
+      },
+      {
+        "row": [
+          {
+            "tabs": ["chart6", "year", "date"],
+            "active": "chart6",
+            "size": 64
+          },
+          {
+            "panel": "chart9",
+            "size": 7
+          },
+          {
+            "panel": "chart11",
+            "size": 7
+          },
+          {
+            "panel": "chart12",
+            "size": 7
+          },
+          {
+            "panel": "chart10",
+            "size": 7
+          },
+          {
+            "panel": "chart13",
+            "size": 8
+          }
+        ],
+        "size": 33
+      }
+    ]
+  }
+}

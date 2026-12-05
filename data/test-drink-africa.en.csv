@@ -1,0 +1,501 @@
+Date,Region,Product,Gender,Age,⭐Rating,Occupation,Unused,🏢Manufacturer > 🔖Category,🏢Manufacturer,❄️Cold/🔥Hot,🔖Category,Season > Occupation,Units Sold
+2025-12-01,Lagos,Mirinda Fruity,2,29,4,Student,,,PepsiCo,❄️Cold,Carbonated,,148
+2025-12-02,Western Region,Malta Guinness,2,45,3,Healthcare Worker,,,Diageo (Guinness),❄️Cold,Malt Drink,,235
+2025-12-03,Kasai,Oros Orange Squash,2,36,5,Retired,,,Tiger Brands,❄️Cold,Juice,,225
+2025-12-03,Kusini Pemba,Maltina Classic,2,26,4,Healthcare Worker,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,169
+2025-12-03,Centre,Dragon Energy Drink,1,22,4,Student,,,Kingsley Beverages,❄️Cold,Energy Drink,,169
+2025-12-06,Central Region,Maltina Classic,2,31,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,169
+2025-12-06,Eastern Cape,Fanta Orange,2,38,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,262
+2025-12-07,Tabora,Malta Guinness,2,37,5,Student,,,Diageo (Guinness),❄️Cold,Malt Drink,,247
+2025-12-07,Centre,Bonaqua Still Water,1,69,5,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,141
+2025-12-08,Addis Ababa,Mirinda Fruity,2,23,5,Student,,,PepsiCo,❄️Cold,Carbonated,,220
+2025-12-09,Migori,Powerade Mountain Blast,2,26,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,232
+2025-12-10,Anambra,Kingsley Cola,2,25,3,Retail / Service,,,Kingsley Beverages,❄️Cold,Carbonated,,177
+2025-12-11,Huambo,Azam Mango Juice,2,40,5,Engineer / IT,,,Bakhresa Group,❄️Cold,Juice,,204
+2025-12-11,Kasai,Kingsley Cola,1,38,4,Office Worker,,,Kingsley Beverages,❄️Cold,Carbonated,,159
+2025-12-11,Sokoto,Five Roses Ceylon Tea,1,33,5,Retail / Service,,,National Brands (AVI),🔥Hot,Tea,,194
+2025-12-13,Kinshasa,BOS Ice Tea Peach,2,25,4,Educator,,,BOS Brands,❄️Cold,Tea,,147
+2025-12-13,Tete,Fanta Orange,1,25,4,Educator,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,144
+2025-12-13,Comoe,Maltina Classic,1,14,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,253
+2025-12-14,Cabo Delgado,Kingsley Cola,2,21,4,Student,,,Kingsley Beverages,❄️Cold,Carbonated,,86
+2025-12-14,Niger,Coca-Cola Original,2,28,4,Retired,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,338
+2025-12-14,Limpopo,Energade Sports Drink,2,15,5,Student,,,Tiger Brands,❄️Cold,Sports Drink,,288
+2025-12-15,Gauteng,Kingsley Cola,1,29,3,Office Worker,,,Kingsley Beverages,❄️Cold,Carbonated,,161
+2025-12-15,Ashanti Region,Nestlé Pure Life,2,24,4,Office Worker,,,Nestlé,❄️Cold,Mineral Water,,162
+2025-12-15,Nairobi,Big Cola,1,52,5,Retail / Service,,,AJE Group,❄️Cold,Carbonated,,264
+2025-12-16,Ituri,Oros Orange Squash,0,20,4,Student,,,Tiger Brands,❄️Cold,Juice,,149
+2025-12-16,Kitui,Ceres 100% Apple Juice,2,23,4,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,188
+2025-12-17,Lagos,Energade Sports Drink,1,22,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,207
+2025-12-18,Abia,Kingsley Cola,1,16,4,Student,,,Kingsley Beverages,❄️Cold,Carbonated,,101
+2025-12-19,Western Cape,Coca-Cola Zero Sugar,2,58,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,214
+2025-12-19,Western Region,Dragon Energy Drink,1,25,5,Public Servant,,,Kingsley Beverages,❄️Cold,Energy Drink,,166
+2025-12-20,West,Coca-Cola Original,2,27,5,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,172
+2025-12-20,Mpumalanga,Ketepa Pride Tea,2,42,5,Student,,,Kenya Tea Packers,🔥Hot,Tea,,84
+2025-12-21,Luanda,Mirinda Fruity,2,20,4,Student,,,PepsiCo,❄️Cold,Carbonated,,176
+2025-12-21,Mandera,aQuellé Natural Spring Water,1,20,5,Entrepreneur / Trader,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,274
+2025-12-22,Western North Region,Minute Maid Mango,2,14,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,93
+2025-12-23,Taraba,Ricoffy Original,2,50,5,Engineer / IT,,,Nestlé South Africa,🔥Hot,Coffee,,135
+2025-12-23,Gauteng,Lucozade Energy Orange,1,31,5,Office Worker,,,Suntory,❄️Cold,Sports Drink,,190
+2025-12-25,Kano,Liqui-Fruit Red Grape,1,22,5,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,291
+2025-12-26,Uíge,Bonaqua Still Water,1,35,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,183
+2025-12-28,Zambézia,Bold Energy Drink,2,32,5,Student,,,Congo Brands,❄️Cold,Energy Drink,,249
+2025-12-28,Lagos,Amstel Malta,2,48,5,Public Servant,,,Heineken Beverages,❄️Cold,Malt Drink,,186
+2025-12-29,Western North Region,Oros Orange Squash,2,34,4,Educator,,,Tiger Brands,❄️Cold,Juice,,294
+2025-12-29,Kilimanjaro,Energade Sports Drink,1,39,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,154
+2025-12-30,Lagos,Minute Maid Mango,1,39,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,106
+2025-12-30,Tshopo,Minute Maid Mango,1,19,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,103
+2025-12-30,District Autonome D'Abidjan,Big Cola,1,64,4,Retired,,,AJE Group,❄️Cold,Carbonated,,160
+2025-12-30,Shinyanga,Amstel Malta,0,21,5,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,244
+2025-12-31,Mongala,Nescafé Classic,2,34,5,Healthcare Worker,,,Nestlé,🔥Hot,Coffee,,133
+2025-12-31,Lagos,Liqui-Fruit Red Grape,2,25,5,Healthcare Worker,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,187
+2025-12-31,Ashanti Region,Red Bull Energy Drink,1,23,4,Office Worker,,,Red Bull GmbH,❄️Cold,Energy Drink,,121
+2025-12-31,Mombasa,Beta Malt,1,28,4,Engineer / IT,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,70
+2026-01-02,Kano,Bonaqua Still Water,1,22,4,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,207
+2026-01-02,Tanga,Mirinda Fruity,1,54,5,Office Worker,,,PepsiCo,❄️Cold,Carbonated,,175
+2026-01-02,Sassandra-Marahoue,Eva Table Water,1,21,5,Student,,,Nigerian Bottling Company,❄️Cold,Mineral Water,,127
+2026-01-02,Kiambu,Monster Energy Green,1,19,4,Student,,,Monster Beverage,❄️Cold,Energy Drink,,82
+2026-01-02,Dar-es-salaam,Five Roses Ceylon Tea,0,39,5,Office Worker,,,National Brands (AVI),🔥Hot,Tea,,202
+2026-01-03,Luanda,Nescafé Classic,1,49,5,Entrepreneur / Trader,,,Nestlé,🔥Hot,Coffee,,128
+2026-01-04,Gauteng,Mirinda Fruity,1,28,4,Office Worker,,,PepsiCo,❄️Cold,Carbonated,,154
+2026-01-06,Abuja Federal Capital Territory,Coca-Cola Original,1,28,5,Educator,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,355
+2026-01-06,Lagos,Monster Energy Green,1,39,4,Office Worker,,,Monster Beverage,❄️Cold,Energy Drink,,134
+2026-01-06,District Autonome D'Abidjan,Keringet Natural Mineral Water,1,26,5,Public Servant,,,Crown Beverages,❄️Cold,Mineral Water,,208
+2026-01-06,Far North,Azam Mango Juice,2,21,5,Student,,,Bakhresa Group,❄️Cold,Juice,,85
+2026-01-07,Maputo,Powerade Mountain Blast,2,27,4,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,121
+2026-01-08,Central Region,BOS Ice Tea Peach,2,48,5,Retail / Service,,,BOS Brands,❄️Cold,Tea,,232
+2026-01-10,Maniema,Krest Bitter Lemon,2,26,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,154
+2026-01-10,Jigawa,Fanta Orange,1,34,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,167
+2026-01-11,Gauteng,Lucozade Energy Orange,2,20,5,Student,,,Suntory,❄️Cold,Sports Drink,,228
+2026-01-11,Nyamira,Krest Bitter Lemon,1,44,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,199
+2026-01-13,Addis Ababa,Pepsi Cola,2,39,4,Entrepreneur / Trader,,,PepsiCo,❄️Cold,Carbonated,,229
+2026-01-13,West Pokot,Keringet Natural Mineral Water,2,39,4,Student,,,Crown Beverages,❄️Cold,Mineral Water,,100
+2026-01-13,Eastern Region,Ceres 100% Apple Juice,1,17,4,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,101
+2026-01-14,Ogun,Stoney Tangawizi Ginger Beer,1,24,5,Educator,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,252
+2026-01-14,Lagos,Maltina Classic,2,32,5,Office Worker,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,187
+2026-01-14,Kano,aQuellé Natural Spring Water,1,36,5,Entrepreneur / Trader,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,117
+2026-01-15,Gauteng,Ketepa Pride Tea,2,36,5,Office Worker,,,Kenya Tea Packers,🔥Hot,Tea,,162
+2026-01-15,Delta,7UP Free,1,66,4,Retired,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,210
+2026-01-15,Gauteng,Chivita 100% Orange,1,33,5,Student,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,268
+2026-01-17,North West,Sprite Lemon-Lime,1,15,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,239
+2026-01-17,Cabinda,7UP Free,2,54,5,Engineer / IT,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,222
+2026-01-17,Yobe,Stoney Tangawizi Ginger Beer,2,50,4,Public Servant,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,176
+2026-01-18,Gauteng,Kingsley Cola,2,49,5,Retail / Service,,,Kingsley Beverages,❄️Cold,Carbonated,,217
+2026-01-20,Far North,THIRSTI Natural Spring Water,2,30,4,Retail / Service,,,THIRSTI Water,❄️Cold,Mineral Water,,118
+2026-01-20,Kinshasa,Kingsley Cola,1,51,5,Student,,,Kingsley Beverages,❄️Cold,Carbonated,,162
+2026-01-20,KwaZulu-Natal,Monster Energy Green,1,26,5,Entrepreneur / Trader,,,Monster Beverage,❄️Cold,Energy Drink,,223
+2026-01-21,Kiambu,Maltina Classic,1,21,5,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,282
+2026-01-22,Maputo,Dano Choco 3-in-1,1,22,4,Student,,,Arla Foods,❄️Cold,Dairy / Cocoa,,165
+2026-01-23,Amhara,Nescafé Classic,2,19,5,Retail / Service,,,Nestlé,🔥Hot,Coffee,,178
+2026-01-23,Free State,Powerade Mountain Blast,1,16,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,85
+2026-01-24,Morogoro,Bonaqua Still Water,1,57,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,133
+2026-01-25,Luanda,MoFaya Energy,1,16,5,Student,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,139
+2026-01-26,Oromia,Power Play Energy,1,22,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Energy Drink,,110
+2026-01-26,Gauteng,BOS Ice Tea Peach,1,57,4,Office Worker,,,BOS Brands,❄️Cold,Tea,,203
+2026-01-27,Kinshasa,Amstel Malta,1,35,5,Engineer / IT,,,Heineken Beverages,❄️Cold,Malt Drink,,154
+2026-01-27,Addis Ababa,Chibuku Super Maheu,1,32,4,Healthcare Worker,,,AB InBev Africa,❄️Cold,Traditional Drink,,61
+2026-01-27,Lagos,Malta Guinness,2,52,5,Healthcare Worker,,,Diageo (Guinness),❄️Cold,Malt Drink,,189
+2026-01-27,Bauchi,Supa Cheetah Energy,1,32,5,Educator,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,115
+2026-01-27,North West,Beta Malt,1,57,4,Retail / Service,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,152
+2026-01-30,Upper East Region,Maltina Classic,1,31,5,Entrepreneur / Trader,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,183
+2026-01-30,Dar-es-salaam,aQuellé Natural Spring Water,2,20,4,Student,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,264
+2026-01-31,Narok,Powerade Mountain Blast,1,24,4,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,88
+2026-01-31,Western Cape,Minute Maid Mango,1,18,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,228
+2026-01-31,Eastern Cape,Oros Orange Squash,2,32,5,Office Worker,,,Tiger Brands,❄️Cold,Juice,,291
+2026-02-01,Limpopo,BOS Ice Tea Peach,2,49,4,Entrepreneur / Trader,,,BOS Brands,❄️Cold,Tea,,220
+2026-02-01,Eastern Region,Amstel Malta,2,21,5,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,315
+2026-02-01,Geita,Mirinda Fruity,2,22,4,Student,,,PepsiCo,❄️Cold,Carbonated,,162
+2026-02-02,Maputo,Ketepa Pride Tea,2,56,5,Student,,,Kenya Tea Packers,🔥Hot,Tea,,170
+2026-02-02,Kaduna,Chibuku Super Maheu,1,17,4,Student,,,AB InBev Africa,❄️Cold,Traditional Drink,,188
+2026-02-02,Garissa,Oros Orange Squash,2,23,5,Student,,,Tiger Brands,❄️Cold,Juice,,204
+2026-02-03,Gauteng,Malta Guinness,1,38,4,Engineer / IT,,,Diageo (Guinness),❄️Cold,Malt Drink,,148
+2026-02-03,Maniema,Score Energy Drink,2,16,4,Retail / Service,,,Chill Beverages,❄️Cold,Energy Drink,,99
+2026-02-03,Limpopo,Dragon Energy Drink,2,24,4,Engineer / IT,,,Kingsley Beverages,❄️Cold,Energy Drink,,185
+2026-02-05,Adamawa,Supa Cheetah Energy,1,24,4,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,151
+2026-02-06,Ebonyi,MoFaya Energy,1,27,4,Office Worker,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,78
+2026-02-06,Western Cape,Ricoffy Original,2,40,5,Office Worker,,,Nestlé South Africa,🔥Hot,Coffee,,177
+2026-02-06,Limpopo,Liqui-Fruit Red Grape,1,33,4,Retail / Service,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,173
+2026-02-07,Western Cape,Krest Bitter Lemon,2,48,4,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,92
+2026-02-07,Kongo-Central,iPRO Hydrate Berry,1,21,3,Student,,,iPRO Hydrate,❄️Cold,Sports Drink,,150
+2026-02-07,Kitui,Kaldis Ethiopian Roast,1,39,5,Retired,,,Kaldis Coffee,🔥Hot,Coffee,,63
+2026-02-08,North,Fanta Orange,2,41,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,226
+2026-02-09,Nairobi,Keringet Natural Mineral Water,2,30,5,Public Servant,,,Crown Beverages,❄️Cold,Mineral Water,,244
+2026-02-11,Nakuru,THIRSTI Natural Spring Water,1,29,3,Retail / Service,,,THIRSTI Water,❄️Cold,Mineral Water,,132
+2026-02-11,Marsabit,Sprite Lemon-Lime,2,18,4,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,158
+2026-02-12,Amhara,Beta Malt,1,59,4,Office Worker,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,160
+2026-02-12,KwaZulu-Natal,Score Energy Drink,1,25,4,Office Worker,,,Chill Beverages,❄️Cold,Energy Drink,,82
+2026-02-12,West,Bonaqua Still Water,0,43,5,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,184
+2026-02-13,Mara,Energade Sports Drink,1,24,5,Office Worker,,,Tiger Brands,❄️Cold,Sports Drink,,91
+2026-02-14,Anambra,Eva Table Water,2,17,4,Student,,,Nigerian Bottling Company,❄️Cold,Mineral Water,,214
+2026-02-14,Sud-Ubangi,aQuellé Natural Spring Water,2,49,5,Retail / Service,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,118
+2026-02-16,Somali,Oros Orange Squash,1,25,5,Retail / Service,,,Tiger Brands,❄️Cold,Juice,,289
+2026-02-16,Western Region,Amstel Malta,2,15,4,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,226
+2026-02-17,Northern Region,Oros Orange Squash,1,41,5,Educator,,,Tiger Brands,❄️Cold,Juice,,309
+2026-02-17,Eastern Cape,Minute Maid Mango,2,59,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,216
+2026-02-17,Central Kasai,Mirinda Fruity,2,41,5,Student,,,PepsiCo,❄️Cold,Carbonated,,139
+2026-02-18,Lagos,Energade Sports Drink,1,37,5,Public Servant,,,Tiger Brands,❄️Cold,Sports Drink,,237
+2026-02-19,Rivers,Coca-Cola Zero Sugar,1,21,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,272
+2026-02-19,Dar-es-salaam,Liqui-Fruit Red Grape,1,19,4,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,248
+2026-02-19,Mpumalanga,THIRSTI Natural Spring Water,1,36,5,Retail / Service,,,THIRSTI Water,❄️Cold,Mineral Water,,186
+2026-02-20,KwaZulu-Natal,Coca-Cola Original,1,20,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,264
+2026-02-21,Gombe,Supa Cheetah Energy,1,48,5,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,264
+2026-02-22,Songwe,BOS Ice Tea Peach,1,20,4,Student,,,BOS Brands,❄️Cold,Tea,,101
+2026-02-22,Gauteng,Chivita 100% Orange,1,34,5,Office Worker,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,121
+2026-02-22,Ashanti Region,Energade Sports Drink,1,21,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,251
+2026-02-23,Edo,MoFaya Energy,2,33,4,Student,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,61
+2026-02-23,Uasin Gishu,Liqui-Fruit Red Grape,2,28,4,Retail / Service,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,211
+2026-02-24,Oromia,iPRO Hydrate Berry,2,35,5,Office Worker,,,iPRO Hydrate,❄️Cold,Sports Drink,,127
+2026-02-25,Mpumalanga,Oros Orange Squash,1,31,5,Student,,,Tiger Brands,❄️Cold,Juice,,207
+2026-02-26,Gauteng,Score Energy Drink,2,25,4,Office Worker,,,Chill Beverages,❄️Cold,Energy Drink,,204
+2026-02-28,District Autonome D'Abidjan,Supa Cheetah Energy,2,18,5,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,261
+2026-02-28,Ashanti Region,Stoney Tangawizi Ginger Beer,2,21,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,213
+2026-03-01,Lagos,Minute Maid Mango,2,24,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,177
+2026-03-01,Kakamega,Maltina Classic,2,14,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,96
+2026-03-03,North Kivu,BOS Ice Tea Peach,2,58,4,Retail / Service,,,BOS Brands,❄️Cold,Tea,,77
+2026-03-03,Gauteng,Sprite Lemon-Lime,2,14,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,274
+2026-03-06,Western Region,Coca-Cola Original,2,34,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,225
+2026-03-06,Nampula,Monster Energy Green,2,22,4,Office Worker,,,Monster Beverage,❄️Cold,Energy Drink,,100
+2026-03-06,Katsina,Ricoffy Original,2,29,5,Engineer / IT,,,Nestlé South Africa,🔥Hot,Coffee,,79
+2026-03-07,Uíge,Big Cola,2,24,4,Healthcare Worker,,,AJE Group,❄️Cold,Carbonated,,192
+2026-03-09,Tharaka,Malta Guinness,2,23,5,Student,,,Diageo (Guinness),❄️Cold,Malt Drink,,309
+2026-03-09,Mpumalanga,Lucozade Energy Orange,1,20,5,Entrepreneur / Trader,,,Suntory,❄️Cold,Sports Drink,,133
+2026-03-11,Greater Accra Region,Lucozade Energy Orange,2,42,5,Healthcare Worker,,,Suntory,❄️Cold,Sports Drink,,250
+2026-03-12,Gauteng,Dano Choco 3-in-1,1,18,5,Student,,,Arla Foods,🔥Hot,Dairy / Cocoa,,134
+2026-03-13,Lagos,Supermalt Original,1,22,4,Student,,,Royal Unibrew,❄️Cold,Malt Drink,,210
+2026-03-15,Amhara,Beta Malt,2,18,5,Retail / Service,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,196
+2026-03-15,Gauteng,Fanta Orange,1,58,4,Public Servant,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,154
+2026-03-15,Enugu,Oros Orange Squash,2,33,5,Engineer / IT,,,Tiger Brands,❄️Cold,Juice,,298
+2026-03-15,Kinshasa,Stoney Tangawizi Ginger Beer,1,36,5,Healthcare Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,142
+2026-03-16,Western Cape,7UP Free,1,31,4,Healthcare Worker,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,210
+2026-03-16,Kinshasa,Dano Choco 3-in-1,1,15,5,Student,,,Arla Foods,❄️Cold,Dairy / Cocoa,,174
+2026-03-19,Tabora,Ceres 100% Apple Juice,2,15,4,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,276
+2026-03-21,Meru,Coca-Cola Zero Sugar,2,23,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,99
+2026-03-24,Gauteng,BOS Ice Tea Peach,1,35,5,Retail / Service,,,BOS Brands,❄️Cold,Tea,,211
+2026-03-26,Luanda,Krest Bitter Lemon,1,25,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,122
+2026-03-27,Kwara,Krest Bitter Lemon,2,26,5,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,186
+2026-03-27,Maputo,Supa Cheetah Energy,2,15,5,Retail / Service,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,139
+2026-03-28,North West,Pepsi Cola,2,29,4,Retail / Service,,,PepsiCo,❄️Cold,Carbonated,,198
+2026-03-29,Mpumalanga,Energade Sports Drink,1,22,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,233
+2026-03-30,Adamawa,Liqui-Fruit Red Grape,1,24,4,Healthcare Worker,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,92
+2026-03-31,Gauteng,Kingsley Cola,2,51,4,Entrepreneur / Trader,,,Kingsley Beverages,❄️Cold,Carbonated,,147
+2026-03-31,Tharaka,Coca-Cola Original,1,21,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,313
+2026-04-01,KwaZulu-Natal,Azam Mango Juice,2,28,4,Entrepreneur / Trader,,,Bakhresa Group,❄️Cold,Juice,,182
+2026-04-02,Rivers,Bold Energy Drink,2,25,5,Healthcare Worker,,,Congo Brands,❄️Cold,Energy Drink,,96
+2026-04-02,Nairobi,Eva Table Water,1,28,4,Office Worker,,,Nigerian Bottling Company,❄️Cold,Mineral Water,,113
+2026-04-03,Nasarawa,Five Roses Ceylon Tea,1,26,5,Office Worker,,,National Brands (AVI),🔥Hot,Tea,,92
+2026-04-04,Amhara,Kaldis Ethiopian Roast,1,41,4,Office Worker,,,Kaldis Coffee,🔥Hot,Coffee,,62
+2026-04-04,Oyo,Nescafé Classic,1,25,4,Office Worker,,,Nestlé,🔥Hot,Coffee,,158
+2026-04-04,Borno,Dano Choco 3-in-1,1,33,5,Retail / Service,,,Arla Foods,❄️Cold,Dairy / Cocoa,,75
+2026-04-04,Mpumalanga,Minute Maid Mango,2,36,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,150
+2026-04-05,Western Cape,Bonaqua Still Water,2,37,4,Public Servant,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,181
+2026-04-05,Volta Region,Pepsi Cola,1,29,5,Student,,,PepsiCo,❄️Cold,Carbonated,,104
+2026-04-05,Oyo,Coca-Cola Original,2,25,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,158
+2026-04-05,Kogi,Coca-Cola Original,2,39,5,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,158
+2026-04-05,Mwanza,Maltina Classic,2,21,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,201
+2026-04-08,Zamfara,Coca-Cola Zero Sugar,2,33,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,144
+2026-04-08,Oyo,MoFaya Energy,1,20,3,Student,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,92
+2026-04-08,Kogi,Red Bull Energy Drink,1,22,5,Student,,,Red Bull GmbH,❄️Cold,Energy Drink,,99
+2026-04-08,Ogun,aQuellé Natural Spring Water,1,14,4,Student,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,96
+2026-04-11,Embu,Azam Mango Juice,1,21,4,Student,,,Bakhresa Group,❄️Cold,Juice,,74
+2026-04-12,Huambo,Maltina Classic,1,14,5,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,92
+2026-04-12,Greater Accra Region,Monster Energy Green,2,22,5,Student,,,Monster Beverage,❄️Cold,Energy Drink,,153
+2026-04-12,Kinshasa,5 Alive Pulpy Orange,0,16,4,Student,,,Nigerian Bottling Company,❄️Cold,Juice,,123
+2026-04-13,Manica,BOS Ice Tea Peach,1,66,5,Retired,,,BOS Brands,❄️Cold,Tea,,117
+2026-04-14,Benue,Chivita 100% Orange,1,25,5,Entrepreneur / Trader,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,112
+2026-04-14,Kano,Keringet Natural Mineral Water,2,54,4,Office Worker,,,Crown Beverages,❄️Cold,Mineral Water,,141
+2026-04-15,Gauteng,Supermalt Original,1,28,4,Office Worker,,,Royal Unibrew,❄️Cold,Malt Drink,,111
+2026-04-17,Sokoto,Supermalt Original,2,35,4,Office Worker,,,Royal Unibrew,❄️Cold,Malt Drink,,166
+2026-04-18,Tshopo,Coca-Cola Original,1,22,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,271
+2026-04-18,Abuja Federal Capital Territory,BOS Ice Tea Peach,1,64,5,Public Servant,,,BOS Brands,❄️Cold,Tea,,90
+2026-04-18,Bauchi,Ceres 100% Apple Juice,2,23,5,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,112
+2026-04-19,Limpopo,Supermalt Original,2,15,4,Student,,,Royal Unibrew,❄️Cold,Malt Drink,,122
+2026-04-19,Gauteng,Minute Maid Mango,1,39,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,231
+2026-04-20,Gombe,Lipton Ice Tea Lemon,2,56,5,Educator,,,PepsiCo,❄️Cold,Tea,,180
+2026-04-20,Niger,Score Energy Drink,2,16,5,Student,,,Chill Beverages,❄️Cold,Energy Drink,,230
+2026-04-20,Gauteng,Fanta Orange,2,32,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,274
+2026-04-20,Eastern Cape,aQuellé Natural Spring Water,1,68,5,Retired,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,144
+2026-04-24,Plateau,Beta Malt,2,28,5,Entrepreneur / Trader,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,138
+2026-04-24,Gauteng,Ceres 100% Apple Juice,2,17,5,Retail / Service,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,109
+2026-04-25,Lagos,Lucozade Energy Orange,1,39,4,Office Worker,,,Suntory,❄️Cold,Sports Drink,,174
+2026-04-26,Lagunes,Lucozade Energy Orange,2,27,5,Entrepreneur / Trader,,,Suntory,❄️Cold,Sports Drink,,114
+2026-04-26,Delta,Amstel Malta,1,22,5,Office Worker,,,Heineken Beverages,❄️Cold,Malt Drink,,220
+2026-04-26,Arusha,Bold Energy Drink,2,20,5,Student,,,Congo Brands,❄️Cold,Energy Drink,,132
+2026-04-27,Lagos,BOS Ice Tea Peach,1,31,4,Office Worker,,,BOS Brands,❄️Cold,Tea,,106
+2026-04-28,Nairobi,Pepsi Cola,1,27,5,Student,,,PepsiCo,❄️Cold,Carbonated,,92
+2026-04-28,Nairobi,BOS Ice Tea Peach,1,31,5,Entrepreneur / Trader,,,BOS Brands,❄️Cold,Tea,,85
+2026-04-29,KwaZulu-Natal,Score Energy Drink,1,27,5,Entrepreneur / Trader,,,Chill Beverages,❄️Cold,Energy Drink,,111
+2026-04-29,Kinshasa,Lucozade Energy Orange,2,28,5,Entrepreneur / Trader,,,Suntory,❄️Cold,Sports Drink,,189
+2026-04-30,Oromia,Beta Malt,2,32,4,Healthcare Worker,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,177
+2026-04-30,KwaZulu-Natal,Stoney Tangawizi Ginger Beer,2,14,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,101
+2026-04-30,Gauteng,Lucozade Energy Orange,1,18,5,Student,,,Suntory,❄️Cold,Sports Drink,,214
+2026-05-03,Abuja Federal Capital Territory,Bonaqua Still Water,2,28,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,212
+2026-05-03,Imo,Powerade Mountain Blast,1,21,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,184
+2026-05-04,Tigray,Nescafé Classic,2,29,4,Educator,,,Nestlé,🔥Hot,Coffee,,170
+2026-05-05,Sassandra-Marahoue,Mirinda Fruity,2,38,3,Student,,,PepsiCo,❄️Cold,Carbonated,,124
+2026-05-05,Imo,Nescafé Classic,1,20,5,Retail / Service,,,Nestlé,🔥Hot,Coffee,,152
+2026-05-06,Dodoma,Ceres 100% Apple Juice,1,23,4,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,229
+2026-05-07,Lagos,Coca-Cola Zero Sugar,0,37,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,80
+2026-05-09,Zaire,THIRSTI Natural Spring Water,2,28,4,Student,,,THIRSTI Water,❄️Cold,Mineral Water,,52
+2026-05-10,Geita,Dano Choco 3-in-1,2,37,4,Entrepreneur / Trader,,,Arla Foods,❄️Cold,Dairy / Cocoa,,136
+2026-05-11,Luanda,Monster Energy Green,1,26,5,Student,,,Monster Beverage,❄️Cold,Energy Drink,,97
+2026-05-11,Cross River,Big Cola,2,26,4,Engineer / IT,,,AJE Group,❄️Cold,Carbonated,,163
+2026-05-12,Bono East Region,Coca-Cola Original,1,37,5,Educator,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,159
+2026-05-12,KwaZulu-Natal,Amstel Malta,2,21,5,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,141
+2026-05-12,Akwa Ibom,Liqui-Fruit Red Grape,2,41,4,Healthcare Worker,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,70
+2026-05-13,Eastern Region,Oros Orange Squash,1,60,4,Public Servant,,,Tiger Brands,❄️Cold,Juice,,143
+2026-05-15,Northern Region,Chivita 100% Orange,1,29,3,Retail / Service,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,193
+2026-05-15,Huambo,Dragon Energy Drink,2,28,4,Student,,,Kingsley Beverages,❄️Cold,Energy Drink,,151
+2026-05-15,Kwango,Dano Choco 3-in-1,1,70,5,Retired,,,Arla Foods,❄️Cold,Dairy / Cocoa,,80
+2026-05-16,Taraba,Dragon Energy Drink,1,28,5,Public Servant,,,Kingsley Beverages,❄️Cold,Energy Drink,,214
+2026-05-16,Imo,Krest Bitter Lemon,1,45,4,Public Servant,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,77
+2026-05-17,Kisumu,Pepsi Cola,1,29,3,Student,,,PepsiCo,❄️Cold,Carbonated,,155
+2026-05-18,Rukwa,Maltina Classic,1,19,4,Entrepreneur / Trader,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,141
+2026-05-18,Kiambu,Supermalt Original,1,37,5,Office Worker,,,Royal Unibrew,❄️Cold,Malt Drink,,132
+2026-05-19,Limpopo,Sprite Lemon-Lime,1,39,4,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,77
+2026-05-19,Oromia,Supermalt Original,1,25,5,Office Worker,,,Royal Unibrew,❄️Cold,Malt Drink,,102
+2026-05-20,Eastern Region,Supermalt Original,2,38,4,Office Worker,,,Royal Unibrew,❄️Cold,Malt Drink,,74
+2026-05-21,Ondo,Powerade Mountain Blast,2,38,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,136
+2026-05-21,Delta,Malta Guinness,1,19,4,Office Worker,,,Diageo (Guinness),❄️Cold,Malt Drink,,137
+2026-05-21,Rukwa,BOS Ice Tea Peach,1,64,4,Retired,,,BOS Brands,❄️Cold,Tea,,51
+2026-05-21,Gauteng,Coca-Cola Original,2,18,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,247
+2026-05-23,KwaZulu-Natal,Supermalt Original,1,46,5,Student,,,Royal Unibrew,❄️Cold,Malt Drink,,114
+2026-05-27,Plateau,Maltina Classic,1,15,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,145
+2026-05-27,Eastern Cape,Chibuku Super Maheu,2,24,5,Office Worker,,,AB InBev Africa,❄️Cold,Traditional Drink,,132
+2026-05-28,Dar-es-salaam,Sprite Lemon-Lime,1,34,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,129
+2026-05-28,Uasin Gishu,Lipton Ice Tea Lemon,1,40,4,Retired,,,PepsiCo,❄️Cold,Tea,,169
+2026-05-28,KwaZulu-Natal,Red Bull Energy Drink,2,22,4,Student,,,Red Bull GmbH,❄️Cold,Energy Drink,,184
+2026-05-28,Mpumalanga,Oros Orange Squash,2,41,4,Retail / Service,,,Tiger Brands,❄️Cold,Juice,,117
+2026-05-29,Lagos,Bold Energy Drink,1,39,5,Retail / Service,,,Congo Brands,❄️Cold,Energy Drink,,162
+2026-05-29,Amhara,Bold Energy Drink,1,42,4,Entrepreneur / Trader,,,Congo Brands,❄️Cold,Energy Drink,,176
+2026-05-29,Kaduna,Amstel Malta,1,22,5,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,115
+2026-05-31,Bauchi,Liqui-Fruit Red Grape,2,56,4,Retired,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,145
+2026-05-31,Amhara,Maltina Classic,1,26,5,Office Worker,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,240
+2026-06-01,Lagos,Mirinda Fruity,2,36,5,Retail / Service,,,PepsiCo,❄️Cold,Carbonated,,202
+2026-06-02,Benue,Lucozade Energy Orange,2,17,4,Student,,,Suntory,❄️Cold,Sports Drink,,141
+2026-06-02,Kakamega,Azam Mango Juice,1,23,5,Student,,,Bakhresa Group,❄️Cold,Juice,,168
+2026-06-03,Addis Ababa,Supa Cheetah Energy,1,20,4,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,190
+2026-06-04,Mombasa,Red Bull Energy Drink,1,21,4,Office Worker,,,Red Bull GmbH,❄️Cold,Energy Drink,,192
+2026-06-06,Oromia,Liqui-Fruit Red Grape,2,14,5,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,98
+2026-06-07,Kaduna,Bonaqua Still Water,2,52,4,Retired,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,235
+2026-06-07,KwaZulu-Natal,Beta Malt,2,21,5,Entrepreneur / Trader,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,92
+2026-06-07,KwaZulu-Natal,Nescafé Classic,2,50,5,Healthcare Worker,,,Nestlé,🔥Hot,Coffee,,168
+2026-06-08,Lunda Norte,5 Alive Pulpy Orange,2,57,4,Student,,,Nigerian Bottling Company,❄️Cold,Juice,,195
+2026-06-08,Gauteng,Energade Sports Drink,1,16,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,182
+2026-06-09,Manica,Big Cola,2,17,3,Student,,,AJE Group,❄️Cold,Carbonated,,179
+2026-06-10,Ashanti Region,Ketepa Pride Tea,2,43,5,Homemaker,,,Kenya Tea Packers,🔥Hot,Tea,,217
+2026-06-11,Jigawa,Dano Choco 3-in-1,1,26,5,Office Worker,,,Arla Foods,❄️Cold,Dairy / Cocoa,,82
+2026-06-11,Katsina,Azam Mango Juice,2,27,5,Retired,,,Bakhresa Group,❄️Cold,Juice,,193
+2026-06-12,Zamfara,Ceres 100% Apple Juice,2,25,5,Engineer / IT,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,212
+2026-06-13,Luanda,Eva Table Water,2,14,5,Student,,,Nigerian Bottling Company,❄️Cold,Mineral Water,,105
+2026-06-13,Makueni,7UP Free,1,43,5,Office Worker,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,150
+2026-06-14,Huíla,THIRSTI Natural Spring Water,2,55,3,Retail / Service,,,THIRSTI Water,❄️Cold,Mineral Water,,119
+2026-06-14,Lagos,Sprite Lemon-Lime,2,19,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,72
+2026-06-17,Haut-Katanga,Supa Cheetah Energy,1,24,4,Educator,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,126
+2026-06-17,KwaZulu-Natal,Minute Maid Mango,1,31,4,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,181
+2026-06-17,Western Cape,Lucozade Energy Orange,1,28,4,Educator,,,Suntory,❄️Cold,Sports Drink,,103
+2026-06-17,Gauteng,Coca-Cola Zero Sugar,1,40,4,Retired,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,157
+2026-06-18,North East Region,Kingsley Cola,2,19,4,Student,,,Kingsley Beverages,❄️Cold,Carbonated,,139
+2026-06-18,Anambra,Monster Energy Green,1,20,4,Office Worker,,,Monster Beverage,❄️Cold,Energy Drink,,68
+2026-06-19,Addis Ababa,Pepsi Cola,2,20,5,Student,,,PepsiCo,❄️Cold,Carbonated,,97
+2026-06-20,Central Region,Bonaqua Still Water,1,21,4,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,185
+2026-06-21,Imo,Keringet Natural Mineral Water,1,54,5,Healthcare Worker,,,Crown Beverages,❄️Cold,Mineral Water,,116
+2026-06-22,Abuja Federal Capital Territory,Malta Guinness,2,32,5,Office Worker,,,Diageo (Guinness),❄️Cold,Malt Drink,,230
+2026-06-24,Comoe,Minute Maid Mango,2,48,4,Public Servant,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,118
+2026-06-25,Kagera,Ricoffy Original,2,37,5,Office Worker,,,Nestlé South Africa,🔥Hot,Coffee,,87
+2026-06-25,North,Sprite Lemon-Lime,1,42,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,190
+2026-06-25,Littoral,Energade Sports Drink,1,28,5,Office Worker,,,Tiger Brands,❄️Cold,Sports Drink,,140
+2026-06-25,Amhara,Oros Orange Squash,1,40,5,Healthcare Worker,,,Tiger Brands,❄️Cold,Juice,,162
+2026-06-26,Tanga,BOS Ice Tea Peach,1,33,5,Healthcare Worker,,,BOS Brands,❄️Cold,Tea,,141
+2026-06-26,Delta,iPRO Hydrate Berry,2,40,4,Retail / Service,,,iPRO Hydrate,❄️Cold,Sports Drink,,146
+2026-06-28,Bié,Ricoffy Original,2,64,5,Retired,,,Nestlé South Africa,🔥Hot,Coffee,,99
+2026-06-29,Western Region,Five Roses Ceylon Tea,2,46,5,Engineer / IT,,,National Brands (AVI),🔥Hot,Tea,,186
+2026-06-29,Lagos,Bonaqua Still Water,2,29,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,129
+2026-07-01,Denguele,Azam Mango Juice,1,14,4,Student,,,Bakhresa Group,❄️Cold,Juice,,125
+2026-07-03,Simiyu,Aquafina Drinking Water,2,33,5,Educator,,,PepsiCo,❄️Cold,Mineral Water,,247
+2026-07-05,Benue,iPRO Hydrate Berry,1,18,5,Student,,,iPRO Hydrate,❄️Cold,Sports Drink,,118
+2026-07-05,Akwa Ibom,Pepsi Cola,2,17,3,Student,,,PepsiCo,❄️Cold,Carbonated,,94
+2026-07-05,Kaduna,Azam Mango Juice,2,46,5,Entrepreneur / Trader,,,Bakhresa Group,❄️Cold,Juice,,224
+2026-07-07,Nairobi,Dano Choco 3-in-1,2,43,5,Retail / Service,,,Arla Foods,🔥Hot,Dairy / Cocoa,,232
+2026-07-08,Nairobi,Fanta Orange,2,48,5,Office Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,252
+2026-07-09,Abuja Federal Capital Territory,Ketepa Pride Tea,1,34,4,Student,,,Kenya Tea Packers,🔥Hot,Tea,,173
+2026-07-09,Abuja Federal Capital Territory,Chibuku Super Maheu,1,16,4,Retail / Service,,,AB InBev Africa,❄️Cold,Traditional Drink,,161
+2026-07-10,Benue,Lipton Ice Tea Lemon,1,34,4,Entrepreneur / Trader,,,PepsiCo,❄️Cold,Tea,,133
+2026-07-12,Dar-es-salaam,Coca-Cola Original,1,19,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,214
+2026-07-14,North-West,Ricoffy Original,1,25,5,Retail / Service,,,Nestlé South Africa,🔥Hot,Coffee,,231
+2026-07-14,Lindi,Freshpak Rooibos Tea,1,18,4,Student,,,National Brands (AVI),🔥Hot,Tea,,93
+2026-07-15,Wajir,Nestlé Pure Life,1,20,4,Student,,,Nestlé,❄️Cold,Mineral Water,,134
+2026-07-16,Trans Nzoia,Stoney Tangawizi Ginger Beer,1,21,5,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,102
+2026-07-16,Edo,Lipton Ice Tea Lemon,2,48,5,Student,,,PepsiCo,❄️Cold,Tea,,85
+2026-07-16,Nampula,Lucozade Energy Orange,1,34,5,Entrepreneur / Trader,,,Suntory,❄️Cold,Sports Drink,,91
+2026-07-18,Garissa,Keringet Natural Mineral Water,1,24,5,Office Worker,,,Crown Beverages,❄️Cold,Mineral Water,,198
+2026-07-18,North West,Ceres 100% Apple Juice,2,25,5,Engineer / IT,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,136
+2026-07-18,Western Cape,Beta Malt,1,17,5,Student,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,128
+2026-07-18,Jigawa,Maltina Classic,2,27,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,135
+2026-07-19,Ashanti Region,Bold Energy Drink,1,18,5,Student,,,Congo Brands,❄️Cold,Energy Drink,,159
+2026-07-20,Osun,MoFaya Energy,2,18,5,Retail / Service,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,151
+2026-07-21,Amhara,Ketepa Pride Tea,1,54,4,Entrepreneur / Trader,,,Kenya Tea Packers,🔥Hot,Tea,,178
+2026-07-22,Gauteng,Bonaqua Still Water,1,15,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,135
+2026-07-23,Limpopo,Aquafina Drinking Water,2,32,5,Student,,,PepsiCo,❄️Cold,Mineral Water,,104
+2026-07-25,Tigray,Fanta Orange,1,14,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,198
+2026-07-25,Mwanza,Sprite Lemon-Lime,2,29,5,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,154
+2026-07-26,Rivers,Dragon Energy Drink,2,15,4,Student,,,Kingsley Beverages,❄️Cold,Energy Drink,,179
+2026-07-27,Kinshasa,Nestlé Pure Life,1,51,4,Educator,,,Nestlé,❄️Cold,Mineral Water,,92
+2026-07-28,Mtwara,Malta Guinness,2,53,5,Healthcare Worker,,,Diageo (Guinness),❄️Cold,Malt Drink,,200
+2026-07-29,Gauteng,Nestlé Pure Life,2,48,4,Healthcare Worker,,,Nestlé,❄️Cold,Mineral Water,,222
+2026-07-29,Nakuru,BOS Ice Tea Peach,1,23,5,Entrepreneur / Trader,,,BOS Brands,❄️Cold,Tea,,172
+2026-07-31,Nasarawa,Energade Sports Drink,2,31,5,Office Worker,,,Tiger Brands,❄️Cold,Sports Drink,,80
+2026-08-02,Uasin Gishu,MoFaya Energy,2,26,5,Healthcare Worker,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,49
+2026-08-02,Kebbi,Chibuku Super Maheu,2,36,4,Office Worker,,,AB InBev Africa,❄️Cold,Traditional Drink,,96
+2026-08-04,Ashanti Region,Lucozade Energy Orange,1,27,5,Entrepreneur / Trader,,,Suntory,❄️Cold,Sports Drink,,88
+2026-08-05,Kaduna,Fanta Orange,2,34,5,Healthcare Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,164
+2026-08-05,Tete,Oros Orange Squash,2,55,4,Retail / Service,,,Tiger Brands,❄️Cold,Juice,,95
+2026-08-05,Bas-Sassandra,Lipton Ice Tea Lemon,1,46,4,Student,,,PepsiCo,❄️Cold,Tea,,155
+2026-08-06,Gauteng,Coca-Cola Zero Sugar,2,17,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,225
+2026-08-06,Western Cape,Chibuku Super Maheu,1,22,4,Student,,,AB InBev Africa,❄️Cold,Traditional Drink,,144
+2026-08-09,Nampula,Big Cola,2,27,5,Student,,,AJE Group,❄️Cold,Carbonated,,205
+2026-08-10,Western Region,Lipton Ice Tea Lemon,1,43,4,Student,,,PepsiCo,❄️Cold,Tea,,171
+2026-08-10,North West,Dragon Energy Drink,1,20,3,Student,,,Kingsley Beverages,❄️Cold,Energy Drink,,92
+2026-08-10,North Kivu,Power Play Energy,2,27,4,Healthcare Worker,,,Coca-Cola Beverages Africa,❄️Cold,Energy Drink,,81
+2026-08-11,KwaZulu-Natal,Amstel Malta,2,33,5,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,205
+2026-08-11,Inhambane,iPRO Hydrate Berry,1,22,4,Office Worker,,,iPRO Hydrate,❄️Cold,Sports Drink,,86
+2026-08-12,Nandi,Chibuku Super Maheu,1,15,4,Student,,,AB InBev Africa,❄️Cold,Traditional Drink,,160
+2026-08-13,Laikipia,Minute Maid Mango,2,35,3,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,186
+2026-08-14,Kinshasa,MoFaya Energy,1,33,5,Office Worker,,,MoFaya Beverage Company,❄️Cold,Energy Drink,,126
+2026-08-14,Kano,Power Play Energy,1,22,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Energy Drink,,84
+2026-08-15,Central Region,Red Bull Energy Drink,2,27,5,Retired,,,Red Bull GmbH,❄️Cold,Energy Drink,,182
+2026-08-15,Baringo,Monster Energy Green,1,39,4,Entrepreneur / Trader,,,Monster Beverage,❄️Cold,Energy Drink,,198
+2026-08-16,Benue,Supa Cheetah Energy,1,30,4,Retail / Service,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,112
+2026-08-16,Western Region,Malta Guinness,1,14,4,Retail / Service,,,Diageo (Guinness),❄️Cold,Malt Drink,,126
+2026-08-16,Somali,Ketepa Pride Tea,2,38,4,Retail / Service,,,Kenya Tea Packers,🔥Hot,Tea,,133
+2026-08-17,KwaZulu-Natal,iPRO Hydrate Berry,2,40,4,Student,,,iPRO Hydrate,❄️Cold,Sports Drink,,52
+2026-08-17,Sokoto,Kingsley Cola,1,19,4,Office Worker,,,Kingsley Beverages,❄️Cold,Carbonated,,70
+2026-08-17,South Kivu,Fanta Orange,1,31,5,Healthcare Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,192
+2026-08-17,Yobe,Ricoffy Original,1,61,5,Retired,,,Nestlé South Africa,🔥Hot,Coffee,,226
+2026-08-18,Uasin Gishu,7UP Free,1,20,5,Retail / Service,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,157
+2026-08-18,Ogun,Supa Cheetah Energy,1,28,4,Engineer / IT,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,170
+2026-08-20,Kwara,Sprite Lemon-Lime,1,37,5,Educator,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,100
+2026-08-21,Tshopo,Mirinda Fruity,2,37,4,Entrepreneur / Trader,,,PepsiCo,❄️Cold,Carbonated,,101
+2026-08-21,Eastern Cape,5 Alive Pulpy Orange,2,34,5,Healthcare Worker,,,Nigerian Bottling Company,❄️Cold,Juice,,145
+2026-08-24,Edo,Supermalt Original,2,45,4,Student,,,Royal Unibrew,❄️Cold,Malt Drink,,134
+2026-08-25,Oti Region,Krest Bitter Lemon,1,34,4,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,75
+2026-08-25,Mpumalanga,Aquafina Drinking Water,2,22,4,Student,,,PepsiCo,❄️Cold,Mineral Water,,195
+2026-08-25,Cuanza Sul,THIRSTI Natural Spring Water,1,19,5,Office Worker,,,THIRSTI Water,❄️Cold,Mineral Water,,160
+2026-08-26,Nasarawa,Freshpak Rooibos Tea,1,31,4,Engineer / IT,,,National Brands (AVI),🔥Hot,Tea,,132
+2026-08-28,Oyo,Ceres 100% Apple Juice,1,27,4,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,143
+2026-08-28,Luanda,Keringet Natural Mineral Water,1,42,5,Office Worker,,,Crown Beverages,❄️Cold,Mineral Water,,128
+2026-08-29,Central Region,Sprite Lemon-Lime,2,18,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,92
+2026-08-29,Eastern Cape,Powerade Mountain Blast,2,28,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,86
+2026-08-29,Katsina,Energade Sports Drink,1,19,5,Entrepreneur / Trader,,,Tiger Brands,❄️Cold,Sports Drink,,114
+2026-08-30,Narok,Ricoffy Original,2,34,5,Office Worker,,,Nestlé South Africa,🔥Hot,Coffee,,82
+2026-08-30,Northern Region,Energade Sports Drink,2,15,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,191
+2026-08-31,Oyo,Red Bull Energy Drink,1,17,5,Student,,,Red Bull GmbH,❄️Cold,Energy Drink,,114
+2026-09-01,Rivers,Coca-Cola Original,2,15,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,178
+2026-09-01,Mpumalanga,Supa Cheetah Energy,1,19,5,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,139
+2026-09-01,North West,Energade Sports Drink,1,23,3,Office Worker,,,Tiger Brands,❄️Cold,Sports Drink,,109
+2026-09-02,Maputo,Mirinda Fruity,2,25,4,Student,,,PepsiCo,❄️Cold,Carbonated,,143
+2026-09-03,Lomami,Lucozade Energy Orange,1,20,4,Entrepreneur / Trader,,,Suntory,❄️Cold,Sports Drink,,101
+2026-09-03,Abia,Coca-Cola Zero Sugar,1,35,4,Public Servant,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,190
+2026-09-03,Taraba,Ricoffy Original,1,25,4,Office Worker,,,Nestlé South Africa,🔥Hot,Coffee,,66
+2026-09-03,Kwara,Azam Mango Juice,2,49,5,Entrepreneur / Trader,,,Bakhresa Group,❄️Cold,Juice,,74
+2026-09-03,Eastern Cape,Dragon Energy Drink,1,29,4,Office Worker,,,Kingsley Beverages,❄️Cold,Energy Drink,,102
+2026-09-05,Kitui,Energade Sports Drink,1,29,5,Retired,,,Tiger Brands,❄️Cold,Sports Drink,,105
+2026-09-05,Lagos,Oros Orange Squash,0,26,5,Office Worker,,,Tiger Brands,❄️Cold,Juice,,124
+2026-09-06,Western Cape,Nescafé Classic,1,20,5,Student,,,Nestlé,🔥Hot,Coffee,,216
+2026-09-07,Isiolo,Supa Cheetah Energy,1,16,4,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,195
+2026-09-08,Adamawa,Eva Table Water,2,41,5,Retail / Service,,,Nigerian Bottling Company,❄️Cold,Mineral Water,,151
+2026-09-08,Central Region,Pepsi Cola,2,33,4,Student,,,PepsiCo,❄️Cold,Carbonated,,99
+2026-09-08,Nairobi,Bold Energy Drink,2,19,3,Student,,,Congo Brands,❄️Cold,Energy Drink,,53
+2026-09-09,Gauteng,Malta Guinness,2,67,4,Entrepreneur / Trader,,,Diageo (Guinness),❄️Cold,Malt Drink,,77
+2026-09-09,Dar-es-salaam,Pepsi Cola,2,55,4,Homemaker,,,PepsiCo,❄️Cold,Carbonated,,130
+2026-09-09,Dar-es-salaam,Amstel Malta,1,63,4,Retired,,,Heineken Beverages,❄️Cold,Malt Drink,,157
+2026-09-10,Sokoto,Liqui-Fruit Red Grape,2,63,4,Public Servant,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,213
+2026-09-12,Mpumalanga,Supa Cheetah Energy,2,20,4,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,143
+2026-09-13,Lagos,Kingsley Cola,1,26,5,Retail / Service,,,Kingsley Beverages,❄️Cold,Carbonated,,159
+2026-09-14,Mombasa,Keringet Natural Mineral Water,1,16,4,Student,,,Crown Beverages,❄️Cold,Mineral Water,,78
+2026-09-15,Kigoma,Fanta Orange,1,21,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,141
+2026-09-16,Mwanza,Oros Orange Squash,2,34,5,Retail / Service,,,Tiger Brands,❄️Cold,Juice,,168
+2026-09-16,Jigawa,Amstel Malta,1,18,5,Student,,,Heineken Beverages,❄️Cold,Malt Drink,,188
+2026-09-18,District Autonome D'Abidjan,Krest Bitter Lemon,2,37,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,64
+2026-09-19,Sofala,Maltina Classic,1,14,4,Student,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,81
+2026-09-20,Ebonyi,Kaldis Ethiopian Roast,1,52,5,Educator,,,Kaldis Coffee,🔥Hot,Coffee,,48
+2026-09-21,Central Region,aQuellé Natural Spring Water,1,14,4,Retail / Service,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,144
+2026-09-22,Nandi,Keringet Natural Mineral Water,2,30,4,Student,,,Crown Beverages,❄️Cold,Mineral Water,,95
+2026-09-22,Western Region,Ricoffy Original,2,46,4,Homemaker,,,Nestlé South Africa,🔥Hot,Coffee,,156
+2026-09-24,Western Cape,7UP Free,1,21,4,Student,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,101
+2026-09-25,Western Cape,Oros Orange Squash,2,44,4,Office Worker,,,Tiger Brands,❄️Cold,Juice,,168
+2026-09-27,Nairobi,Lucozade Energy Orange,2,34,5,Student,,,Suntory,❄️Cold,Sports Drink,,169
+2026-09-27,Cross River,5 Alive Pulpy Orange,1,41,5,Student,,,Nigerian Bottling Company,❄️Cold,Juice,,99
+2026-09-28,Ashanti Region,Dragon Energy Drink,1,29,5,Healthcare Worker,,,Kingsley Beverages,❄️Cold,Energy Drink,,259
+2026-09-29,Central Region,Red Bull Energy Drink,2,19,5,Student,,,Red Bull GmbH,❄️Cold,Energy Drink,,148
+2026-09-29,Murang'a,Krest Bitter Lemon,2,46,4,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,68
+2026-09-30,Mwanza,Amstel Malta,1,30,5,Office Worker,,,Heineken Beverages,❄️Cold,Malt Drink,,218
+2026-10-01,Mtwara,THIRSTI Natural Spring Water,2,70,5,Homemaker,,,THIRSTI Water,❄️Cold,Mineral Water,,183
+2026-10-03,Oromia,Bold Energy Drink,2,25,4,Entrepreneur / Trader,,,Congo Brands,❄️Cold,Energy Drink,,172
+2026-10-03,Western Cape,BOS Ice Tea Peach,2,27,5,Office Worker,,,BOS Brands,❄️Cold,Tea,,108
+2026-10-04,Abuja Federal Capital Territory,Liqui-Fruit Red Grape,2,14,5,Student,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,206
+2026-10-04,Trans Nzoia,Pepsi Cola,1,25,5,Entrepreneur / Trader,,,PepsiCo,❄️Cold,Carbonated,,162
+2026-10-04,Ogun,BOS Ice Tea Peach,1,51,4,Office Worker,,,BOS Brands,❄️Cold,Tea,,72
+2026-10-05,Singida,Amstel Malta,1,34,5,Office Worker,,,Heineken Beverages,❄️Cold,Malt Drink,,87
+2026-10-07,Jigawa,Nestlé Pure Life,1,31,5,Student,,,Nestlé,❄️Cold,Mineral Water,,156
+2026-10-08,Makueni,Score Energy Drink,2,19,5,Student,,,Chill Beverages,❄️Cold,Energy Drink,,146
+2026-10-10,Gauteng,Bonaqua Still Water,2,34,3,Student,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,146
+2026-10-10,Eastern Cape,aQuellé Natural Spring Water,2,25,4,Student,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,135
+2026-10-10,Nasarawa,Monster Energy Green,1,22,4,Student,,,Monster Beverage,❄️Cold,Energy Drink,,139
+2026-10-11,Greater Accra Region,Liqui-Fruit Red Grape,1,29,4,Public Servant,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,152
+2026-10-12,Free State,Monster Energy Green,1,23,3,Retail / Service,,,Monster Beverage,❄️Cold,Energy Drink,,58
+2026-10-13,Tigray,Stoney Tangawizi Ginger Beer,2,42,5,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,88
+2026-10-13,Kaduna,Azam Mango Juice,2,31,5,Engineer / IT,,,Bakhresa Group,❄️Cold,Juice,,208
+2026-10-13,Tanganyika,Lipton Ice Tea Lemon,1,37,5,Healthcare Worker,,,PepsiCo,❄️Cold,Tea,,164
+2026-10-14,Gauteng,Coca-Cola Zero Sugar,2,28,5,Retail / Service,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,212
+2026-10-14,Eastern Cape,Malta Guinness,1,27,5,Office Worker,,,Diageo (Guinness),❄️Cold,Malt Drink,,103
+2026-10-14,Manyara,Beta Malt,1,14,4,Student,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,121
+2026-10-14,Kaskazini Pemba,Mirinda Fruity,2,34,4,Retail / Service,,,PepsiCo,❄️Cold,Carbonated,,144
+2026-10-15,North Kivu,Kaldis Ethiopian Roast,0,43,5,Engineer / IT,,,Kaldis Coffee,🔥Hot,Coffee,,169
+2026-10-15,Meru,Fanta Orange,2,20,4,Entrepreneur / Trader,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,240
+2026-10-15,South,Energade Sports Drink,1,36,4,Student,,,Tiger Brands,❄️Cold,Sports Drink,,135
+2026-10-15,Littoral,Coca-Cola Original,2,42,5,Educator,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,126
+2026-10-16,Kaskazini Pemba,Bonaqua Still Water,1,31,4,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Mineral Water,,220
+2026-10-17,Nyamira,Nestlé Pure Life,1,29,5,Office Worker,,,Nestlé,❄️Cold,Mineral Water,,116
+2026-10-17,Makueni,Krest Bitter Lemon,2,32,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,138
+2026-10-21,Lagos,THIRSTI Natural Spring Water,2,16,4,Student,,,THIRSTI Water,❄️Cold,Mineral Water,,88
+2026-10-22,Morogoro,Fanta Orange,1,15,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,235
+2026-10-23,Kagera,Mirinda Fruity,2,19,3,Entrepreneur / Trader,,,PepsiCo,❄️Cold,Carbonated,,177
+2026-10-24,Beneshangul Gumu,Bold Energy Drink,1,24,5,Homemaker,,,Congo Brands,❄️Cold,Energy Drink,,182
+2026-10-24,Ondo,Supa Cheetah Energy,2,15,5,Student,,,Seven-Up Bottling Company,❄️Cold,Energy Drink,,166
+2026-10-24,Tete,Maltina Classic,1,51,4,Engineer / IT,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,159
+2026-10-24,South,7UP Free,2,54,4,Engineer / IT,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,93
+2026-10-25,Bono East Region,Freshpak Rooibos Tea,2,26,5,Educator,,,National Brands (AVI),🔥Hot,Tea,,193
+2026-10-25,Gauteng,Chivita 100% Orange,1,30,5,Educator,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,165
+2026-10-26,Addis Ababa,Kingsley Cola,1,15,4,Student,,,Kingsley Beverages,❄️Cold,Carbonated,,143
+2026-10-26,Gauteng,Score Energy Drink,2,36,5,Office Worker,,,Chill Beverages,❄️Cold,Energy Drink,,78
+2026-10-27,Lagos,Krest Bitter Lemon,1,43,5,Healthcare Worker,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,157
+2026-10-27,Mombasa,Monster Energy Green,1,29,4,Student,,,Monster Beverage,❄️Cold,Energy Drink,,112
+2026-10-30,Kinshasa,Azam Mango Juice,1,37,5,Retired,,,Bakhresa Group,❄️Cold,Juice,,90
+2026-11-04,Eastern Cape,iPRO Hydrate Berry,2,21,4,Student,,,iPRO Hydrate,❄️Cold,Sports Drink,,90
+2026-11-05,Western Region,5 Alive Pulpy Orange,1,27,4,Student,,,Nigerian Bottling Company,❄️Cold,Juice,,157
+2026-11-06,Bauchi,Fanta Orange,1,14,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,137
+2026-11-06,Mombasa,BOS Ice Tea Peach,2,23,5,Student,,,BOS Brands,❄️Cold,Tea,,158
+2026-11-07,Greater Accra Region,Mirinda Fruity,1,24,4,Office Worker,,,PepsiCo,❄️Cold,Carbonated,,101
+2026-11-08,North West,Dano Choco 3-in-1,2,33,5,Student,,,Arla Foods,❄️Cold,Dairy / Cocoa,,135
+2026-11-08,Mbeya,Minute Maid Mango,0,25,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,106
+2026-11-09,Northern Region,Maltina Classic,2,53,4,Healthcare Worker,,,Nigerian Breweries (Heineken),❄️Cold,Malt Drink,,97
+2026-11-09,Amhara,Minute Maid Mango,1,48,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Juice,,164
+2026-11-10,Bayelsa,aQuellé Natural Spring Water,0,19,4,Retail / Service,,,Ekhamanzi Springs,❄️Cold,Mineral Water,,205
+2026-11-10,Delta,Chivita 100% Orange,0,16,4,Student,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,172
+2026-11-10,Taraba,Krest Bitter Lemon,2,22,5,Student,,,Coca-Cola Beverages Africa,❄️Cold,Carbonated,,96
+2026-11-11,Kajiado,Pepsi Cola,1,37,4,Office Worker,,,PepsiCo,❄️Cold,Carbonated,,222
+2026-11-12,Far North,Lipton Ice Tea Lemon,1,21,5,Retail / Service,,,PepsiCo,❄️Cold,Tea,,99
+2026-11-13,Nairobi,Dano Choco 3-in-1,2,42,5,Engineer / IT,,,Arla Foods,❄️Cold,Dairy / Cocoa,,192
+2026-11-13,Haut-Lomami,Nestlé Pure Life,2,59,5,Office Worker,,,Nestlé,❄️Cold,Mineral Water,,178
+2026-11-16,Greater Accra Region,Ketepa Pride Tea,2,37,4,Student,,,Kenya Tea Packers,🔥Hot,Tea,,133
+2026-11-16,Amhara,Eva Table Water,2,44,5,Retired,,,Nigerian Bottling Company,❄️Cold,Mineral Water,,178
+2026-11-18,Luanda,THIRSTI Natural Spring Water,2,46,5,Student,,,THIRSTI Water,❄️Cold,Mineral Water,,67
+2026-11-19,West Pokot,Powerade Mountain Blast,2,24,4,Student,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,117
+2026-11-20,Addis Ababa,Chivita 100% Orange,2,40,4,Student,,,CHI Limited (Coca-Cola),❄️Cold,Juice,,115
+2026-11-22,Cross River,Azam Mango Juice,2,53,5,Office Worker,,,Bakhresa Group,❄️Cold,Juice,,165
+2026-11-23,Kwilu,Beta Malt,2,14,3,Student,,,International Breweries (AB InBev),❄️Cold,Malt Drink,,128
+2026-11-23,Kinshasa,Powerade Mountain Blast,1,41,4,Engineer / IT,,,Coca-Cola Beverages Africa,❄️Cold,Sports Drink,,191
+2026-11-25,Mandera,Score Energy Drink,1,35,3,Entrepreneur / Trader,,,Chill Beverages,❄️Cold,Energy Drink,,71
+2026-11-26,Haut-Katanga,Ceres 100% Apple Juice,2,27,4,Retail / Service,,,Pioneer Foods (PepsiCo),❄️Cold,Juice,,128
+2026-11-26,Lagos,Five Roses Ceylon Tea,2,25,4,Student,,,National Brands (AVI),🔥Hot,Tea,,78
+2026-11-28,Turkana,Pepsi Cola,2,48,4,Office Worker,,,PepsiCo,❄️Cold,Carbonated,,174
+2026-11-28,Oti Region,7UP Free,1,39,5,Engineer / IT,,,Seven-Up Bottling Company,❄️Cold,Carbonated,,165

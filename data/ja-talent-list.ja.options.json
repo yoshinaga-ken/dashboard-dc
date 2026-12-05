@@ -1,0 +1,324 @@
+{
+  "title": "🎤日本の芸能人・タレント一覧",
+  "locale": "ja",
+  "description": "出身都道府県×職業ジャンル×年代で絞れる日本の芸能人カタログ。お笑い・歌手の有名人シードと存命/故人・芸歴・グループ名を含む。",
+  "dataReference": {
+    "日本の男優一覧@Wikipedia": "https://ja.wikipedia.org/wiki/日本の男優一覧",
+    "日本の女優一覧@Wikipedia": "https://ja.wikipedia.org/wiki/日本の女優一覧",
+    "Category:お笑い芸人@Wikipedia": "https://ja.wikipedia.org/wiki/Category:お笑い芸人",
+    "日本の偉大な音楽アーティスト歴代@musicmachine": "https://www.musicmachine.jp/",
+    "芸歴一覧 芸人編@atwiki": "https://w.atwiki.jp/celebritytalent/pages/10.html",
+    "Wikidata Query Service": "https://query.wikidata.org/"
+  },
+  "common": {
+    "valueUnit": "人",
+    "valueName": "人数",
+    "cntColumnValue": 1
+  },
+  "chartTube": {
+    "defaultVisible": 1,
+    "searchPrefix": "芸能人",
+    "youtubeApiKey": "AIzaSyCI_4NUN-TJkQBHalkRrEqR5Br67gBbarI"
+  },
+  "chartMap": {
+    "i": 1,
+    "defaultVisible": 1,
+    "mapType": "JP"
+  },
+  "chartDate": {
+    "i": 0,
+    "name": "生年",
+    "defaultVisible": 0,
+    "keyLabelFormatDate": "YYYY"
+  },
+  "chartYear": {
+    "i": 0,
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartMonth": {
+    "i": 0,
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": true,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chartSeason": {
+    "i": 0,
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": true,
+    "margins": {
+      "left": 120
+    }
+  },
+  "chartWeek": {
+    "i": 0,
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart1": {
+    "i": 1,
+    "name": "都道府県",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "imagePath": "/dashboard-dc/img/icon/jp",
+    "imageExt": "png"
+  },
+  "chart2": {
+    "i": 2,
+    "name": "市区町村",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "imagePath": null
+  },
+  "chart3": {
+    "i": 3,
+    "name": "👤人物名",
+    "defaultVisible": 1,
+    "chartType": "row",
+    "keyLabelTemplate": "${d[3]}${d[8]}(${d[4]})",
+    "valueLabelTemplate": "",
+    "imagePath": "https://upload.wikimedia.org/wikipedia/${d[15]}",
+    "imagePathColumn": 15,
+    "imageLink": "https://ja.wikipedia.org/wiki/${d.key.replace(/^AI$/, 'AI_(歌手)')}",
+    "imageSize": 80,
+    "order": "dateAsc",
+    "showLabelFilter": 1,
+    "#showStackSelector": 0
+  },
+  "chart4": {
+    "i": 4,
+    "name": "年代",
+    "defaultVisible": 1,
+    "showStackSelector": 1
+  },
+  "chart5": {
+    "i": 5,
+    "name": "職業ジャンル",
+    "defaultVisible": 1
+  },
+  "chart6": {
+    "i": 6,
+    "name": "所属事務所",
+    "defaultVisible": 0
+  },
+  "chart7": {
+    "i": 7,
+    "name": "緯度経度",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "unit": null
+  },
+  "chart8": {
+    "i": 8,
+    "name": "性別",
+    "defaultVisible": 1,
+    "chartType": "pie"
+  },
+  "chart9": {
+    "i": 9,
+    "name": "身長",
+    "defaultVisible": 1,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}cm",
+    "unit": null
+  },
+  "chart10": {
+    "i": 10,
+    "name": "血液型",
+    "defaultVisible": 1,
+    "showLegend": 1,
+    "showStackSelector": 1
+  },
+  "chart11": {
+    "i": 11,
+    "name": "代表作品",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "isDetailLink": 1,
+    "unit": null
+  },
+  "chart12": {
+    "i": 12,
+    "name": "お笑い賞",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "unit": null
+  },
+  "chart13": {
+    "i": 13,
+    "name": "デビュー年",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "unit": null
+  },
+  "chart14": {
+    "i": 14,
+    "name": "Wikidata",
+    "exclude": false,
+    "defaultVisible": 0,
+    "display": "none",
+    "unit": null
+  },
+  "chart15": {
+    "i": 15,
+    "name": "画像",
+    "exclude": false,
+    "defaultVisible": 0,
+    "display": "none",
+    "unit": null
+  },
+  "chart16": {
+    "i": 16,
+    "name": "存命",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "unit": null
+  },
+  "chart17": {
+    "i": 17,
+    "name": "芸歴",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}年",
+    "unit": null
+  },
+  "chart18": {
+    "i": 18,
+    "name": "グループ名",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "isDetailLink": 1,
+    "unit": null
+  },
+  "chart19": {
+    "i": 7,
+    "name": "緯度経度",
+    "exclude": false,
+    "defaultVisible": 0,
+    "display": "none",
+    "unit": null
+  },
+  "layout": {
+    "height": "140%",
+    "panels": [
+      {
+        "row": [
+          {
+            "panel": "chart3",
+            "size": 22
+          },
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 50
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "panel": "tube",
+                "size": 50
+              }
+            ],
+            "size": 37
+          },
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "tabs": ["map", "year"],
+                    "active": "map",
+                    "size": 50
+                  },
+                  {
+                    "tabs": ["month", "season"],
+                    "active": "season",
+                    "size": 50
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart4",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart5",
+                    "size": 50
+                  }
+                ],
+                "size": 50
+              }
+            ],
+            "size": 41
+          }
+        ],
+        "size": 37
+      },
+      {
+        "row": [
+          {
+            "panel": "chart16",
+            "size": 17
+          },
+          {
+            "panel": "chart8",
+            "size": 17
+          },
+          {
+            "panel": "chart9",
+            "size": 33
+          },
+          {
+            "panel": "chart10",
+            "size": 33
+          }
+        ],
+        "size": 13
+      },
+      {
+        "row": [
+          {
+            "panel": "chart11",
+            "size": 50
+          },
+          {
+            "panel": "chart13",
+            "size": 50
+          }
+        ],
+        "size": 25
+      },
+      {
+        "row": [
+          {
+            "panel": "chart17",
+            "size": 50
+          },
+          {
+            "panel": "chart18",
+            "size": 50
+          }
+        ],
+        "size": 25
+      }
+    ]
+  }
+}
