@@ -1,0 +1,501 @@
+Date,State,Product,Gender,Age,⭐Rating,Occupation,Unused,🏢Manufacturer > 🔖Category,🏢Manufacturer,❄️Cold/🔥Hot,🔖Category,Season > Occupation,Units Sold
+2025-12-01,Provence-Alpes-Côte d'Azur,Acqua Panna Still Water,1,21,4,🛍️Retail / Service,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,28
+2025-12-01,Salzburg,Nespresso Volluto,1,60,5,🧑‍🍳Homemaker,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,87
+2025-12-02,Uusimaa,Irn-Bru,2,44,5,🧑‍🎓Student,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,116
+2025-12-02,North Rhine-Westphalia,Gerolsteiner Sprudel,2,53,4,👨‍💼Office Worker,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,112
+2025-12-03,South Moravian Region,Vittel Natural Water,2,23,4,🧑‍💼Self-Employed,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,115
+2025-12-03,Lower Saxony,Pepsi Max,2,67,5,🧓Retired,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,65
+2025-12-04,Vienna,Volvic Natural Mineral Water,1,31,4,🧑‍🏫Educator,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,38
+2025-12-04,Veneto,Tropicana Pure Premium Orange,2,58,4,🧑‍🎓Student,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,123
+2025-12-05,Castilla-La Mancha,Nescafé Dolce Gusto Espresso,1,41,5,👨‍💼Office Worker,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,87
+2025-12-05,Campania,Pepsi Max,2,69,4,🧑‍💼Self-Employed,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,155
+2025-12-05,Balearic Islands,Solán de Cabras,0,36,5,🧑‍🎓Student,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,43
+2025-12-05,Scotland,Lipton Ice Tea Peach,2,20,4,🧑‍⚕️Healthcare Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,161
+2025-12-05,Lazio,Coca-Cola Original,2,40,5,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,136
+2025-12-06,Region of Murcia,Solán de Cabras,2,31,4,👨‍💼Office Worker,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,79
+2025-12-07,South Holland,Lavazza Qualità Oro,2,53,5,🧑‍⚕️Healthcare Worker,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,178
+2025-12-10,Northern Ireland,Kusmi Tea Anastasia,2,33,5,🧑‍🏫Educator,,Orientis Gourmet/Tea,Orientis Gourmet,🔥Hot,Tea,,40
+2025-12-11,Brussels-Capital Region,Nespresso Volluto,1,18,4,🧑‍🎓Student,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,215
+2025-12-11,Centre-Val de Loire,Vittel Natural Water,1,24,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,119
+2025-12-11,Hesse,Solán de Cabras,1,30,5,💻Engineer / IT,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,91
+2025-12-12,Region of Southern Denmark,Monster Energy Green,2,28,5,💻Engineer / IT,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,115
+2025-12-13,Île-de-France,Fuze Tea Green Tea Mango,2,33,5,🛍️Retail / Service,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,136
+2025-12-14,Wales,PG Tips Original,2,28,5,👨‍💼Office Worker,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,55
+2025-12-14,Lesser Poland Voivodeship,Lucozade Energy Orange,2,46,5,👨‍💼Office Worker,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,136
+2025-12-14,Zürich,Monster Energy Green,2,23,5,🧑‍💼Self-Employed,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,73
+2025-12-15,Capital Region of Denmark,Starbucks Frappuccino Mocha,2,47,4,🧑‍🎓Student,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,43
+2025-12-15,Masovian Voivodeship,Nestea Lemon Iced Tea,2,39,4,🧓Retired,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,91
+2025-12-16,Zürich,Red Bull Sugarfree,2,24,5,👨‍💼Office Worker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,77
+2025-12-17,Aragon,7UP Free,1,72,3,👨‍💼Office Worker,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,39
+2025-12-17,Brittany,Sprite Lemon-Lime,2,40,5,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,162
+2025-12-17,Northern Ireland,Nestea Lemon Iced Tea,2,22,5,🧑‍🏫Educator,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,51
+2025-12-18,Sicily,NOCCO BCAA Caribbean,2,36,4,🧑‍💼Self-Employed,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,53
+2025-12-20,Canary Islands,Lavazza Qualità Oro,1,35,4,👨‍💼Office Worker,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,207
+2025-12-20,Saxony-Anhalt,Fuze Tea Green Tea Mango,2,34,5,👨‍💼Office Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,120
+2025-12-20,Scotland,Illy Classico Espresso,1,32,5,🛍️Retail / Service,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,184
+2025-12-21,Moravian-Silesian Region,7UP Free,2,43,4,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,99
+2025-12-22,England,Red Bull Energy Drink,2,18,4,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,63
+2025-12-22,Pomeranian Voivodeship,Red Bull Sugarfree,2,51,5,🧑‍💼Self-Employed,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,128
+2025-12-23,Centre-Val de Loire,Monster Ultra White,2,31,4,🧑‍💼Self-Employed,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,91
+2025-12-23,England,Fuze Tea Green Tea Mango,2,26,5,🧑‍💼Self-Employed,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,100
+2025-12-24,Bern,Acqua Panna Still Water,2,51,4,👨‍💼Office Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,82
+2025-12-26,Saarland,Nespresso Volluto,1,45,4,💻Engineer / IT,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,202
+2025-12-27,South Holland,Costa Coffee Caramel Latte,1,45,5,🧑‍🎓Student,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,100
+2025-12-27,Sardinia,Pepsi Max,1,24,3,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,148
+2025-12-29,Nouvelle-Aquitaine,San Pellegrino Sparkling,2,34,4,👨‍💼Office Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,155
+2025-12-29,Flanders,NOCCO BCAA Caribbean,1,16,4,🧑‍🎓Student,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,94
+2025-12-29,Saxony-Anhalt,Lipton Ice Tea Peach,1,57,5,🧑‍⚕️Healthcare Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,139
+2026-01-02,Sardinia,Vitamin Well Hydrate,1,28,4,🧑‍🏫Educator,,Vitamin Well/Functional Water,Vitamin Well,❄️Cold,Functional Water,,95
+2026-01-02,Grand Est,Fuze Tea Black Tea Peach,1,51,4,💻Engineer / IT,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,135
+2026-01-03,Bourgogne-Franche-Comté,Capri-Sun Orange,2,36,5,🧑‍💼Self-Employed,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,153
+2026-01-04,Lombardy,Illy Classico Espresso,1,31,5,👨‍💼Office Worker,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,156
+2026-01-05,Aargau,Club-Mate Original,1,38,4,🧑‍🎓Student,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,30
+2026-01-06,Aragon,Irn-Bru,2,44,4,💻Engineer / IT,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,87
+2026-01-06,Lombardy,Pepsi Max,2,59,5,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,138
+2026-01-07,Piedmont,Hell Energy Classic,1,45,5,🧑‍🎓Student,,Hell Energy/Energy Drink,Hell Energy,❄️Cold,Energy Drink,,51
+2026-01-07,Bourgogne-Franche-Comté,Red Bull Sugarfree,1,29,4,🧓Retired,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,68
+2026-01-07,Île-de-France,Starbucks Doubleshot Espresso,2,43,3,🧑‍🎓Student,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,34
+2026-01-07,North Rhine-Westphalia,Acqua Panna Still Water,1,21,5,🏛️Public Servant,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,81
+2026-01-08,Northern Ireland,Nescafé Dolce Gusto Espresso,1,40,5,💻Engineer / IT,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,69
+2026-01-08,Saarland,Illy Classico Espresso,2,43,5,🧑‍💼Self-Employed,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,145
+2026-01-08,Community of Madrid,Perrier Sparkling Water,1,72,4,🧓Retired,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,72
+2026-01-08,Tuscany,Gerolsteiner Sprudel,1,65,5,🧓Retired,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,140
+2026-01-08,Greater Poland Voivodeship,Vittel Natural Water,2,43,4,💻Engineer / IT,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,67
+2026-01-09,Sicily,Hell Energy Classic,1,21,4,🧑‍⚕️Healthcare Worker,,Hell Energy/Energy Drink,Hell Energy,❄️Cold,Energy Drink,,71
+2026-01-09,Sardinia,Solán de Cabras,2,56,5,👨‍💼Office Worker,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,97
+2026-01-13,Hauts-de-France,Kusmi Tea Anastasia,2,44,4,🧑‍⚕️Healthcare Worker,,Orientis Gourmet/Tea,Orientis Gourmet,🔥Hot,Tea,,112
+2026-01-15,Thuringia,Red Bull Energy Drink,2,27,4,🧑‍🍳Homemaker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,152
+2026-01-17,Östergötland County,Schweppes Indian Tonic,1,35,4,👨‍💼Office Worker,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,77
+2026-01-17,Piedmont,Pepsi Max,1,32,5,🧑‍⚕️Healthcare Worker,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,71
+2026-01-17,Lesser Poland Voivodeship,Monster Energy Green,2,35,4,🧑‍🏫Educator,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,178
+2026-01-21,Emilia-Romagna,Monster Energy Green,1,18,5,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,124
+2026-01-21,Flanders,Nespresso Volluto,2,43,5,🧑‍🏫Educator,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,187
+2026-01-21,Uppsala County,Nespresso Volluto,2,54,5,🧑‍🏫Educator,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,207
+2026-01-22,Centre-Val de Loire,Lipton Ice Tea Lemon,1,41,4,🧑‍💼Self-Employed,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,57
+2026-01-22,Scotland,Starbucks Doubleshot Espresso,1,29,5,💻Engineer / IT,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,108
+2026-01-24,Schleswig-Holstein,Lipton Ice Tea Lemon,1,42,4,👨‍💼Office Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,52
+2026-01-24,Sicily,Starbucks Frappuccino Mocha,1,38,4,🛍️Retail / Service,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,76
+2026-01-25,Campania,Red Bull Sugarfree,1,17,4,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,124
+2026-01-25,Lazio,Fuze Tea Green Tea Mango,0,42,4,🧑‍🏫Educator,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,68
+2026-01-27,Thuringia,Oasis Tropical,1,77,5,🧓Retired,,Suntory/Juice,Suntory,❄️Cold,Juice,,139
+2026-01-29,Aveiro,Irn-Bru,1,75,3,🧓Retired,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,32
+2026-01-29,Schleswig-Holstein,San Pellegrino Sparkling,1,24,4,🧑‍⚕️Healthcare Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,86
+2026-01-30,Apulia,Kusmi Tea Anastasia,2,28,4,💻Engineer / IT,,Orientis Gourmet/Tea,Orientis Gourmet,🔥Hot,Tea,,130
+2026-01-30,Lublin Voivodeship,Volvic Natural Mineral Water,1,33,4,🧓Retired,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,112
+2026-02-02,Liguria,Twinings Earl Grey,1,35,5,🧑‍⚕️Healthcare Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,91
+2026-02-03,Castile and León,Lucozade Energy Orange,1,16,5,🧑‍🎓Student,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,97
+2026-02-03,Lower Silesian Voivodeship,NOCCO BCAA Caribbean,1,17,5,🧑‍🎓Student,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,82
+2026-02-07,Basque Country,Nestea Lemon Iced Tea,1,60,4,🧑‍🍳Homemaker,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,32
+2026-02-07,Normandy,Red Bull Sugarfree,2,25,4,🛍️Retail / Service,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,67
+2026-02-08,Braga,Sprite Lemon-Lime,1,36,4,🧑‍💼Self-Employed,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,86
+2026-02-08,Scotland,Twinings English Breakfast,2,44,5,🧑‍🍳Homemaker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,124
+2026-02-08,Geneva,Kusmi Tea Anastasia,0,51,3,👨‍💼Office Worker,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,30
+2026-02-08,North Holland,Starbucks Doubleshot Espresso,1,23,5,💻Engineer / IT,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,81
+2026-02-09,Pomeranian Voivodeship,Lipton Ice Tea Peach,1,18,4,🧑‍🎓Student,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,105
+2026-02-09,Wallonia,Orangina Original,1,25,4,👨‍💼Office Worker,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,91
+2026-02-09,Sardinia,Red Bull Energy Drink,1,33,4,🧓Retired,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,193
+2026-02-10,Rhineland-Palatinate,Perrier Sparkling Water,2,78,5,🧓Retired,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,127
+2026-02-11,Lower Silesian Voivodeship,Volvic Natural Mineral Water,1,36,5,🧑‍🎓Student,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,99
+2026-02-12,Centre-Val de Loire,Capri-Sun Orange,1,23,5,🧑‍🎓Student,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,68
+2026-02-13,Normandy,Lipton Ice Tea Peach,2,15,5,🧑‍🎓Student,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,111
+2026-02-13,Berlin,Red Bull Energy Drink,1,24,5,🧑‍💼Self-Employed,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,160
+2026-02-14,Schleswig-Holstein,Schweppes Indian Tonic,2,32,5,🧑‍💼Self-Employed,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,58
+2026-02-17,Aragon,Monster Ultra White,1,33,5,🛍️Retail / Service,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,94
+2026-02-17,Brittany,Lipton Ice Tea Lemon,1,71,4,🧑‍🍳Homemaker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,59
+2026-02-19,Northern Ireland,Oasis Tropical,2,28,5,💻Engineer / IT,,Suntory/Juice,Suntory,❄️Cold,Juice,,58
+2026-02-19,Saxony,Nestea Lemon Iced Tea,0,28,5,💻Engineer / IT,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,74
+2026-02-19,Grand Est,Vittel Natural Water,2,44,5,👨‍💼Office Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,36
+2026-02-20,Lower Silesian Voivodeship,Monster Ultra White,1,39,5,🧑‍💼Self-Employed,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,187
+2026-02-21,Lower Saxony,Lucozade Energy Orange,2,36,4,💻Engineer / IT,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,60
+2026-02-23,Grand Est,Monster Ultra White,2,29,4,🧑‍🏫Educator,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,83
+2026-02-23,Catalonia,Red Bull Energy Drink,1,19,4,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,105
+2026-02-23,Saxony,Lucozade Energy Orange,1,22,5,🧑‍🎓Student,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,100
+2026-02-24,Campania,Coca-Cola Original,1,53,4,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,150
+2026-02-24,Capital Region of Denmark,Pepsi Max,1,32,4,🧓Retired,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,159
+2026-02-25,Lesser Poland Voivodeship,Nestea Lemon Iced Tea,1,48,4,💻Engineer / IT,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,97
+2026-02-27,Saarland,Starbucks Doubleshot Espresso,1,47,4,🧑‍🎓Student,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,107
+2026-02-28,Hamburg,Twinings Earl Grey,2,21,5,💻Engineer / IT,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,93
+2026-02-28,Valencian Community,Red Bull Energy Drink,2,16,5,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,233
+2026-03-03,Pays de la Loire,Lipton Ice Tea Lemon,2,31,4,🛍️Retail / Service,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,58
+2026-03-03,Baden-Württemberg,Starbucks Frappuccino Mocha,1,52,5,🧓Retired,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,134
+2026-03-04,Catalonia,Lavazza Qualità Oro,1,42,5,🛍️Retail / Service,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,90
+2026-03-06,Northern Ireland,Nescafé Dolce Gusto Espresso,2,36,5,👨‍💼Office Worker,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,145
+2026-03-07,Northern Ireland,Kusmi Tea Anastasia,2,59,5,👨‍💼Office Worker,,Orientis Gourmet/Tea,Orientis Gourmet,🔥Hot,Tea,,70
+2026-03-09,Aveiro,Pepsi Max,2,21,3,🛍️Retail / Service,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,130
+2026-03-12,North Ostrobothnia,Monster Ultra White,1,23,4,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,148
+2026-03-12,Plzeň Region,Red Bull Sugarfree,2,19,5,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,201
+2026-03-13,Gelderland,Coca-Cola Original,2,18,5,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,198
+2026-03-13,Prague,Fuze Tea Black Tea Peach,2,37,4,🧓Retired,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,130
+2026-03-14,Flanders,Club-Mate Original,2,48,4,👨‍💼Office Worker,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,118
+2026-03-14,North Ostrobothnia,Illy Classico Espresso,1,44,4,🧑‍💼Self-Employed,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,56
+2026-03-16,Overijssel,Perrier Sparkling Water,2,38,4,🧑‍⚕️Healthcare Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,72
+2026-03-17,Valencian Community,Irn-Bru,2,20,5,👨‍💼Office Worker,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,98
+2026-03-18,Castilla-La Mancha,Granini Orange Juice,2,41,5,🧑‍⚕️Healthcare Worker,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,73
+2026-03-19,Castile and León,Starbucks Frappuccino Mocha,2,24,5,🧑‍🎓Student,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,73
+2026-03-19,Lower Austria,Solán de Cabras,2,44,5,🏛️Public Servant,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,128
+2026-03-19,Lesser Poland Voivodeship,Starbucks Doubleshot Espresso,2,25,5,🛍️Retail / Service,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,169
+2026-03-20,Veneto,Fanta Orange,2,21,4,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,121
+2026-03-24,England,Fanta Orange,1,44,4,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,108
+2026-03-24,Northern Ireland,PG Tips Original,1,46,5,🛍️Retail / Service,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,52
+2026-03-24,Basque Country,Innocent Smoothie Mango & Passion,1,42,4,🧑‍🍳Homemaker,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,139
+2026-03-24,Bavaria,Nestea Lemon Iced Tea,2,77,5,🧓Retired,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,121
+2026-03-25,Basque Country,Costa Coffee Caramel Latte,1,30,5,👨‍💼Office Worker,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,114
+2026-03-25,Apulia,Twinings Earl Grey,1,24,4,💻Engineer / IT,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,102
+2026-03-26,Basque Country,Club-Mate Original,2,18,3,🧑‍🎓Student,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,69
+2026-03-27,Scotland,Lipton Ice Tea Lemon,1,32,4,🧑‍⚕️Healthcare Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,147
+2026-03-29,Rhineland-Palatinate,Pepsi Max,1,48,5,👨‍💼Office Worker,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,219
+2026-04-01,South Holland,Volvic Natural Mineral Water,1,31,3,👨‍💼Office Worker,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,51
+2026-04-01,Bourgogne-Franche-Comté,Coca-Cola Zero Sugar,0,34,4,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,237
+2026-04-01,Provence-Alpes-Côte d'Azur,Starbucks Doubleshot Espresso,2,58,4,🧑‍⚕️Healthcare Worker,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,154
+2026-04-02,Bourgogne-Franche-Comté,Sprite Lemon-Lime,1,24,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,133
+2026-04-02,Berlin,Gerolsteiner Sprudel,2,23,4,🧑‍⚕️Healthcare Worker,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,68
+2026-04-03,Brussels-Capital Region,Lipton Ice Tea Lemon,2,22,5,💻Engineer / IT,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,62
+2026-04-05,Hesse,Twinings English Breakfast,1,25,5,🏛️Public Servant,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,40
+2026-04-06,Lower Silesian Voivodeship,Vitamin Well Hydrate,1,32,4,🏛️Public Servant,,Vitamin Well/Functional Water,Vitamin Well,❄️Cold,Functional Water,,94
+2026-04-06,Sardinia,San Pellegrino Sparkling,2,38,4,🧑‍⚕️Healthcare Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,127
+2026-04-06,Northern Ireland,Coca-Cola Zero Sugar,1,72,4,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,189
+2026-04-06,Silesian Voivodeship,Gerolsteiner Sprudel,1,38,5,🧑‍🎓Student,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,121
+2026-04-07,Pays de la Loire,Granini Orange Juice,1,50,5,🧑‍💼Self-Employed,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,117
+2026-04-07,Mecklenburg-Vorpommern,Fuze Tea Black Tea Peach,2,49,4,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,92
+2026-04-08,Tyrol,Oasis Tropical,2,45,4,🧑‍🎓Student,,Suntory/Juice,Suntory,❄️Cold,Juice,,93
+2026-04-09,Occitanie,Lipton Ice Tea Lemon,2,57,5,🧑‍🎓Student,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,69
+2026-04-10,Hesse,Red Bull Energy Drink,1,40,5,💻Engineer / IT,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,138
+2026-04-12,Stockholm County,PG Tips Original,1,14,4,🧑‍🎓Student,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,58
+2026-04-13,Masovian Voivodeship,7UP Free,0,25,5,👨‍💼Office Worker,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,52
+2026-04-13,Scotland,Red Bull Sugarfree,2,54,4,👨‍💼Office Worker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,156
+2026-04-14,Bremen,Red Bull Sugarfree,2,23,4,👨‍💼Office Worker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,75
+2026-04-15,Lombardy,Vittel Natural Water,2,50,4,🛍️Retail / Service,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,97
+2026-04-16,Northern Ireland,Coca-Cola Zero Sugar,1,23,4,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,115
+2026-04-21,Greater Poland Voivodeship,NOCCO BCAA Caribbean,2,59,4,🧑‍🏫Educator,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,79
+2026-04-22,Bremen,Fuze Tea Green Tea Mango,1,31,4,🧑‍🎓Student,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,92
+2026-04-22,Łódź Voivodeship,Kusmi Tea Anastasia,1,14,5,🧑‍🎓Student,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,76
+2026-04-22,Île-de-France,Starbucks Doubleshot Espresso,1,57,5,🧑‍🎓Student,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,97
+2026-04-23,Overijssel,PG Tips Original,1,65,5,🧓Retired,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,114
+2026-04-23,Scotland,Kusmi Tea Anastasia,2,38,4,🧑‍💼Self-Employed,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,74
+2026-04-25,Wallonia,Irn-Bru,1,67,5,🧓Retired,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,126
+2026-04-25,Northern Ireland,Costa Coffee Caramel Latte,2,67,5,🧓Retired,,The Coca-Cola Company/Coffee,The Coca-Cola Company,❄️Cold,Coffee,,58
+2026-04-26,Provence-Alpes-Côte d'Azur,Starbucks Doubleshot Espresso,2,37,4,💻Engineer / IT,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,138
+2026-04-26,Piedmont,Vittel Natural Water,1,58,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,94
+2026-04-27,Masovian Voivodeship,Granini Orange Juice,2,22,4,🧑‍💼Self-Employed,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,82
+2026-04-27,Rhineland-Palatinate,Innocent Smoothie Mango & Passion,2,54,5,🧑‍🎓Student,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,100
+2026-04-28,North Denmark Region,Orangina Original,2,38,4,👨‍💼Office Worker,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,93
+2026-04-28,Aveiro,Evian Natural Mineral Water,1,49,4,🏛️Public Servant,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,95
+2026-04-29,Veneto,Club-Mate Original,1,36,5,💻Engineer / IT,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,105
+2026-04-29,Lesser Poland Voivodeship,Illy Classico Espresso,2,43,5,👨‍💼Office Worker,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,105
+2026-04-29,Baden-Württemberg,Orangina Original,2,28,4,🧑‍💼Self-Employed,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,121
+2026-05-01,Calabria,Pepsi Max,1,53,5,💻Engineer / IT,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,98
+2026-05-04,Basque Country,Solán de Cabras,1,72,4,🧓Retired,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,107
+2026-05-04,Northern Ireland,Volvic Natural Mineral Water,1,36,5,🧑‍🎓Student,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,152
+2026-05-04,Provence-Alpes-Côte d'Azur,Starbucks Frappuccino Mocha,2,45,4,🏛️Public Servant,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,82
+2026-05-05,Andalusia,Gerolsteiner Sprudel,2,27,5,🛍️Retail / Service,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,176
+2026-05-07,Hauts-de-France,Schweppes Indian Tonic,2,77,5,🧓Retired,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,158
+2026-05-07,Hesse,PG Tips Original,0,14,5,🧑‍🎓Student,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,62
+2026-05-07,North Holland,Monster Ultra White,1,33,5,👨‍💼Office Worker,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,238
+2026-05-08,Castilla-La Mancha,Fuze Tea Black Tea Peach,1,23,4,👨‍💼Office Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,113
+2026-05-08,Castilla-La Mancha,Tropicana Pure Premium Orange,2,21,4,👨‍💼Office Worker,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,97
+2026-05-10,Berlin,Starbucks Doubleshot Espresso,1,55,4,💻Engineer / IT,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,51
+2026-05-10,Bern,Monster Energy Green,2,20,4,🛍️Retail / Service,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,134
+2026-05-10,Galicia,Evian Natural Mineral Water,1,29,5,👨‍💼Office Worker,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,174
+2026-05-11,Lower Austria,7UP Free,2,28,4,🧑‍⚕️Healthcare Worker,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,102
+2026-05-11,Östergötland County,Acqua Panna Still Water,1,43,5,🧑‍⚕️Healthcare Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,50
+2026-05-11,Uppsala County,PG Tips Original,2,49,4,👨‍💼Office Worker,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,55
+2026-05-13,Castilla-La Mancha,Capri-Sun Orange,1,33,5,🛍️Retail / Service,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,195
+2026-05-13,Bremen,Lavazza Qualità Oro,2,30,5,🧑‍🎓Student,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,181
+2026-05-13,Västra Götaland County,Twinings English Breakfast,1,14,5,🧑‍🎓Student,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,120
+2026-05-15,Region of Southern Denmark,Lipton Ice Tea Peach,1,20,5,🛍️Retail / Service,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,94
+2026-05-15,Berlin,Coca-Cola Zero Sugar,2,53,5,🧑‍💼Self-Employed,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,238
+2026-05-16,Porto,Evian Natural Mineral Water,1,31,4,👨‍💼Office Worker,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,176
+2026-05-17,Lower Silesian Voivodeship,Sprite Lemon-Lime,1,40,5,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,94
+2026-05-17,Västra Götaland County,Orangina Original,2,45,5,💻Engineer / IT,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,154
+2026-05-17,Vienna,Oasis Tropical,1,41,5,💻Engineer / IT,,Suntory/Juice,Suntory,❄️Cold,Juice,,120
+2026-05-19,Saxony,Schweppes Indian Tonic,1,38,4,💻Engineer / IT,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,139
+2026-05-19,Bremen,Monster Energy Green,2,33,4,👨‍💼Office Worker,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,155
+2026-05-19,Aargau,Red Bull Energy Drink,1,18,5,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,254
+2026-05-19,Scotland,Starbucks Doubleshot Espresso,1,57,3,🧑‍⚕️Healthcare Worker,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,119
+2026-05-19,Calabria,Lavazza Qualità Oro,2,43,4,👨‍💼Office Worker,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,141
+2026-05-20,Wallonia,Twinings Earl Grey,2,24,5,🧑‍🎓Student,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,135
+2026-05-21,Bavaria,Tropicana Pure Premium Orange,1,42,4,🧓Retired,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,107
+2026-05-23,Valencian Community,PG Tips Original,2,59,3,🧑‍🏫Educator,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,93
+2026-05-24,Vienna,Hell Energy Classic,1,19,3,🧑‍🎓Student,,Hell Energy/Energy Drink,Hell Energy,❄️Cold,Energy Drink,,105
+2026-05-24,Bremen,Lipton Ice Tea Lemon,2,43,4,👨‍💼Office Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,71
+2026-05-25,North Denmark Region,Gerolsteiner Sprudel,2,27,5,👨‍💼Office Worker,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,133
+2026-05-26,North Ostrobothnia,Monster Ultra White,1,26,5,🧑‍🍳Homemaker,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,115
+2026-05-27,Hesse,Red Bull Energy Drink,1,17,4,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,244
+2026-05-27,North Denmark Region,Fanta Orange,2,61,4,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,148
+2026-05-28,England,Costa Coffee Caramel Latte,1,21,5,🧑‍💼Self-Employed,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,141
+2026-05-28,Bourgogne-Franche-Comté,Monster Energy Green,2,23,4,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,86
+2026-05-29,Bourgogne-Franche-Comté,Orangina Original,1,45,4,🧑‍🎓Student,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,82
+2026-05-30,Hesse,Lipton Ice Tea Peach,2,56,5,🛍️Retail / Service,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,210
+2026-05-31,Pays de la Loire,PG Tips Original,1,76,5,🧓Retired,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,67
+2026-06-01,South Holland,Nestea Lemon Iced Tea,1,47,5,🧑‍💼Self-Employed,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,78
+2026-06-02,Lazio,Lucozade Energy Orange,1,20,3,🧑‍🎓Student,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,86
+2026-06-02,Pomeranian Voivodeship,Orangina Original,2,21,4,🛍️Retail / Service,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,101
+2026-06-02,Łódź Voivodeship,Fanta Orange,2,50,4,🛍️Retail / Service,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,114
+2026-06-02,South Moravian Region,Lavazza Qualità Oro,1,46,4,👨‍💼Office Worker,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,105
+2026-06-03,Veneto,Lucozade Energy Orange,1,35,5,🛍️Retail / Service,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,198
+2026-06-03,Vienna,Coca-Cola Original,1,51,4,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,261
+2026-06-04,Occitanie,Coca-Cola Original,2,23,5,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,267
+2026-06-04,Hamburg,Vittel Natural Water,1,33,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,107
+2026-06-05,Northern Ireland,Tropicana Pure Premium Orange,2,43,4,🏛️Public Servant,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,149
+2026-06-05,Vaud,Twinings English Breakfast,2,48,4,🧑‍🎓Student,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,55
+2026-06-06,Schleswig-Holstein,PG Tips Original,1,37,4,💻Engineer / IT,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,122
+2026-06-07,Rhineland-Palatinate,Club-Mate Original,2,52,5,🧑‍💼Self-Employed,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,162
+2026-06-07,Region of Murcia,Nespresso Volluto,0,36,5,💻Engineer / IT,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,109
+2026-06-07,Community of Madrid,Lucozade Energy Orange,0,32,4,🧑‍💼Self-Employed,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,74
+2026-06-07,Limburg,Hell Energy Classic,1,44,4,🛍️Retail / Service,,Hell Energy/Energy Drink,Hell Energy,❄️Cold,Energy Drink,,82
+2026-06-08,Scotland,Acqua Panna Still Water,2,37,4,👨‍💼Office Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,60
+2026-06-09,North Rhine-Westphalia,Lipton Ice Tea Lemon,1,53,5,🧓Retired,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,111
+2026-06-09,Campania,Red Bull Sugarfree,1,41,4,👨‍💼Office Worker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,159
+2026-06-10,Northern Ireland,Schweppes Indian Tonic,2,37,4,🧑‍💼Self-Employed,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,77
+2026-06-10,Berlin,Illy Classico Espresso,2,48,4,👨‍💼Office Worker,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,121
+2026-06-10,Masovian Voivodeship,San Pellegrino Sparkling,2,31,5,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,123
+2026-06-11,Northern Ireland,Innocent Smoothie Mango & Passion,2,30,5,🧑‍💼Self-Employed,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,115
+2026-06-13,Bern,Illy Classico Espresso,2,48,5,👨‍💼Office Worker,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,144
+2026-06-13,Mecklenburg-Vorpommern,Innocent Smoothie Mango & Passion,1,30,5,🛍️Retail / Service,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,96
+2026-06-13,Scotland,Monster Ultra White,1,16,5,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,280
+2026-06-14,Southwest Finland,NOCCO BCAA Caribbean,1,23,4,💻Engineer / IT,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,187
+2026-06-14,Northern Ireland,Twinings Earl Grey,1,42,4,🛍️Retail / Service,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,108
+2026-06-17,Île-de-France,Twinings Earl Grey,1,36,4,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,70
+2026-06-17,Apulia,Nescafé Dolce Gusto Espresso,1,37,5,💻Engineer / IT,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,187
+2026-06-22,Occitanie,Red Bull Energy Drink,2,27,4,💻Engineer / IT,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,134
+2026-06-23,Thuringia,Twinings English Breakfast,2,23,5,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,54
+2026-06-24,Castilla-La Mancha,Sprite Lemon-Lime,0,36,4,🏛️Public Servant,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,61
+2026-06-24,Lower Saxony,Fuze Tea Green Tea Mango,2,14,5,🧑‍🎓Student,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,111
+2026-06-25,Greater Poland Voivodeship,Vittel Natural Water,1,21,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,90
+2026-06-25,Canary Islands,Innocent Smoothie Mango & Passion,1,17,4,🧑‍🎓Student,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,105
+2026-06-26,North Rhine-Westphalia,Fuze Tea Black Tea Peach,1,63,4,🧓Retired,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,189
+2026-06-27,Central Denmark Region,Coca-Cola Zero Sugar,2,26,5,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,255
+2026-06-27,Rhineland-Palatinate,Nestea Lemon Iced Tea,2,24,4,👨‍💼Office Worker,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,75
+2026-06-28,Region of Murcia,Coca-Cola Original,2,27,4,🧑‍💼Self-Employed,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,121
+2026-06-28,Balearic Islands,Oasis Tropical,2,34,4,👨‍💼Office Worker,,Suntory/Juice,Suntory,❄️Cold,Juice,,116
+2026-06-29,Lombardy,Oasis Tropical,1,46,5,🧑‍⚕️Healthcare Worker,,Suntory/Juice,Suntory,❄️Cold,Juice,,63
+2026-06-29,North Rhine-Westphalia,NOCCO BCAA Caribbean,2,24,5,🧑‍🎓Student,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,148
+2026-06-29,Pays de la Loire,Costa Coffee Caramel Latte,2,27,4,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Coffee,The Coca-Cola Company,❄️Cold,Coffee,,169
+2026-06-30,Masovian Voivodeship,Twinings English Breakfast,1,42,4,🧑‍⚕️Healthcare Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,88
+2026-06-30,Capital Region of Denmark,Starbucks Doubleshot Espresso,1,23,4,🧑‍🍳Homemaker,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,174
+2026-06-30,Hesse,Coca-Cola Zero Sugar,1,24,4,🏛️Public Servant,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,250
+2026-07-01,Pays de la Loire,Hell Energy Classic,1,23,4,💻Engineer / IT,,Hell Energy/Energy Drink,Hell Energy,❄️Cold,Energy Drink,,158
+2026-07-02,Île-de-France,Tropicana Pure Premium Orange,1,64,5,🧓Retired,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,163
+2026-07-02,Prague,Sprite Lemon-Lime,2,18,5,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,210
+2026-07-03,Castile and León,Lavazza Qualità Oro,1,28,5,👨‍💼Office Worker,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,132
+2026-07-04,Limburg,Vittel Natural Water,1,30,5,👨‍💼Office Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,85
+2026-07-05,Baden-Württemberg,Gerolsteiner Sprudel,1,35,5,👨‍💼Office Worker,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,120
+2026-07-05,England,Acqua Panna Still Water,2,14,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,123
+2026-07-07,Saarland,Red Bull Sugarfree,1,16,5,🛍️Retail / Service,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,180
+2026-07-08,Bourgogne-Franche-Comté,Lavazza Qualità Oro,1,78,5,🧓Retired,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,170
+2026-07-10,Canary Islands,Schweppes Indian Tonic,1,48,5,🧑‍⚕️Healthcare Worker,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,81
+2026-07-11,Castile and León,Fuze Tea Green Tea Mango,2,58,5,👨‍💼Office Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,100
+2026-07-12,Campania,Twinings Earl Grey,1,42,4,💻Engineer / IT,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,50
+2026-07-12,Limburg,Starbucks Doubleshot Espresso,1,50,5,🧑‍🏫Educator,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,106
+2026-07-12,North Rhine-Westphalia,Acqua Panna Still Water,2,38,4,💻Engineer / IT,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,60
+2026-07-12,Central Bohemian Region,Red Bull Sugarfree,2,21,4,🧓Retired,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,243
+2026-07-12,South Holland,Lucozade Energy Orange,2,17,4,🛍️Retail / Service,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,169
+2026-07-13,Flanders,Capri-Sun Orange,1,61,4,👨‍💼Office Worker,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,154
+2026-07-13,Emilia-Romagna,Lavazza Qualità Oro,1,39,5,🧑‍🎓Student,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,145
+2026-07-13,Greater Poland Voivodeship,Red Bull Sugarfree,1,21,5,🧑‍🏫Educator,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,115
+2026-07-13,Lesser Poland Voivodeship,Fanta Orange,2,33,5,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,219
+2026-07-14,England,Perrier Sparkling Water,1,56,5,💻Engineer / IT,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,177
+2026-07-14,Wales,Monster Energy Green,1,31,4,🛍️Retail / Service,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,196
+2026-07-17,North Rhine-Westphalia,7UP Free,1,18,4,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,115
+2026-07-17,Centre-Val de Loire,Lucozade Energy Orange,2,17,4,🧑‍🎓Student,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,53
+2026-07-18,North Brabant,Gerolsteiner Sprudel,1,39,5,🧑‍🎓Student,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,187
+2026-07-18,Nouvelle-Aquitaine,Schweppes Indian Tonic,1,59,5,💻Engineer / IT,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,88
+2026-07-18,Pirkanmaa,Monster Ultra White,2,20,4,🏛️Public Servant,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,229
+2026-07-19,Stockholm County,Nespresso Volluto,2,39,4,👨‍💼Office Worker,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,83
+2026-07-19,Community of Madrid,Twinings Earl Grey,1,20,4,🧑‍🎓Student,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,132
+2026-07-20,Saarland,Capri-Sun Orange,1,26,4,🛍️Retail / Service,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,210
+2026-07-21,Wales,Oasis Tropical,1,39,5,🛍️Retail / Service,,Suntory/Juice,Suntory,❄️Cold,Juice,,123
+2026-07-22,Wales,Illy Classico Espresso,2,49,4,👨‍💼Office Worker,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,140
+2026-07-22,Vienna,Pepsi Max,0,24,4,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,226
+2026-07-22,Pays de la Loire,Twinings Earl Grey,2,35,5,💻Engineer / IT,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,61
+2026-07-24,Grand Est,Evian Natural Mineral Water,2,34,4,🧑‍🎓Student,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,156
+2026-07-24,North Rhine-Westphalia,Fanta Orange,1,15,5,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,124
+2026-07-25,Nouvelle-Aquitaine,PG Tips Original,2,25,4,🛍️Retail / Service,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,55
+2026-07-26,Sardinia,Tropicana Pure Premium Orange,1,15,4,🧑‍🎓Student,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,93
+2026-07-27,Wales,7UP Free,2,34,4,🧑‍💼Self-Employed,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,170
+2026-07-28,Geneva,Coca-Cola Zero Sugar,2,23,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,284
+2026-07-28,Sicily,Lipton Ice Tea Lemon,2,22,4,👨‍💼Office Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,163
+2026-07-30,Brandenburg,Coca-Cola Original,1,34,4,🏛️Public Servant,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,239
+2026-07-31,Grand Est,Costa Coffee Caramel Latte,1,57,5,👨‍💼Office Worker,,The Coca-Cola Company/Coffee,The Coca-Cola Company,❄️Cold,Coffee,,123
+2026-08-01,Sardinia,Schweppes Indian Tonic,1,16,5,🛍️Retail / Service,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,189
+2026-08-02,Mecklenburg-Vorpommern,Starbucks Frappuccino Mocha,1,41,5,🏛️Public Servant,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,211
+2026-08-05,Hauts-de-France,Innocent Smoothie Mango & Passion,1,30,5,🛍️Retail / Service,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,90
+2026-08-06,Auvergne-Rhône-Alpes,Coca-Cola Original,1,27,5,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,306
+2026-08-07,Provence-Alpes-Côte d'Azur,Irn-Bru,1,59,4,👨‍💼Office Worker,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,67
+2026-08-09,Geneva,Coca-Cola Zero Sugar,2,29,5,🏛️Public Servant,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,297
+2026-08-11,Aargau,Coca-Cola Original,2,41,5,🧑‍🏫Educator,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,273
+2026-08-11,Scotland,Schweppes Indian Tonic,2,41,4,💻Engineer / IT,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,49
+2026-08-12,Flanders,Lipton Ice Tea Peach,2,28,4,🧑‍💼Self-Employed,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,152
+2026-08-13,Apulia,Innocent Smoothie Mango & Passion,1,43,4,🛍️Retail / Service,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,134
+2026-08-14,Tuscany,Red Bull Sugarfree,1,18,4,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,181
+2026-08-14,Apulia,Tropicana Pure Premium Orange,2,15,4,🧑‍🎓Student,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,68
+2026-08-16,Campania,Perrier Sparkling Water,1,35,4,🧑‍💼Self-Employed,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,173
+2026-08-17,Västra Götaland County,Illy Classico Espresso,1,41,4,🧑‍💼Self-Employed,,Illycaffè/Coffee,Illycaffè,🔥Hot,Coffee,,119
+2026-08-17,Provence-Alpes-Côte d'Azur,Tropicana Pure Premium Orange,1,53,4,🧑‍🎓Student,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,159
+2026-08-17,Brittany,Capri-Sun Orange,2,35,4,💻Engineer / IT,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,169
+2026-08-18,Hamburg,Sprite Lemon-Lime,1,16,5,🛍️Retail / Service,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,175
+2026-08-18,Piedmont,Capri-Sun Orange,2,32,5,👨‍💼Office Worker,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,147
+2026-08-19,Northern Ireland,Perrier Sparkling Water,1,37,5,💻Engineer / IT,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,78
+2026-08-19,Rhineland-Palatinate,Solán de Cabras,1,38,5,🧓Retired,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,148
+2026-08-20,Community of Madrid,Red Bull Sugarfree,2,44,5,🧑‍🏫Educator,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,274
+2026-08-20,Mecklenburg-Vorpommern,Red Bull Energy Drink,1,49,5,🧑‍💼Self-Employed,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,231
+2026-08-21,Łódź Voivodeship,Granini Orange Juice,2,38,5,👨‍💼Office Worker,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,208
+2026-08-23,Lombardy,Nescafé Dolce Gusto Espresso,1,50,4,🛍️Retail / Service,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,127
+2026-08-25,Aargau,Club-Mate Original,2,58,4,🧑‍💼Self-Employed,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,122
+2026-08-25,Emilia-Romagna,Oasis Tropical,1,34,3,🛍️Retail / Service,,Suntory/Juice,Suntory,❄️Cold,Juice,,86
+2026-08-27,Lazio,Fuze Tea Green Tea Mango,2,21,5,🏛️Public Servant,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,222
+2026-08-29,Skåne County,Starbucks Frappuccino Mocha,1,15,4,🛍️Retail / Service,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,215
+2026-08-29,England,Nescafé Dolce Gusto Espresso,1,44,5,🧑‍🎓Student,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,92
+2026-08-30,Pomeranian Voivodeship,Coca-Cola Original,2,66,5,🧓Retired,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,307
+2026-08-31,Lesser Poland Voivodeship,Fanta Orange,1,21,5,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,199
+2026-08-31,Overijssel,Perrier Sparkling Water,2,67,3,🧓Retired,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,205
+2026-09-01,England,Starbucks Doubleshot Espresso,2,54,4,🛍️Retail / Service,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,146
+2026-09-02,Lower Silesian Voivodeship,Vitamin Well Hydrate,2,54,5,💻Engineer / IT,,Vitamin Well/Functional Water,Vitamin Well,❄️Cold,Functional Water,,82
+2026-09-02,Gelderland,7UP Free,2,49,3,💻Engineer / IT,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,102
+2026-09-03,Hamburg,Coca-Cola Zero Sugar,1,43,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,223
+2026-09-04,Bourgogne-Franche-Comté,Lucozade Energy Orange,1,18,4,🧑‍🎓Student,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,40
+2026-09-05,Calabria,San Pellegrino Sparkling,1,53,5,👨‍💼Office Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,186
+2026-09-05,Lower Saxony,Twinings English Breakfast,2,54,4,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,67
+2026-09-06,Normandy,Vittel Natural Water,1,48,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,123
+2026-09-08,Lower Saxony,Gerolsteiner Sprudel,1,27,5,💻Engineer / IT,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,66
+2026-09-08,Brittany,Lavazza Qualità Oro,2,24,5,🧑‍💼Self-Employed,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,105
+2026-09-09,Wales,Orangina Original,0,50,4,🧑‍🏫Educator,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,113
+2026-09-09,Mecklenburg-Vorpommern,Pepsi Max,2,31,5,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,199
+2026-09-09,Castile and León,Sprite Lemon-Lime,2,26,4,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,171
+2026-09-10,Bremen,Lipton Ice Tea Peach,2,44,4,👨‍💼Office Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,134
+2026-09-10,Vienna,Capri-Sun Orange,2,50,4,🧑‍🎓Student,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,176
+2026-09-10,North Rhine-Westphalia,Monster Ultra White,1,20,5,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,76
+2026-09-10,Catalonia,Oasis Tropical,2,45,4,🛍️Retail / Service,,Suntory/Juice,Suntory,❄️Cold,Juice,,130
+2026-09-10,Gelderland,Capri-Sun Orange,2,32,4,🛍️Retail / Service,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,86
+2026-09-11,Canary Islands,Lucozade Energy Orange,1,24,5,💻Engineer / IT,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,156
+2026-09-11,Berlin,Nescafé Dolce Gusto Espresso,2,42,5,💻Engineer / IT,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,187
+2026-09-12,Upper Austria,Coca-Cola Zero Sugar,1,37,4,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,83
+2026-09-12,South Moravian Region,Lavazza Qualità Oro,1,48,5,🧑‍🏫Educator,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,187
+2026-09-12,Apulia,Gerolsteiner Sprudel,2,76,4,🧓Retired,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,151
+2026-09-13,Northern Ireland,Lipton Ice Tea Lemon,2,38,5,🧑‍⚕️Healthcare Worker,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,60
+2026-09-13,Plzeň Region,Schweppes Indian Tonic,2,20,4,🧑‍🎓Student,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,107
+2026-09-14,Wales,Kusmi Tea Anastasia,1,21,5,🏛️Public Servant,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,80
+2026-09-15,Berlin,Granini Orange Juice,2,20,5,🧑‍🎓Student,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,130
+2026-09-16,Provence-Alpes-Côte d'Azur,Nescafé Dolce Gusto Espresso,1,22,5,👨‍💼Office Worker,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,192
+2026-09-16,Brussels-Capital Region,Fuze Tea Green Tea Mango,2,48,5,👨‍💼Office Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,144
+2026-09-17,Aveiro,Fuze Tea Black Tea Peach,1,30,5,👨‍💼Office Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,80
+2026-09-18,Region of Murcia,Sprite Lemon-Lime,2,45,5,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,186
+2026-09-19,Sardinia,Schweppes Indian Tonic,2,59,4,💻Engineer / IT,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,97
+2026-09-19,Apulia,Lucozade Energy Orange,1,28,4,💻Engineer / IT,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,79
+2026-09-20,Piedmont,Fanta Orange,1,32,5,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,87
+2026-09-21,Region of Murcia,Twinings Earl Grey,1,46,4,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,129
+2026-09-21,Hauts-de-France,Coca-Cola Zero Sugar,1,15,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,232
+2026-09-21,Saxony,Fuze Tea Black Tea Peach,2,30,4,🧑‍🏫Educator,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,163
+2026-09-22,Greater Poland Voivodeship,Orangina Original,2,44,4,🛍️Retail / Service,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,57
+2026-09-23,North Ostrobothnia,Lucozade Energy Orange,2,25,4,🧑‍💼Self-Employed,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,91
+2026-09-25,Bourgogne-Franche-Comté,Oasis Tropical,2,40,4,🧑‍⚕️Healthcare Worker,,Suntory/Juice,Suntory,❄️Cold,Juice,,74
+2026-09-26,Sardinia,Kusmi Tea Anastasia,1,25,4,🧑‍⚕️Healthcare Worker,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,56
+2026-09-27,Lower Silesian Voivodeship,Coca-Cola Zero Sugar,2,43,5,🏛️Public Servant,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,163
+2026-09-27,Hauts-de-France,Perrier Sparkling Water,2,33,4,💻Engineer / IT,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,149
+2026-09-28,Apulia,Starbucks Doubleshot Espresso,1,21,4,🏛️Public Servant,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,165
+2026-10-01,Centre-Val de Loire,Red Bull Sugarfree,2,35,5,💻Engineer / IT,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,196
+2026-10-01,Łódź Voivodeship,Nespresso Volluto,2,38,4,🧑‍🎓Student,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,130
+2026-10-01,Wales,Fuze Tea Black Tea Peach,1,23,5,🧑‍🎓Student,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,204
+2026-10-01,Saxony-Anhalt,Fuze Tea Black Tea Peach,2,49,4,🧑‍🎓Student,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,99
+2026-10-02,Berlin,Twinings Earl Grey,2,32,5,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,120
+2026-10-02,Northern Ireland,Oasis Tropical,2,33,5,🏛️Public Servant,,Suntory/Juice,Suntory,❄️Cold,Juice,,70
+2026-10-02,Bavaria,Coca-Cola Zero Sugar,0,32,4,🧑‍💼Self-Employed,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,102
+2026-10-02,Emilia-Romagna,Red Bull Energy Drink,2,68,5,🧓Retired,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,228
+2026-10-03,Castilla-La Mancha,Perrier Sparkling Water,1,17,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,158
+2026-10-06,Pays de la Loire,San Pellegrino Sparkling,2,30,5,🧑‍⚕️Healthcare Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,187
+2026-10-06,Hauts-de-France,Gerolsteiner Sprudel,1,42,5,👨‍💼Office Worker,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,182
+2026-10-06,England,Nespresso Volluto,1,55,5,👨‍💼Office Worker,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,140
+2026-10-07,Wales,7UP Free,2,46,4,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,132
+2026-10-07,Geneva,Capri-Sun Orange,1,53,5,👨‍💼Office Worker,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,100
+2026-10-07,Masovian Voivodeship,Kusmi Tea Anastasia,1,44,5,👨‍💼Office Worker,,Orientis Gourmet/Tea,Orientis Gourmet,🔥Hot,Tea,,40
+2026-10-08,Piedmont,Solán de Cabras,2,22,5,👨‍💼Office Worker,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,72
+2026-10-08,Gelderland,Lipton Ice Tea Lemon,2,41,4,🧑‍🏫Educator,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,113
+2026-10-09,Lazio,Schweppes Indian Tonic,1,26,5,🧑‍🍳Homemaker,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,87
+2026-10-09,Auvergne-Rhône-Alpes,Solán de Cabras,2,30,4,💻Engineer / IT,,Mahou San Miguel/Mineral Water,Mahou San Miguel,❄️Cold,Mineral Water,,59
+2026-10-11,Community of Madrid,Twinings Earl Grey,1,37,5,🧑‍💼Self-Employed,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,42
+2026-10-11,Pomeranian Voivodeship,Volvic Natural Mineral Water,1,15,4,🧑‍🎓Student,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,106
+2026-10-11,South Holland,Orangina Original,2,53,4,🧑‍🎓Student,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,68
+2026-10-12,Hauts-de-France,Lipton Ice Tea Peach,2,57,5,💻Engineer / IT,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,92
+2026-10-13,Hesse,Gerolsteiner Sprudel,1,45,4,💻Engineer / IT,,Gerolsteiner Brunnen/Mineral Water,Gerolsteiner Brunnen,❄️Cold,Mineral Water,,122
+2026-10-13,Saarland,Innocent Smoothie Mango & Passion,2,24,5,👨‍💼Office Worker,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,66
+2026-10-15,Piedmont,PG Tips Original,2,43,4,👨‍💼Office Worker,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,86
+2026-10-17,Hauts-de-France,Red Bull Sugarfree,1,21,4,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,144
+2026-10-17,Northern Ireland,Perrier Sparkling Water,1,30,5,🛍️Retail / Service,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,72
+2026-10-18,Valencian Community,Twinings English Breakfast,2,43,5,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,70
+2026-10-18,Hauts-de-France,Granini Orange Juice,2,56,4,🧓Retired,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,154
+2026-10-18,Wales,Red Bull Sugarfree,1,35,4,🧑‍💼Self-Employed,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,168
+2026-10-18,Lower Silesian Voivodeship,Kusmi Tea Anastasia,1,24,4,🏛️Public Servant,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,40
+2026-10-19,Aragon,Coca-Cola Zero Sugar,1,31,5,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,153
+2026-10-22,Auvergne-Rhône-Alpes,Irn-Bru,2,44,4,🧑‍⚕️Healthcare Worker,,A.G. Barr/Carbonated,A.G. Barr,❄️Cold,Carbonated,,115
+2026-10-24,Rhineland-Palatinate,Club-Mate Original,1,25,5,💻Engineer / IT,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,126
+2026-10-24,Region Zealand,Perrier Sparkling Water,1,48,4,🧑‍🎓Student,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,161
+2026-10-24,Centre-Val de Loire,Twinings Earl Grey,2,36,5,🧑‍🎓Student,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,105
+2026-10-25,Bern,NOCCO BCAA Caribbean,1,38,5,🧑‍💼Self-Employed,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,104
+2026-10-25,Southwest Finland,Coca-Cola Zero Sugar,1,35,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,130
+2026-10-26,South Holland,Coca-Cola Original,2,50,5,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,282
+2026-10-27,Lower Saxony,Red Bull Sugarfree,1,21,4,👨‍💼Office Worker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,137
+2026-10-27,Scotland,Twinings Earl Grey,2,16,4,🧑‍🎓Student,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,95
+2026-10-27,Hamburg,Starbucks Doubleshot Espresso,1,52,5,👨‍💼Office Worker,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,57
+2026-10-29,Masovian Voivodeship,Kusmi Tea Anastasia,2,59,5,🛍️Retail / Service,,Orientis Gourmet/Tea,Orientis Gourmet,❄️Cold,Tea,,75
+2026-10-29,Scotland,NOCCO BCAA Caribbean,1,24,4,👨‍💼Office Worker,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,40
+2026-10-29,England,Coca-Cola Zero Sugar,1,20,4,🧑‍💼Self-Employed,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,110
+2026-10-29,Bourgogne-Franche-Comté,Club-Mate Original,1,31,4,👨‍💼Office Worker,,Loscher/Carbonated,Loscher,❄️Cold,Carbonated,,126
+2026-10-29,Bremen,PG Tips Original,2,49,4,👨‍💼Office Worker,,Lipton Teas and Infusions/Tea,Lipton Teas and Infusions,🔥Hot,Tea,,40
+2026-10-30,Provence-Alpes-Côte d'Azur,Nespresso Volluto,1,46,4,🧑‍🎓Student,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,139
+2026-10-30,Sardinia,Vitamin Well Hydrate,2,55,4,👨‍💼Office Worker,,Vitamin Well/Functional Water,Vitamin Well,❄️Cold,Functional Water,,62
+2026-10-31,Lower Austria,Monster Ultra White,1,25,5,🧑‍⚕️Healthcare Worker,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,98
+2026-11-01,North Holland,Starbucks Doubleshot Espresso,2,46,4,🧑‍⚕️Healthcare Worker,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,130
+2026-11-01,Silesian Voivodeship,Costa Coffee Caramel Latte,1,49,5,🧑‍💼Self-Employed,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,133
+2026-11-02,Braga,Monster Energy Green,1,24,4,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,200
+2026-11-02,Aargau,Starbucks Frappuccino Mocha,2,31,4,🧑‍🎓Student,,PepsiCo/Coffee,PepsiCo,❄️Cold,Coffee,,140
+2026-11-02,Castilla-La Mancha,Fanta Orange,2,17,4,🛍️Retail / Service,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,167
+2026-11-02,Aveiro,Sprite Lemon-Lime,1,39,4,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,74
+2026-11-04,Braga,Coca-Cola Original,1,43,5,👨‍💼Office Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,99
+2026-11-04,Valencian Community,Monster Ultra White,1,18,5,🧑‍🎓Student,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,106
+2026-11-06,Upper Austria,Innocent Smoothie Mango & Passion,2,20,4,🧑‍🏫Educator,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,85
+2026-11-06,Styria,Red Bull Energy Drink,2,36,5,🧑‍🎓Student,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,254
+2026-11-08,Rhineland-Palatinate,7UP Free,1,20,3,🧑‍🎓Student,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,112
+2026-11-09,Brandenburg,Fanta Orange,1,48,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,167
+2026-11-09,Wales,Twinings English Breakfast,1,28,4,🧑‍🍳Homemaker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,80
+2026-11-09,Scotland,NOCCO BCAA Caribbean,1,23,5,🧑‍💼Self-Employed,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,114
+2026-11-09,Northern Ireland,Fuze Tea Green Tea Mango,1,16,3,🧑‍🎓Student,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,98
+2026-11-10,Bourgogne-Franche-Comté,Pepsi Max,1,17,4,🛍️Retail / Service,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,85
+2026-11-10,Limburg,Nespresso Volluto,1,41,4,💻Engineer / IT,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,179
+2026-11-10,Grand Est,Twinings Earl Grey,2,73,5,🧓Retired,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,121
+2026-11-11,Castile and León,Volvic Natural Mineral Water,2,49,3,🛍️Retail / Service,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,43
+2026-11-12,South Moravian Region,Fuze Tea Green Tea Mango,1,45,5,👨‍💼Office Worker,,The Coca-Cola Company/Tea,The Coca-Cola Company,❄️Cold,Tea,,162
+2026-11-12,Gelderland,Schweppes Indian Tonic,2,31,4,🧑‍🎓Student,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,97
+2026-11-12,Bavaria,Oasis Tropical,1,44,4,🧑‍🎓Student,,Suntory/Juice,Suntory,❄️Cold,Juice,,56
+2026-11-13,Bremen,Volvic Natural Mineral Water,1,48,4,👨‍💼Office Worker,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,152
+2026-11-14,Uppsala County,Nespresso Volluto,2,72,4,🧓Retired,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,178
+2026-11-14,Moravian-Silesian Region,Costa Coffee Caramel Latte,1,46,3,🧑‍🎓Student,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,135
+2026-11-15,Wales,Nestea Lemon Iced Tea,1,25,4,👨‍💼Office Worker,,Nestlé/Tea,Nestlé,❄️Cold,Tea,,125
+2026-11-16,Skåne County,Orangina Original,2,36,4,👨‍💼Office Worker,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,133
+2026-11-16,Faro,Oasis Tropical,2,24,5,💻Engineer / IT,,Suntory/Juice,Suntory,❄️Cold,Juice,,48
+2026-11-17,Scotland,Costa Coffee Caramel Latte,1,28,5,💻Engineer / IT,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,142
+2026-11-17,Bourgogne-Franche-Comté,Capri-Sun Orange,2,15,5,🧑‍🎓Student,,Capri Sun Group/Juice,Capri Sun Group,❄️Cold,Juice,,103
+2026-11-17,Piedmont,Monster Ultra White,2,33,4,💻Engineer / IT,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,113
+2026-11-18,Community of Madrid,Lipton Ice Tea Peach,1,23,5,🧑‍🎓Student,,PepsiCo/Tea,PepsiCo,❄️Cold,Tea,,205
+2026-11-18,Schleswig-Holstein,Volvic Natural Mineral Water,1,26,4,🧑‍⚕️Healthcare Worker,,Danone/Mineral Water,Danone,❄️Cold,Mineral Water,,73
+2026-11-19,Plzeň Region,Vitamin Well Hydrate,1,32,4,👨‍💼Office Worker,,Vitamin Well/Functional Water,Vitamin Well,❄️Cold,Functional Water,,89
+2026-11-20,Lublin Voivodeship,Fanta Orange,2,18,4,🛍️Retail / Service,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,134
+2026-11-20,Sicily,NOCCO BCAA Caribbean,1,18,4,🛍️Retail / Service,,Vitamin Well/Energy Drink,Vitamin Well,❄️Cold,Energy Drink,,63
+2026-11-20,Nouvelle-Aquitaine,Tropicana Pure Premium Orange,1,23,5,🧑‍🎓Student,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,130
+2026-11-20,Central Bohemian Region,Monster Ultra White,1,48,5,🛍️Retail / Service,,Monster Beverage/Energy Drink,Monster Beverage,❄️Cold,Energy Drink,,157
+2026-11-22,Lazio,Sprite Lemon-Lime,2,14,4,🧑‍🎓Student,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,55
+2026-11-22,Occitanie,Innocent Smoothie Mango & Passion,2,24,5,👨‍💼Office Worker,,The Coca-Cola Company/Juice,The Coca-Cola Company,❄️Cold,Juice,,109
+2026-11-23,Canary Islands,Coca-Cola Original,2,72,4,🧓Retired,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,182
+2026-11-23,Region of Murcia,Sprite Lemon-Lime,1,23,4,💻Engineer / IT,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,163
+2026-11-24,Normandy,Tropicana Pure Premium Orange,1,17,5,🛍️Retail / Service,,PepsiCo/Juice,PepsiCo,❄️Cold,Juice,,146
+2026-11-24,Castile and León,Twinings English Breakfast,2,29,4,👨‍💼Office Worker,,Associated British Foods/Tea,Associated British Foods,🔥Hot,Tea,,51
+2026-11-25,Rhineland-Palatinate,Costa Coffee Caramel Latte,2,49,4,👨‍💼Office Worker,,The Coca-Cola Company/Coffee,The Coca-Cola Company,🔥Hot,Coffee,,85
+2026-11-25,Mecklenburg-Vorpommern,Granini Orange Juice,2,19,4,🧑‍🎓Student,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,130
+2026-11-26,Setúbal,Red Bull Sugarfree,1,25,5,👨‍💼Office Worker,,Red Bull GmbH/Energy Drink,Red Bull GmbH,❄️Cold,Energy Drink,,169
+2026-11-26,Lublin Voivodeship,Granini Orange Juice,1,57,4,👨‍💼Office Worker,,Eckes-Granini/Juice,Eckes-Granini,❄️Cold,Juice,,62
+2026-11-26,Scotland,Nespresso Volluto,1,57,4,🏛️Public Servant,,Nestlé/Coffee,Nestlé,🔥Hot,Coffee,,111
+2026-11-26,Provence-Alpes-Côte d'Azur,Schweppes Indian Tonic,2,47,4,🧑‍🎓Student,,Suntory/Carbonated,Suntory,❄️Cold,Carbonated,,74
+2026-11-27,Lombardy,Lavazza Qualità Oro,1,23,5,💻Engineer / IT,,Lavazza/Coffee,Lavazza,🔥Hot,Coffee,,165
+2026-11-27,Saxony-Anhalt,7UP Free,2,78,3,🧓Retired,,PepsiCo/Carbonated,PepsiCo,❄️Cold,Carbonated,,83
+2026-11-29,Wallonia,Lucozade Energy Orange,1,22,4,🧑‍💼Self-Employed,,Suntory/Energy Drink,Suntory,❄️Cold,Energy Drink,,69
+2026-11-29,Veneto,Coca-Cola Original,2,31,4,🧑‍⚕️Healthcare Worker,,The Coca-Cola Company/Carbonated,The Coca-Cola Company,❄️Cold,Carbonated,,125
+2026-11-30,Limburg,Acqua Panna Still Water,1,34,4,🧑‍⚕️Healthcare Worker,,Nestlé/Mineral Water,Nestlé,❄️Cold,Mineral Water,,86

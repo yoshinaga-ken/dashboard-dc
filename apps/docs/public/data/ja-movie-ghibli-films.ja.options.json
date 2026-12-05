@@ -1,0 +1,196 @@
+{
+  "title": "🎬スタジオジブリ劇場公開作品一覧",
+  "locale": "ja",
+  "description": "公開年・監督・興行収入で分析するジブリ長編映画データ",
+  "dataReference": {
+    "スタジオジブリ@Wikipedia": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%82%B8%E3%83%96%E3%83%AA",
+    "作品一覧@スタジオジブリ": "https://www.ghibli.jp/works/"
+  },
+  "common": {
+    "valueUnit": "作品",
+    "aggregation": {
+      "modes": ["sum", "count"],
+      "syncOrder": true,
+      "labels": {
+        "sum": {
+          "name": "興行収入",
+          "unit": "億円"
+        },
+        "count": {
+          "unit": "作品"
+        }
+      }
+    }
+  },
+  "chartTube": {
+    "defaultVisible": 1,
+    "searchPrefix": "ジブリ",
+    "searchTriggerColumns": [1, 2, 6, 8, 9],
+    "youtubeApiKey": "---------------------------------------"
+  },
+  "chartDate": {
+    "keyLabelFormatDate": "YYYY"
+  },
+  "chartYear": {
+    "defaultVisible": 1,
+    "showLegend": true
+  },
+  "chartMonth": {
+    "defaultVisible": 1
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "defaultVisible": 1,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "name": "監督",
+    "imagePath": "/img/sex-m.png"
+  },
+  "chart2": {
+    "name": "作品名",
+    "orderCycle": true,
+    "order": "dateAsc",
+    "aggregation": "sum",
+    "imagePath": "https://www.ghibli.jp/images/${d[7]}.jpg",
+    "imageSize": 100,
+    "imageTooltip": "all"
+  },
+  "chart3": {
+    "exclude": 1,
+    "name": "性別",
+    "chartType": "pie",
+    "unit": ["♂男", "♀女"]
+  },
+  "chart4": {
+    "i": 4,
+    "name": "上映時間",
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}分"
+  },
+  "chart5": {
+    "name": "評価"
+  },
+  "chart6": {
+    "name": "脚本",
+    "chartType": "row"
+  },
+  "chart7": {
+    "name": "IMG_ID",
+    "display": "none"
+  },
+  "chart8": {
+    "name": "製作",
+    "defaultVisible": 1
+  },
+  "chart9": {
+    "name": "配給",
+    "defaultVisible": 1
+  },
+  "chart10": {
+    "name": "観客動員数",
+    "defaultVisible": 1,
+    "scale": 100,
+    "keyLabelTemplate": "${scaleVal}万人"
+  },
+  "layout": {
+    "height": "100%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "column": [
+                      {
+                        "panel": "chart1",
+                        "size": 50
+                      },
+                      {
+                        "panel": "chart6",
+                        "size": 50
+                      }
+                    ],
+                    "size": 43
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 57
+                  }
+                ],
+                "size": 55
+              },
+              {
+                "panel": "tube",
+                "size": 45
+              }
+            ],
+            "size": 45
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 24
+              },
+              {
+                "row": [
+                  {
+                    "tabs": ["year", "season"],
+                    "active": "season",
+                    "size": 28
+                  },
+                  {
+                    "panel": "month",
+                    "size": 42
+                  },
+                  {
+                    "panel": "week",
+                    "size": 30
+                  }
+                ],
+                "size": 25
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart4",
+                    "size": 62
+                  },
+                  {
+                    "panel": "chart5",
+                    "size": 38
+                  }
+                ],
+                "size": 22
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart8",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart9",
+                    "size": 50
+                  }
+                ],
+                "size": 29
+              }
+            ],
+            "size": 55
+          }
+        ],
+        "size": 80
+      },
+      {
+        "panel": "chart10",
+        "size": 20
+      }
+    ]
+  }
+}

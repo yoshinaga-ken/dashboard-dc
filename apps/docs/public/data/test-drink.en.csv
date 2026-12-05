@@ -1,0 +1,501 @@
+﻿Date,State,Product,Gender,Age,⭐Rating,Occupation,Unused,🏢Manufacturer > 🔖Category,🏢Manufacturer,❄️Cold/🔥Hot,🔖Category,Season > Occupation,Units Sold
+2022-01-01,Oklahoma,Starbucks Iced Coffee,1,28,5,👷Construction,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,101
+2022-01-03,Hawaii,Diet Coke,1,25,5,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,137
+2022-01-03,Alabama,Diet Coke,2,31,5,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,64
+2022-01-04,Louisiana,LaCroix Lime,1,74,3,🏛️Public Sector,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,2
+2022-01-04,New Mexico,Diet Coke,1,72,4,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,69
+2022-01-06,Pennsylvania,Dunkin' Hot Coffee,2,74,4,🧑‍🍳Homemaker,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,142
+2022-01-09,New Mexico,Dr Pepper,2,26,5,🧑‍💼Self-employed,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,🔥Hot,🥤Soft Drinks,,203
+2022-01-11,Michigan,Dunkin' Hot Coffee,1,33,5,👨‍💼Office Worker,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,52
+2022-01-13,California,Dr Pepper,1,45,5,🏛️Public Sector,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,🔥Hot,🥤Soft Drinks,,171
+2022-01-14,Oregon,Starbucks Pike Place Roast,1,20,5,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,74
+2022-01-18,Rhode Island,Dr Pepper,1,39,2,🧑‍🏫Education,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,🔥Hot,🥤Soft Drinks,,191
+2022-01-19,Arizona,Monster Energy,2,44,3,👨‍💼Office Worker,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,83
+2022-01-21,Rhode Island,Pepsi,1,36,4,🧑‍💼Self-employed,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,156
+2022-01-23,Kansas,Diet Pepsi,1,57,5,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,108
+2022-01-25,New Hampshire,Dunkin' Hot Coffee,2,42,4,👷Construction,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,134
+2022-01-25,Iowa,Dasani Water,2,73,5,🧑‍💼Self-employed,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,174
+2022-01-26,South Carolina,Mountain Dew,1,64,4,🧑‍💼Self-employed,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,83
+2022-01-27,South Dakota,Aquafina,2,34,5,🧑‍🎓Student,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,79
+2022-01-27,Utah,Diet Coke,2,41,4,🛍️Retail / Service,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,139
+2022-02-01,Nevada,Diet Coke,2,45,3,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,69
+2022-02-01,Kentucky,Dr Pepper,2,30,3,🧩Other,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,92
+2022-02-06,North Carolina,Starbucks Iced Coffee,2,50,5,🏨Hospitality,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,166
+2022-02-07,Minnesota,Pepsi,1,36,4,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,59
+2022-02-09,Illinois,Dunkin' Iced Coffee,1,30,4,🧑‍🏫Education,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,148
+2022-02-15,Ohio,Gatorade,2,34,5,🏨Hospitality,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,200
+2022-02-15,Washington,Dr Pepper,2,24,4,🏨Hospitality,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,157
+2022-02-16,Alaska,Pepsi,1,61,4,🛍️Retail / Service,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,214
+2022-02-17,West Virginia,Lipton Iced Tea,2,40,4,🏛️Public Sector,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,124
+2022-02-20,Missouri,Pepsi,2,39,4,🧑‍🍳Homemaker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,112
+2022-02-22,Wisconsin,Dunkin' Hot Coffee,2,21,4,🛍️Retail / Service,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,205
+2022-02-22,Louisiana,Lipton Iced Tea,2,33,5,👷Manufacturing,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,120
+2022-02-27,Utah,Dunkin' Hot Coffee,1,39,5,🧑‍⚕️Healthcare,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,109
+2022-03-02,California,Dasani Water,2,20,3,🏛️Public Sector,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,62
+2022-03-05,Wisconsin,Mountain Dew,1,20,5,🧑‍🍳Homemaker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,213
+2022-03-12,Virginia,Starbucks Frappuccino,2,36,4,🏨Hospitality,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,36
+2022-03-14,Washington,Snapple Peach Tea,1,28,4,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,205
+2022-03-18,Pennsylvania,Fanta Orange,2,54,3,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,77
+2022-03-19,Iowa,Lipton Iced Tea,2,60,2,👷Manufacturing,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,112
+2022-03-21,Wisconsin,Aquafina,1,39,5,👷Construction,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,147
+2022-03-21,Maine,7UP,1,30,4,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,275
+2022-03-22,Iowa,7UP,2,37,4,💰Finance,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,136
+2022-03-24,Wyoming,Dasani Water,2,38,4,🧑‍🍳Homemaker,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,151
+2022-03-26,Indiana,Starbucks Pike Place Roast,1,71,3,🧩Other,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,103
+2022-04-01,Mississippi,Lipton Iced Tea,1,24,4,🧩Other,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,153
+2022-04-02,Delaware,Diet Coke,1,38,2,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,137
+2022-04-02,Nebraska,Lipton Iced Tea,1,54,3,🧑‍🎓Student,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,100
+2022-04-05,Michigan,Dunkin' Iced Coffee,1,72,4,👷Manufacturing,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,116
+2022-04-09,District of Columbia,Coca-Cola,2,51,3,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,174
+2022-04-10,Massachusetts,Diet Coke,2,31,5,👷Manufacturing,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,76
+2022-04-12,Oklahoma,Coca-Cola,1,23,4,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,183
+2022-04-14,Nevada,Coca-Cola,1,32,3,🧑‍💼Self-employed,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,124
+2022-04-15,Delaware,Snapple Peach Tea,1,30,5,🧑‍🍳Homemaker,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,109
+2022-04-16,Tennessee,Lipton Iced Tea,1,27,3,👷Manufacturing,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,136
+2022-04-18,Illinois,Diet Pepsi,2,20,5,👷Construction,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,127
+2022-04-18,Indiana,Lipton Iced Tea,1,39,5,💰Finance,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,128
+2022-04-19,Alabama,Dr Pepper,1,23,5,🏛️Public Sector,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,107
+2022-04-24,Kansas,Horizon Organic Milk,2,54,3,🧩Other,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,99
+2022-04-28,Connecticut,Dr Pepper,1,25,2,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,80
+2022-04-28,Arkansas,Diet Coke,2,21,1,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,151
+2022-04-29,Minnesota,Core Hydration,1,27,5,🏨Hospitality,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,144
+2022-05-01,Utah,Simply Orange,1,20,4,💰Finance,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,166
+2022-05-02,Indiana,Fanta Orange,2,30,3,🛍️Retail / Service,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,83
+2022-05-10,New Jersey,Gatorade,2,65,4,🧑‍💼Self-employed,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,151
+2022-05-14,Tennessee,Dunkin' Iced Coffee,2,20,5,👨‍💼Office Worker,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,141
+2022-05-15,New Jersey,Coca-Cola,2,25,4,🛍️Retail / Service,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,49
+2022-05-19,Indiana,Lipton Iced Tea,2,30,4,🧑‍🍳Homemaker,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,127
+2022-05-24,Arizona,Pure Leaf Sweet Tea,1,39,4,🚚Transportation,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,49
+2022-05-27,Alaska,Vitaminwater,2,59,3,🛍️Retail / Service,0,The Coca-Cola Company/🧂Enhanced Water,The Coca-Cola Company,❄️Cold,🧂Enhanced Water,,37
+2022-05-28,Pennsylvania,Dasani Water,1,34,3,👨‍💼Office Worker,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,121
+2022-05-29,Kentucky,Gatorade,2,38,5,🧩Other,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,101
+2022-05-29,North Dakota,Starbucks Frappuccino,1,47,4,🧩Other,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,118
+2022-06-02,Mississippi,Starbucks Frappuccino,1,68,4,👷Manufacturing,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,248
+2022-06-02,Idaho,Aquafina,2,33,5,🧑‍🎓Student,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,130
+2022-06-04,Hawaii,Starbucks Pike Place Roast,1,55,4,👷Manufacturing,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,208
+2022-06-05,South Dakota,Pepsi,1,25,3,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,178
+2022-06-06,Idaho,Dasani Water,2,36,4,🏛️Public Sector,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,173
+2022-06-08,Mississippi,Lipton Iced Tea,2,61,4,🚚Transportation,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,98
+2022-06-20,Florida,Red Bull,1,30,3,👨‍💼Office Worker,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,126
+2022-06-23,Alabama,Gatorade,1,46,3,👨‍💼Office Worker,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,215
+2022-06-24,New York,7UP,1,70,5,🧩Other,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,145
+2022-06-24,Alaska,Starbucks Pike Place Roast,2,30,2,🏨Hospitality,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,56
+2022-06-26,Illinois,Dr Pepper,1,28,5,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,164
+2022-06-29,Arkansas,Starbucks Frappuccino,1,32,5,🧑‍🎓Student,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,187
+2022-06-30,Texas,Starbucks Iced Coffee,1,31,5,🧑‍💼Self-employed,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,145
+2022-07-04,Kentucky,Starbucks Iced Coffee,2,72,3,🏛️Public Sector,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,83
+2022-07-12,New Hampshire,Pure Leaf Sweet Tea,2,23,5,💻IT Professional,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,231
+2022-07-13,Idaho,Simply Orange,2,23,5,🧑‍💼Self-employed,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,172
+2022-07-14,New Jersey,Gatorade,1,23,2,🧑‍💼Self-employed,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,134
+2022-07-15,New Mexico,Lipton Iced Tea,1,32,5,🛍️Retail / Service,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,183
+2022-07-23,West Virginia,Powerade,2,30,5,👷Manufacturing,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,174
+2022-07-27,Arkansas,Dr Pepper,1,34,1,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,245
+2022-07-29,Washington,Starbucks Frappuccino,1,32,2,🏛️Public Sector,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,107
+2022-08-02,Massachusetts,Powerade,2,39,5,💰Finance,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,214
+2022-08-02,Ohio,Pure Leaf Sweet Tea,1,19,5,🧑‍💼Self-employed,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,108
+2022-08-05,District of Columbia,Pepsi,1,25,3,🧑‍🏫Education,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,21
+2022-08-10,Alaska,Pepsi,1,26,5,🧑‍⚕️Healthcare,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,165
+2022-08-11,Nebraska,Dunkin' Iced Coffee,1,29,3,👨‍💼Office Worker,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,137
+2022-08-15,Washington,Starbucks Iced Coffee,1,34,4,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,201
+2022-08-16,Missouri,Starbucks Pike Place Roast,2,38,4,🧑‍⚕️Healthcare,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,95
+2022-08-18,Connecticut,Horizon Organic Milk,1,21,5,🏨Hospitality,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,127
+2022-08-20,Oregon,Powerade,2,28,4,🧑‍🏫Education,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,227
+2022-08-25,Kansas,Dunkin' Iced Coffee,2,47,4,👷Construction,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,95
+2022-08-26,West Virginia,Fanta Orange,1,50,4,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,169
+2022-08-26,Colorado,Gatorade,2,31,3,🧑‍🏫Education,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,21
+2022-08-30,Arkansas,Simply Orange,1,24,5,💻IT Professional,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,80
+2022-08-31,Montana,Simply Orange,1,36,3,💻IT Professional,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,120
+2022-09-03,California,Sprite,2,24,2,🧑‍💼Self-employed,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,178
+2022-09-08,Ohio,Monster Energy,2,46,5,💻IT Professional,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,78
+2022-09-13,California,Core Hydration,2,32,4,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,211
+2022-09-15,Utah,Powerade,2,43,2,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,101
+2022-09-19,Kansas,Sprite,2,35,5,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,148
+2022-09-19,Vermont,Red Bull,2,29,2,💰Finance,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,66
+2022-09-23,Oregon,Snapple Peach Tea,2,29,3,🧩Other,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,0
+2022-09-24,Massachusetts,Red Bull,2,36,4,🏛️Public Sector,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,123
+2022-09-25,Alaska,Mountain Dew,2,48,3,🧩Other,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,76
+2022-09-28,Nebraska,LaCroix Lime,2,48,4,🛍️Retail / Service,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,7
+2022-10-01,Arizona,Sprite,2,48,4,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,133
+2022-10-03,Vermont,Dunkin' Iced Coffee,2,61,5,🧑‍⚕️Healthcare,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,124
+2022-10-09,New Mexico,Mountain Dew,2,52,4,🛍️Retail / Service,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,155
+2022-10-13,New Hampshire,Core Hydration,1,24,5,👷Manufacturing,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,52
+2022-10-13,Michigan,Powerade,1,20,5,🧩Other,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,44
+2022-10-14,Montana,Coca-Cola,2,27,4,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,57
+2022-10-16,Virginia,Diet Coke,2,64,4,👨‍💼Office Worker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,79
+2022-10-17,Nebraska,Minute Maid Orange Juice,2,68,4,💻IT Professional,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,126
+2022-10-21,Pennsylvania,Coca-Cola,2,65,5,🧩Other,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,78
+2022-10-23,Vermont,Dunkin' Hot Coffee,2,26,5,🧩Other,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,157
+2022-10-24,South Dakota,Mountain Dew,2,42,4,💻IT Professional,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,41
+2022-10-26,New Hampshire,Core Hydration,2,59,2,💰Finance,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,116
+2022-10-27,District of Columbia,Dasani Water,1,39,5,🧩Other,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,102
+2022-10-31,Texas,Fanta Orange,1,31,3,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,28
+2022-11-01,Florida,Sprite,1,46,4,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,95
+2022-11-02,Indiana,Diet Coke,1,50,5,🚚Transportation,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,132
+2022-11-04,Maryland,Pepsi,2,48,4,🧩Other,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,204
+2022-11-06,Oklahoma,Dasani Water,1,30,4,🧑‍🍳Homemaker,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,🔥Hot,💧Bottled Water,,112
+2022-11-10,Texas,Red Bull,2,55,4,👨‍💼Office Worker,0,Red Bull/🔋Energy Drinks,Red Bull,🔥Hot,🔋Energy Drinks,,94
+2022-11-15,Arizona,Dunkin' Hot Coffee,2,26,5,🧑‍🏫Education,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,167
+2022-11-18,Massachusetts,Minute Maid Orange Juice,2,31,4,💻IT Professional,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,🔥Hot,🍊Juice,,200
+2022-11-18,Montana,Dunkin' Iced Coffee,2,75,5,🧑‍🏫Education,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,69
+2022-11-19,Georgia,Dunkin' Hot Coffee,1,67,3,🏛️Public Sector,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,162
+2022-11-20,North Dakota,Gatorade,2,61,5,👷Construction,0,PepsiCo/🧂Sports Drinks,PepsiCo,🔥Hot,🧂Sports Drinks,,132
+2022-11-23,Delaware,Diet Pepsi,1,29,5,🧑‍🎓Student,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,232
+2022-11-25,Kentucky,Dunkin' Iced Coffee,1,70,4,🛍️Retail / Service,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,176
+2022-11-27,North Carolina,Pure Leaf Sweet Tea,2,55,2,🧑‍💼Self-employed,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,139
+2022-12-01,Arizona,LaCroix Lime,2,27,2,🧑‍💼Self-employed,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,158
+2022-12-01,South Carolina,Fanta Orange,1,33,3,🏛️Public Sector,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,147
+2022-12-01,South Carolina,Mountain Dew,1,22,2,👨‍💼Office Worker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,110
+2022-12-02,New Mexico,Diet Coke,2,45,5,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,145
+2022-12-06,Ohio,Red Bull,1,21,4,🚚Transportation,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,76
+2022-12-09,Wisconsin,Core Hydration,2,56,3,💻IT Professional,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,🔥Hot,💧Bottled Water,,151
+2022-12-10,Alabama,Starbucks Iced Coffee,2,23,3,🧑‍💼Self-employed,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,0
+2022-12-10,Montana,Horizon Organic Milk,2,26,3,🛍️Retail / Service,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,89
+2022-12-11,South Dakota,Fanta Orange,2,30,3,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,151
+2022-12-15,Louisiana,Mountain Dew,1,48,4,🏨Hospitality,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,49
+2022-12-16,Washington,Dr Pepper,2,32,5,🧑‍💼Self-employed,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,186
+2022-12-17,Virginia,Dunkin' Hot Coffee,2,71,5,🛍️Retail / Service,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,161
+2022-12-17,New York,Dasani Water,1,37,5,🧑‍🍳Homemaker,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,244
+2022-12-20,Pennsylvania,Horizon Organic Milk,1,67,3,🧑‍🏫Education,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,77
+2022-12-20,Massachusetts,Mountain Dew,1,54,1,👨‍💼Office Worker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,196
+2022-12-24,Tennessee,Starbucks Frappuccino,1,36,4,🏛️Public Sector,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,265
+2022-12-30,Arkansas,Dunkin' Iced Coffee,2,35,4,🧑‍💼Self-employed,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,128
+2022-12-31,Rhode Island,7UP,2,27,4,🧑‍🏫Education,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,🔥Hot,🥤Soft Drinks,,114
+2022-12-31,Nebraska,Lipton Iced Tea,1,74,4,💻IT Professional,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,183
+2023-01-11,Kansas,Mountain Dew,2,38,4,🧑‍🏫Education,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,109
+2023-01-12,Utah,Coca-Cola,2,41,3,💻IT Professional,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,153
+2023-01-22,South Carolina,Aquafina,1,39,4,💻IT Professional,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,112
+2023-01-23,Wyoming,Horizon Organic Milk,1,40,5,🧑‍💼Self-employed,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,126
+2023-01-28,Idaho,Dunkin' Iced Coffee,2,33,3,🏨Hospitality,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,82
+2023-01-29,Arkansas,LaCroix Lime,1,63,4,👷Manufacturing,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,203
+2023-01-31,Louisiana,Sprite,1,70,5,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,146
+2023-02-01,New Hampshire,Dunkin' Hot Coffee,1,34,3,👨‍💼Office Worker,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,91
+2023-02-02,Missouri,Core Hydration,1,69,3,🧩Other,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,118
+2023-02-04,New Jersey,Pepsi,2,33,4,🧑‍💼Self-employed,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,158
+2023-02-05,West Virginia,Simply Orange,2,26,3,👨‍💼Office Worker,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,48
+2023-02-16,Utah,Pepsi,1,36,4,👷Manufacturing,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,52
+2023-02-17,Illinois,Coca-Cola,2,21,4,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,186
+2023-02-25,Utah,Core Hydration,1,19,2,🧑‍🏫Education,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,0
+2023-03-01,Nebraska,Lipton Iced Tea,1,38,5,👷Construction,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,90
+2023-03-07,Tennessee,Dasani Water,2,64,4,🏨Hospitality,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,148
+2023-03-08,Oregon,Pure Leaf Sweet Tea,1,24,3,🧩Other,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,112
+2023-03-12,Kentucky,Diet Coke,1,34,1,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,80
+2023-03-13,North Dakota,Monster Energy,2,49,4,👷Construction,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,102
+2023-03-16,Nebraska,Starbucks Pike Place Roast,2,20,3,🛍️Retail / Service,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,0
+2023-03-24,Maine,Powerade,1,67,1,🧑‍🍳Homemaker,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,86
+2023-03-26,Colorado,Pure Leaf Sweet Tea,1,33,4,🧑‍💼Self-employed,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,38
+2023-03-28,South Dakota,Mountain Dew,2,27,1,👷Construction,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,109
+2023-03-28,Minnesota,Simply Orange,2,28,4,👷Construction,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,222
+2023-03-30,Massachusetts,Red Bull,1,25,4,🛍️Retail / Service,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,132
+2023-03-30,Alabama,Lipton Iced Tea,2,33,4,🏨Hospitality,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,16
+2023-03-31,Arizona,Sprite,2,31,3,🧑‍🍳Homemaker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,187
+2023-04-06,North Dakota,Core Hydration,1,38,5,🏛️Public Sector,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,72
+2023-04-06,Tennessee,Starbucks Frappuccino,1,29,2,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,92
+2023-04-12,New Hampshire,Dunkin' Iced Coffee,2,69,5,💻IT Professional,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,90
+2023-04-14,Mississippi,Aquafina,1,23,4,👨‍💼Office Worker,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,195
+2023-04-14,Indiana,bubly Lime,2,40,4,👨‍💼Office Worker,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,83
+2023-04-15,Rhode Island,Gatorade,2,22,4,🧑‍⚕️Healthcare,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,108
+2023-04-20,Louisiana,Pure Leaf Sweet Tea,1,47,3,🏨Hospitality,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,95
+2023-04-21,District of Columbia,Dunkin' Iced Coffee,1,37,3,🛍️Retail / Service,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,130
+2023-04-22,Florida,Core Hydration,2,32,4,🛍️Retail / Service,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,169
+2023-04-22,Hawaii,Mountain Dew,1,36,5,🧑‍🎓Student,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,166
+2023-04-23,North Dakota,Dasani Water,2,21,3,👨‍💼Office Worker,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,78
+2023-04-24,Wyoming,Sprite,2,32,5,🛍️Retail / Service,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,81
+2023-04-25,Oklahoma,Aquafina,2,23,4,🧑‍🎓Student,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,146
+2023-04-26,New Mexico,Pepsi,1,25,3,🏛️Public Sector,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,135
+2023-05-02,Nebraska,Gatorade,1,31,5,💻IT Professional,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,133
+2023-05-05,Arkansas,7UP,2,52,4,🧩Other,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,28
+2023-05-06,New Mexico,Core Hydration,1,30,4,🏛️Public Sector,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,115
+2023-05-07,Virginia,Dunkin' Hot Coffee,1,32,3,👷Construction,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,235
+2023-05-09,Maine,Sprite,1,23,5,👨‍💼Office Worker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,63
+2023-05-11,Indiana,Diet Coke,2,71,5,🧩Other,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,174
+2023-05-12,Colorado,Powerade,2,18,4,🧩Other,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,146
+2023-05-15,New Mexico,Fanta Orange,1,64,4,👷Manufacturing,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,146
+2023-05-19,Mississippi,7UP,2,37,5,👨‍💼Office Worker,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,246
+2023-05-20,Tennessee,Coca-Cola,1,44,3,🧑‍🏫Education,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,41
+2023-05-23,Montana,Pepsi,1,56,5,🧩Other,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,113
+2023-05-24,Texas,Powerade,1,22,3,👷Manufacturing,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,67
+2023-05-27,Idaho,Gatorade,2,68,1,🧩Other,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,184
+2023-05-30,Mississippi,Mountain Dew,1,63,4,💻IT Professional,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,206
+2023-05-31,Indiana,Lipton Iced Tea,2,26,3,🧑‍🏫Education,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,47
+2023-06-05,West Virginia,LaCroix Lime,1,29,4,🧑‍🏫Education,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,253
+2023-06-07,New Mexico,Minute Maid Orange Juice,2,21,2,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,227
+2023-06-08,Hawaii,Gatorade,1,40,4,👷Manufacturing,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,90
+2023-06-13,South Dakota,Monster Energy,2,24,4,💻IT Professional,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,114
+2023-06-13,Hawaii,Coca-Cola,1,22,4,👨‍💼Office Worker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,125
+2023-06-16,Ohio,Vitaminwater,2,58,5,🏨Hospitality,0,The Coca-Cola Company/🧂Enhanced Water,The Coca-Cola Company,❄️Cold,🧂Enhanced Water,,206
+2023-06-20,Virginia,Starbucks Frappuccino,1,50,2,🧑‍⚕️Healthcare,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,229
+2023-06-22,Oklahoma,Horizon Organic Milk,1,34,4,👷Construction,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,222
+2023-06-29,Washington,Starbucks Iced Coffee,1,38,5,🏛️Public Sector,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,212
+2023-06-30,Tennessee,Pure Leaf Sweet Tea,2,26,2,🧑‍⚕️Healthcare,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,117
+2023-07-04,Rhode Island,Diet Coke,1,66,4,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,135
+2023-07-13,Oklahoma,Mountain Dew,1,27,4,🧑‍🏫Education,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,196
+2023-07-13,Alabama,Fanta Orange,1,47,4,🧑‍🍳Homemaker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,192
+2023-07-13,Washington,bubly Lime,1,52,3,🛍️Retail / Service,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,122
+2023-07-14,Utah,Monster Energy,2,49,5,🧑‍🎓Student,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,56
+2023-07-15,Maryland,Pepsi,2,21,4,👷Construction,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,217
+2023-07-17,Maine,Aquafina,2,26,4,🧑‍🍳Homemaker,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,171
+2023-07-21,Minnesota,Diet Pepsi,1,56,5,🧑‍🏫Education,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,125
+2023-07-24,Rhode Island,Powerade,2,30,3,🧩Other,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,159
+2023-07-25,District of Columbia,Red Bull,1,29,4,🧑‍💼Self-employed,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,31
+2023-07-30,Massachusetts,Diet Pepsi,2,38,4,🏛️Public Sector,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,291
+2023-07-31,South Carolina,Monster Energy,2,19,1,🧑‍⚕️Healthcare,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,83
+2023-08-02,Kentucky,Starbucks Frappuccino,2,28,4,👷Manufacturing,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,217
+2023-08-02,Nevada,Powerade,1,75,3,💻IT Professional,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,197
+2023-08-04,Georgia,bubly Lime,1,21,4,🧑‍🎓Student,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,159
+2023-08-06,Tennessee,Dr Pepper,2,39,4,👷Manufacturing,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,74
+2023-08-08,Idaho,Dr Pepper,1,33,3,🧑‍🎓Student,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,119
+2023-08-10,Arkansas,Red Bull,2,39,1,👷Manufacturing,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,115
+2023-08-11,New York,Monster Energy,1,32,3,🧑‍💼Self-employed,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,14
+2023-08-14,Iowa,Simply Orange,1,34,3,🏛️Public Sector,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,198
+2023-08-14,Texas,Pepsi,1,40,2,💻IT Professional,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,77
+2023-08-15,New Hampshire,7UP,2,49,3,🛍️Retail / Service,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,135
+2023-08-16,North Dakota,Aquafina,1,25,3,🧑‍⚕️Healthcare,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,167
+2023-08-20,Kansas,Lipton Iced Tea,2,55,5,🏛️Public Sector,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,89
+2023-08-24,Delaware,Mountain Dew,2,75,1,👨‍💼Office Worker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,82
+2023-08-26,South Carolina,Pepsi,2,21,2,🧑‍🎓Student,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,199
+2023-08-26,Nevada,Simply Orange,2,33,4,👷Construction,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,187
+2023-08-27,Illinois,Diet Pepsi,2,33,3,🚚Transportation,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,120
+2023-08-28,New Mexico,Minute Maid Orange Juice,2,29,4,🧑‍🎓Student,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,72
+2023-08-30,Arkansas,Gatorade,1,46,5,🧑‍⚕️Healthcare,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,128
+2023-09-03,Kentucky,Minute Maid Orange Juice,2,29,3,👷Manufacturing,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,172
+2023-09-09,Nevada,Simply Orange,2,39,5,👷Manufacturing,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,67
+2023-09-24,Virginia,Dunkin' Hot Coffee,1,74,5,🧑‍💼Self-employed,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,76
+2023-09-24,South Dakota,Dr Pepper,1,22,5,👷Construction,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,132
+2023-09-25,Ohio,Monster Energy,1,40,4,🧑‍🎓Student,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,142
+2023-09-26,Connecticut,bubly Lime,1,34,4,👷Construction,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,245
+2023-09-26,Iowa,Minute Maid Orange Juice,1,48,3,🧩Other,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,61
+2023-09-29,Ohio,Dunkin' Iced Coffee,1,33,5,👷Manufacturing,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,81
+2023-10-01,New York,Gatorade,1,66,5,🧩Other,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,49
+2023-10-01,Oregon,Diet Pepsi,2,48,3,🚚Transportation,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,84
+2023-10-03,Utah,Starbucks Iced Coffee,1,68,2,🧑‍⚕️Healthcare,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,174
+2023-10-03,Florida,LaCroix Lime,1,65,3,🧑‍🏫Education,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,71
+2023-10-08,Iowa,Coca-Cola,1,33,2,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,149
+2023-10-09,Kansas,Diet Pepsi,2,23,5,🧑‍⚕️Healthcare,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,84
+2023-10-11,Kentucky,Dr Pepper,2,23,5,🧑‍🍳Homemaker,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,33
+2023-10-16,Missouri,Dasani Water,2,28,2,👷Manufacturing,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,55
+2023-10-18,Tennessee,Monster Energy,2,37,4,🧑‍💼Self-employed,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,109
+2023-10-22,Utah,Powerade,1,39,3,🧑‍🎓Student,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,145
+2023-10-27,Kansas,Starbucks Frappuccino,1,65,1,🚚Transportation,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,124
+2023-10-30,Mississippi,Diet Coke,2,65,5,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,125
+2023-10-31,Delaware,Snapple Peach Tea,1,37,4,💻IT Professional,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,247
+2023-11-05,Arkansas,Aquafina,2,60,4,🧑‍🎓Student,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,133
+2023-11-06,Arkansas,Mountain Dew,2,39,5,🧑‍💼Self-employed,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,126
+2023-11-06,Michigan,Dasani Water,2,52,2,🚚Transportation,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,240
+2023-11-09,Hawaii,Diet Coke,1,27,5,🧑‍💼Self-employed,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,98
+2023-11-09,Wisconsin,Coca-Cola,2,20,1,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,129
+2023-11-09,Oklahoma,Pure Leaf Sweet Tea,2,68,5,🧑‍💼Self-employed,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,100
+2023-11-09,Washington,Monster Energy,1,21,5,👷Manufacturing,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,207
+2023-11-10,Illinois,Simply Orange,2,22,2,🧑‍🏫Education,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,32
+2023-11-13,Louisiana,Lipton Iced Tea,2,43,1,🧑‍💼Self-employed,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,🔥Hot,🍹Ready-to-Drink Tea,,82
+2023-11-15,Mississippi,LaCroix Lime,1,23,4,💻IT Professional,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,187
+2023-11-15,District of Columbia,Core Hydration,1,23,5,💰Finance,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,76
+2023-11-16,Kentucky,LaCroix Lime,1,20,5,💰Finance,0,National Beverage/🫧Sparkling Water,National Beverage,🔥Hot,🫧Sparkling Water,,188
+2023-11-20,Texas,Simply Orange,1,39,3,🚚Transportation,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,111
+2023-11-22,South Dakota,Diet Pepsi,2,37,4,🧑‍🏫Education,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,14
+2023-11-24,Maine,Core Hydration,2,66,4,🧑‍🍳Homemaker,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,206
+2023-11-26,Mississippi,Pure Leaf Sweet Tea,1,28,5,🛍️Retail / Service,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,127
+2023-11-26,Indiana,Red Bull,1,75,3,🚚Transportation,0,Red Bull/🔋Energy Drinks,Red Bull,🔥Hot,🔋Energy Drinks,,128
+2023-11-27,Kentucky,Dunkin' Hot Coffee,1,51,5,🧑‍🎓Student,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,134
+2023-12-01,Idaho,Sprite,2,33,2,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,42
+2023-12-01,Missouri,Coca-Cola,1,65,5,👷Manufacturing,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,186
+2023-12-01,California,Dunkin' Hot Coffee,2,26,4,💻IT Professional,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,84
+2023-12-03,Arkansas,Dunkin' Hot Coffee,2,27,3,🧑‍🏫Education,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,31
+2023-12-05,Michigan,Snapple Peach Tea,2,23,4,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,🔥Hot,🍹Ready-to-Drink Tea,,223
+2023-12-15,Texas,Monster Energy,2,28,4,👷Manufacturing,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,🔥Hot,🔋Energy Drinks,,156
+2023-12-17,Utah,Horizon Organic Milk,1,20,1,🧑‍🎓Student,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,79
+2023-12-18,Hawaii,Coca-Cola,2,65,3,👷Manufacturing,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,105
+2023-12-23,Missouri,Fanta Orange,1,33,2,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,117
+2023-12-24,Massachusetts,Aquafina,1,35,4,🧑‍🍳Homemaker,0,PepsiCo/💧Bottled Water,PepsiCo,🔥Hot,💧Bottled Water,,87
+2023-12-24,New Hampshire,Diet Coke,1,59,3,🚚Transportation,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,100
+2023-12-30,Louisiana,Fanta Orange,1,21,3,🧑‍💼Self-employed,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,92
+2024-01-02,South Carolina,Powerade,1,42,3,🧑‍💼Self-employed,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,277
+2024-01-03,District of Columbia,Dunkin' Iced Coffee,1,28,1,👷Construction,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,26
+2024-01-04,Michigan,Simply Orange,1,28,3,🧑‍🎓Student,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,51
+2024-01-05,Oregon,bubly Lime,2,35,4,🛍️Retail / Service,0,PepsiCo/🫧Sparkling Water,PepsiCo,🔥Hot,🫧Sparkling Water,,146
+2024-01-06,Connecticut,Starbucks Pike Place Roast,1,54,5,👷Construction,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,49
+2024-01-07,Vermont,Core Hydration,2,34,5,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/💧Bottled Water,Keurig Dr Pepper,❄️Cold,💧Bottled Water,,121
+2024-01-10,Hawaii,Snapple Peach Tea,2,75,5,👷Construction,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,141
+2024-01-13,South Carolina,Dunkin' Iced Coffee,1,31,2,👷Manufacturing,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,0
+2024-01-16,Utah,Dunkin' Iced Coffee,2,74,3,🧑‍🎓Student,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,154
+2024-01-17,Minnesota,Dasani Water,1,24,3,🧑‍💼Self-employed,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,91
+2024-01-21,Massachusetts,Dasani Water,1,61,5,🧑‍🍳Homemaker,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,🔥Hot,💧Bottled Water,,132
+2024-01-30,Nebraska,Dasani Water,1,25,4,💻IT Professional,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,100
+2024-01-31,Louisiana,Pepsi,2,31,4,🏨Hospitality,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,215
+2024-02-03,Oregon,Lipton Iced Tea,2,38,4,👷Manufacturing,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,210
+2024-02-05,South Carolina,Vitaminwater,1,19,5,🏨Hospitality,0,The Coca-Cola Company/🧂Enhanced Water,The Coca-Cola Company,❄️Cold,🧂Enhanced Water,,146
+2024-02-06,Delaware,Diet Coke,1,28,3,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,113
+2024-02-06,Rhode Island,Dunkin' Iced Coffee,1,23,3,💰Finance,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,129
+2024-02-09,Hawaii,LaCroix Lime,2,25,5,💻IT Professional,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,154
+2024-02-10,Indiana,Sprite,1,32,4,🚚Transportation,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,🔥Hot,🥤Soft Drinks,,30
+2024-02-11,Vermont,Vitaminwater,2,34,3,🧑‍💼Self-employed,0,The Coca-Cola Company/🧂Enhanced Water,The Coca-Cola Company,❄️Cold,🧂Enhanced Water,,193
+2024-02-12,Wyoming,Red Bull,2,57,4,💻IT Professional,0,Red Bull/🔋Energy Drinks,Red Bull,🔥Hot,🔋Energy Drinks,,78
+2024-02-13,Pennsylvania,LaCroix Lime,1,60,5,💻IT Professional,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,180
+2024-02-13,Arizona,Dasani Water,2,18,5,👷Construction,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,249
+2024-02-15,Wisconsin,Horizon Organic Milk,1,35,3,🧩Other,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,98
+2024-02-16,Missouri,Snapple Peach Tea,2,66,5,🧑‍⚕️Healthcare,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,186
+2024-02-17,Idaho,Pepsi,2,44,2,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,184
+2024-02-18,Utah,Snapple Peach Tea,1,65,5,👨‍💼Office Worker,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,🔥Hot,🍹Ready-to-Drink Tea,,178
+2024-02-18,Illinois,bubly Lime,2,29,4,💰Finance,0,PepsiCo/🫧Sparkling Water,PepsiCo,🔥Hot,🫧Sparkling Water,,239
+2024-02-21,West Virginia,Dr Pepper,2,30,3,🧑‍🏫Education,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,🔥Hot,🥤Soft Drinks,,88
+2024-02-22,South Carolina,Dunkin' Hot Coffee,2,30,5,🚚Transportation,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,78
+2024-02-23,New York,Pure Leaf Sweet Tea,2,30,4,🏛️Public Sector,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,138
+2024-02-26,Colorado,Powerade,2,73,3,👷Manufacturing,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,230
+2024-02-29,Maine,Pure Leaf Sweet Tea,2,25,5,🧩Other,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,🔥Hot,🍹Ready-to-Drink Tea,,198
+2024-03-01,Florida,Fanta Orange,2,49,4,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,69
+2024-03-03,Tennessee,Sprite,1,34,4,💻IT Professional,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,115
+2024-03-03,Delaware,Fanta Orange,1,28,3,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,12
+2024-03-06,New Hampshire,bubly Lime,1,27,3,🛍️Retail / Service,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,132
+2024-03-16,Virginia,Dr Pepper,1,49,4,🛍️Retail / Service,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,186
+2024-03-17,Montana,Sprite,2,44,4,🧑‍🍳Homemaker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,95
+2024-03-19,Connecticut,Aquafina,1,38,5,🏨Hospitality,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,72
+2024-03-21,Maryland,Powerade,1,31,5,🏨Hospitality,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,169
+2024-03-22,Alaska,Horizon Organic Milk,2,33,5,🏛️Public Sector,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,131
+2024-03-24,Iowa,Diet Pepsi,2,47,4,🏨Hospitality,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,157
+2024-03-25,Kentucky,Powerade,1,39,5,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,109
+2024-03-28,Maine,Fanta Orange,2,22,5,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,273
+2024-03-29,Wyoming,Starbucks Iced Coffee,1,58,4,💻IT Professional,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,45
+2024-03-31,Maine,Dr Pepper,1,35,4,🚚Transportation,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,239
+2024-04-05,Minnesota,Mountain Dew,2,30,5,🧑‍💼Self-employed,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,85
+2024-04-05,New Jersey,Pepsi,1,58,4,🚚Transportation,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,133
+2024-04-06,Oklahoma,Starbucks Frappuccino,1,23,5,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,195
+2024-04-10,Hawaii,Minute Maid Orange Juice,2,26,3,🚚Transportation,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,0
+2024-04-10,Missouri,Sprite,2,57,5,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,178
+2024-04-10,Rhode Island,Starbucks Pike Place Roast,1,39,3,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,111
+2024-04-16,Maine,Simply Orange,1,21,3,👷Manufacturing,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,57
+2024-04-19,Massachusetts,Pure Leaf Sweet Tea,1,25,4,👷Construction,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,166
+2024-04-20,Arizona,Coca-Cola,2,33,1,🏨Hospitality,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,188
+2024-04-20,Arkansas,Diet Pepsi,2,52,1,🛍️Retail / Service,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,88
+2024-04-20,West Virginia,Red Bull,2,58,3,🚚Transportation,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,90
+2024-04-22,New York,Gatorade,1,37,3,🧑‍🍳Homemaker,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,40
+2024-04-25,Vermont,Starbucks Frappuccino,2,48,5,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,197
+2024-04-29,Illinois,Starbucks Pike Place Roast,2,63,4,🧑‍⚕️Healthcare,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,131
+2024-04-30,Arkansas,Starbucks Frappuccino,1,25,3,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,66
+2024-04-30,California,Horizon Organic Milk,1,41,4,👷Manufacturing,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,190
+2024-05-02,Alaska,Mountain Dew,1,47,4,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,218
+2024-05-03,Delaware,Dasani Water,1,74,2,🧑‍⚕️Healthcare,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,0
+2024-05-03,Indiana,Vitaminwater,2,27,4,👨‍💼Office Worker,0,The Coca-Cola Company/🧂Enhanced Water,The Coca-Cola Company,❄️Cold,🧂Enhanced Water,,111
+2024-05-05,New York,Dunkin' Iced Coffee,1,56,4,🧑‍💼Self-employed,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,164
+2024-05-06,Wyoming,Dunkin' Hot Coffee,2,30,1,🚚Transportation,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,123
+2024-05-06,Nebraska,Mountain Dew,2,72,4,💻IT Professional,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,133
+2024-05-07,Maryland,LaCroix Lime,1,24,4,🧑‍🍳Homemaker,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,135
+2024-05-09,Florida,Monster Energy,2,40,4,🛍️Retail / Service,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,96
+2024-05-09,Florida,Starbucks Iced Coffee,1,37,5,💰Finance,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,219
+2024-05-10,Illinois,Dasani Water,2,56,3,🏨Hospitality,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,223
+2024-05-13,Arkansas,Mountain Dew,2,37,5,🏨Hospitality,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,196
+2024-05-14,Alabama,Starbucks Iced Coffee,1,47,1,💻IT Professional,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,159
+2024-05-14,Indiana,Coca-Cola,2,19,2,🏛️Public Sector,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,277
+2024-05-19,New Mexico,bubly Lime,1,26,2,💻IT Professional,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,123
+2024-05-20,New Mexico,Sprite,1,37,3,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,31
+2024-05-22,Montana,Horizon Organic Milk,1,25,4,🧑‍⚕️Healthcare,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,153
+2024-05-23,Maine,Dunkin' Hot Coffee,1,45,5,🧩Other,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,89
+2024-05-24,New York,Powerade,2,30,4,👷Construction,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,12
+2024-05-25,Pennsylvania,Dasani Water,1,26,3,👷Construction,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,25
+2024-05-26,New Mexico,Minute Maid Orange Juice,2,28,5,🧩Other,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,156
+2024-05-28,Louisiana,Pepsi,2,29,1,🧑‍🍳Homemaker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,96
+2024-05-31,New Jersey,Pepsi,1,32,4,💻IT Professional,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,174
+2024-05-31,Ohio,Starbucks Pike Place Roast,1,21,5,🛍️Retail / Service,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,133
+2024-06-01,Maryland,Monster Energy,1,46,5,💰Finance,0,Monster Beverage/🔋Energy Drinks,Monster Beverage,❄️Cold,🔋Energy Drinks,,144
+2024-06-08,Illinois,Gatorade,1,36,5,🧑‍🏫Education,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,133
+2024-06-14,Wisconsin,Red Bull,2,22,4,👷Manufacturing,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,50
+2024-06-16,South Carolina,Starbucks Pike Place Roast,2,58,4,👷Construction,0,Starbucks/☕Coffee,Starbucks,🔥Hot,☕Coffee,,139
+2024-06-16,North Dakota,Dunkin' Hot Coffee,1,29,4,👷Construction,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,168
+2024-06-17,Montana,Sprite,1,33,3,🧑‍🎓Student,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,163
+2024-06-18,Florida,Mountain Dew,1,42,3,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,69
+2024-06-20,Alabama,7UP,2,36,3,🚚Transportation,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,192
+2024-06-21,South Carolina,Coca-Cola,1,64,4,🏛️Public Sector,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,241
+2024-06-22,New York,bubly Lime,2,34,4,🧑‍🎓Student,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,144
+2024-06-22,Maine,Pure Leaf Sweet Tea,2,75,4,🏨Hospitality,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,175
+2024-06-25,North Carolina,Dunkin' Hot Coffee,2,23,4,🧑‍🍳Homemaker,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,146
+2024-06-27,Louisiana,Diet Coke,2,74,5,💰Finance,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,94
+2024-06-28,Connecticut,LaCroix Lime,1,20,4,💰Finance,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,199
+2024-06-30,District of Columbia,Dunkin' Hot Coffee,2,74,1,👨‍💼Office Worker,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,100
+2024-06-30,Wyoming,Vitaminwater,1,30,5,🏛️Public Sector,0,The Coca-Cola Company/🧂Enhanced Water,The Coca-Cola Company,❄️Cold,🧂Enhanced Water,,171
+2024-07-02,New Jersey,Sprite,2,37,4,🧑‍🍳Homemaker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,213
+2024-07-05,New Mexico,Lipton Iced Tea,2,28,3,🏨Hospitality,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,107
+2024-07-06,Wyoming,Sprite,1,68,5,💻IT Professional,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,204
+2024-07-10,West Virginia,LaCroix Lime,1,35,2,🧩Other,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,22
+2024-07-11,Ohio,Powerade,1,21,4,🧩Other,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,121
+2024-07-11,Alaska,Starbucks Iced Coffee,1,29,5,🏨Hospitality,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,206
+2024-07-16,Illinois,Dasani Water,1,21,5,🏛️Public Sector,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,79
+2024-07-16,Maine,7UP,1,55,5,🛍️Retail / Service,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,229
+2024-07-20,Georgia,Mountain Dew,1,63,5,🏛️Public Sector,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,210
+2024-07-20,Oregon,Mountain Dew,2,41,4,🛍️Retail / Service,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,134
+2024-07-27,Arizona,Dasani Water,2,41,4,🏨Hospitality,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,155
+2024-07-27,Missouri,Dunkin' Hot Coffee,1,58,4,🧑‍🍳Homemaker,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,101
+2024-08-01,Oklahoma,Diet Coke,1,40,4,🏛️Public Sector,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,148
+2024-08-02,Illinois,Gatorade,2,73,5,💻IT Professional,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,215
+2024-08-04,Montana,Lipton Iced Tea,2,40,3,🛍️Retail / Service,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,101
+2024-08-05,Rhode Island,Sprite,2,24,5,🚚Transportation,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,110
+2024-08-07,Pennsylvania,Starbucks Pike Place Roast,2,41,4,🏛️Public Sector,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,216
+2024-08-07,Arizona,7UP,1,70,3,🛍️Retail / Service,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,172
+2024-08-07,Washington,Red Bull,1,36,5,🧑‍🏫Education,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,160
+2024-08-08,New Mexico,Sprite,2,23,1,👷Construction,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,92
+2024-08-09,Oklahoma,Red Bull,2,38,5,💰Finance,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,159
+2024-08-10,New Mexico,Pepsi,1,25,4,🧑‍🏫Education,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,202
+2024-08-11,New Hampshire,Powerade,2,29,3,🧑‍🏫Education,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,230
+2024-08-11,North Dakota,Dr Pepper,1,64,5,🚚Transportation,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,198
+2024-08-12,New York,bubly Lime,1,27,4,💻IT Professional,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,240
+2024-08-12,Nebraska,Dasani Water,2,21,5,🧑‍🎓Student,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,209
+2024-08-16,Minnesota,Starbucks Iced Coffee,2,38,2,👷Construction,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,178
+2024-08-19,Illinois,Snapple Peach Tea,1,26,2,👨‍💼Office Worker,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,194
+2024-08-19,District of Columbia,Starbucks Pike Place Roast,2,43,5,🧑‍🎓Student,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,174
+2024-08-20,Michigan,Gatorade,1,38,3,🛍️Retail / Service,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,217
+2024-08-22,Nevada,Diet Coke,1,62,5,🧑‍🍳Homemaker,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,132
+2024-08-24,Indiana,Pure Leaf Sweet Tea,1,57,4,🧑‍💼Self-employed,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,254
+2024-08-30,Utah,Lipton Iced Tea,1,35,3,🧑‍🏫Education,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,201
+2024-09-01,Kentucky,Dunkin' Iced Coffee,2,28,2,🛍️Retail / Service,0,Dunkin'/☕Coffee,Dunkin',❄️Cold,☕Coffee,,174
+2024-09-02,Rhode Island,Starbucks Iced Coffee,1,20,5,🧑‍🍳Homemaker,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,124
+2024-09-07,Vermont,bubly Lime,1,30,5,💻IT Professional,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,100
+2024-09-08,North Carolina,Dunkin' Hot Coffee,1,37,3,🧑‍⚕️Healthcare,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,86
+2024-09-09,West Virginia,Lipton Iced Tea,1,47,4,💰Finance,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,131
+2024-09-10,Virginia,Pure Leaf Sweet Tea,1,25,4,🧑‍🏫Education,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,226
+2024-09-12,South Dakota,Dr Pepper,2,38,1,🚚Transportation,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,209
+2024-09-18,Oklahoma,Minute Maid Orange Juice,2,23,5,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,126
+2024-09-21,Pennsylvania,Diet Coke,1,63,5,💻IT Professional,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,149
+2024-09-22,New York,Diet Pepsi,2,31,4,🏛️Public Sector,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,110
+2024-09-22,Michigan,Sprite,2,59,1,💻IT Professional,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,54
+2024-09-24,New York,Coca-Cola,2,34,1,🚚Transportation,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,71
+2024-09-25,North Carolina,Snapple Peach Tea,1,28,3,🧩Other,0,Keurig Dr Pepper/🍹Ready-to-Drink Tea,Keurig Dr Pepper,❄️Cold,🍹Ready-to-Drink Tea,,155
+2024-09-26,New Mexico,LaCroix Lime,2,55,5,🏛️Public Sector,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,145
+2024-09-28,Tennessee,Pure Leaf Sweet Tea,1,32,5,🏨Hospitality,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,165
+2024-10-01,Maryland,Minute Maid Orange Juice,1,25,4,🏛️Public Sector,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,158
+2024-10-05,Illinois,Red Bull,1,61,4,🧩Other,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,53
+2024-10-08,North Dakota,Horizon Organic Milk,2,31,2,🏛️Public Sector,0,Danone/🥛Dairy Drinks,Danone,❄️Cold,🥛Dairy Drinks,,30
+2024-10-10,Maryland,Minute Maid Orange Juice,2,28,1,💰Finance,0,The Coca-Cola Company/🍊Juice,The Coca-Cola Company,❄️Cold,🍊Juice,,64
+2024-10-13,Pennsylvania,Diet Pepsi,1,34,5,💻IT Professional,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,311
+2024-10-13,New Jersey,Gatorade,1,32,4,👨‍💼Office Worker,0,PepsiCo/🧂Sports Drinks,PepsiCo,❄️Cold,🧂Sports Drinks,,107
+2024-10-14,Massachusetts,Sprite,1,21,3,🚚Transportation,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,123
+2024-10-15,California,Mountain Dew,1,25,1,🧑‍⚕️Healthcare,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,150
+2024-10-15,North Dakota,Starbucks Iced Coffee,2,54,5,🧑‍⚕️Healthcare,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,89
+2024-10-18,Missouri,Mountain Dew,1,50,4,🧑‍⚕️Healthcare,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,67
+2024-10-21,Hawaii,Diet Pepsi,2,32,3,👨‍💼Office Worker,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,163
+2024-10-26,Oregon,Fanta Orange,1,47,4,🧑‍⚕️Healthcare,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,148
+2024-11-03,Michigan,Dunkin' Iced Coffee,1,36,5,🧑‍🏫Education,0,Dunkin'/☕Coffee,Dunkin',🔥Hot,☕Coffee,,27
+2024-11-05,South Carolina,Red Bull,1,33,4,🚚Transportation,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,59
+2024-11-05,Mississippi,Red Bull,2,62,4,🏛️Public Sector,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,4
+2024-11-05,New York,Simply Orange,1,54,5,🏛️Public Sector,0,Simply/🍊Juice,Simply,❄️Cold,🍊Juice,,14
+2024-11-08,Oregon,Red Bull,1,25,4,👷Manufacturing,0,Red Bull/🔋Energy Drinks,Red Bull,❄️Cold,🔋Energy Drinks,,75
+2024-11-09,Kentucky,Mountain Dew,2,28,5,🧑‍🎓Student,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,22
+2024-11-10,North Dakota,Fanta Orange,2,52,3,🧑‍🏫Education,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,98
+2024-11-11,Louisiana,Lipton Iced Tea,2,22,2,🧩Other,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,🔥Hot,🍹Ready-to-Drink Tea,,15
+2024-11-11,Iowa,Powerade,2,21,3,🧑‍🏫Education,0,The Coca-Cola Company/🧂Sports Drinks,The Coca-Cola Company,❄️Cold,🧂Sports Drinks,,127
+2024-11-12,Utah,bubly Lime,2,49,4,👷Manufacturing,0,PepsiCo/🫧Sparkling Water,PepsiCo,❄️Cold,🫧Sparkling Water,,93
+2024-11-13,Vermont,Dr Pepper,2,58,4,🧑‍🎓Student,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,🔥Hot,🥤Soft Drinks,,125
+2024-11-16,Idaho,Fanta Orange,1,63,1,🧩Other,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,69
+2024-11-17,Utah,LaCroix Lime,1,68,4,👷Manufacturing,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,87
+2024-11-21,Nevada,Mountain Dew,2,72,4,🛍️Retail / Service,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,135
+2024-11-29,New Mexico,7UP,2,50,2,🏨Hospitality,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,46
+2024-12-01,Idaho,LaCroix Lime,1,23,5,🛍️Retail / Service,0,National Beverage/🫧Sparkling Water,National Beverage,❄️Cold,🫧Sparkling Water,,36
+2024-12-03,Delaware,Starbucks Iced Coffee,1,51,5,🏨Hospitality,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,101
+2024-12-03,New York,7UP,2,28,5,🧑‍💼Self-employed,0,Keurig Dr Pepper/🥤Soft Drinks,Keurig Dr Pepper,❄️Cold,🥤Soft Drinks,,216
+2024-12-04,South Dakota,Mountain Dew,2,32,3,💰Finance,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,34
+2024-12-08,Indiana,Pure Leaf Sweet Tea,1,37,5,💰Finance,0,Pepsi Lipton/🍹Ready-to-Drink Tea,Pepsi Lipton,❄️Cold,🍹Ready-to-Drink Tea,,210
+2024-12-16,Wyoming,Aquafina,2,39,4,🧩Other,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,172
+2024-12-17,West Virginia,Aquafina,1,28,4,🧑‍⚕️Healthcare,0,PepsiCo/💧Bottled Water,PepsiCo,❄️Cold,💧Bottled Water,,152
+2024-12-22,Illinois,Dasani Water,1,71,5,🏨Hospitality,0,The Coca-Cola Company/💧Bottled Water,The Coca-Cola Company,❄️Cold,💧Bottled Water,,150
+2024-12-23,Connecticut,Mountain Dew,2,71,4,🚚Transportation,0,PepsiCo/🥤Soft Drinks,PepsiCo,❄️Cold,🥤Soft Drinks,,143
+2024-12-24,Delaware,Diet Pepsi,1,43,3,🏛️Public Sector,0,PepsiCo/🥤Soft Drinks,PepsiCo,🔥Hot,🥤Soft Drinks,,122
+2024-12-25,Colorado,Aquafina,1,37,5,🏨Hospitality,0,PepsiCo/💧Bottled Water,PepsiCo,🔥Hot,💧Bottled Water,,201
+2024-12-25,South Carolina,Coca-Cola,2,61,4,🧩Other,0,The Coca-Cola Company/🥤Soft Drinks,The Coca-Cola Company,❄️Cold,🥤Soft Drinks,,137
+2024-12-28,South Carolina,Starbucks Iced Coffee,1,21,3,💰Finance,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,174
+2024-12-28,South Dakota,Starbucks Iced Coffee,1,30,3,🧩Other,0,Starbucks/☕Coffee,Starbucks,❄️Cold,☕Coffee,,65
