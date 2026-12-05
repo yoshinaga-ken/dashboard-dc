@@ -1,0 +1,198 @@
+{
+  "title": "🌏世界各国の社会経済指標",
+  "description": "世界各国の社会経済指標をまとめたデータセットです。各国の人口、GDP、医療費、教育水準などの情報が含まれています。",
+  "common": {
+    "cntColumn": "select",
+    "aggregation": {
+      "initial": "avg",
+      "#modes": ["avg", "sum"],
+      "labels": {
+        "sum": {
+          "name": "📈インフレ:総GDPの年間成長率",
+          "unit": "%"
+        },
+        "avg": {
+          "name": "📈インフレ:総GDPの年間成長率",
+          "unit": "%"
+        }
+      }
+    }
+  },
+  "dataReference": {
+    "🌏 Countries- Intermediate 🗃️ Dataset@kaggle": "https://www.kaggle.com/datasets/samira1992/countries-intermediate-dataset"
+  },
+  "chartMap": {
+    "defaultVisible": true,
+    "mapScope": "world",
+    "zoomOnSelect": 0,
+    "tooltip": "detail"
+  },
+  "chartDate": {
+    "name": "日付",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartYear": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartMonth": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartSeason": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartWeek": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart1": {
+    "name": "国名",
+    "imagePath": "/dashboard-dc/img/icon/world",
+    "imageTooltip": "all",
+    "showLabelFilter": 1
+  },
+  "chart2": {
+    "name": "地域",
+    "imageTooltip": "all",
+    "showLabelFilter": 0
+  },
+  "chart3": {
+    "name": "💔5歳未満児の死亡数(1000人中)",
+    "chartType": "bar",
+    "scale": 10,
+    "showLegend": 0,
+    "keyLabelTemplate": "${scaleVal}人",
+    "aggregation": "count",
+    "valueLabelTemplate": "${val}ヵ国"
+  },
+  "chart4": {
+    "name": "👶子供の数(女性1人中)",
+    "scale": 1,
+    "keyLabelTemplate": "${scaleVal}人",
+    "showLegend": true,
+    "valueUnit": "人",
+    "aggregation": "count",
+    "valueLabelTemplate": "${val}ヵ国"
+  },
+  "chart5": {
+    "name": "平均寿命",
+    "scale": "5",
+    "keyLabelTemplate": "${scaleVal}歳"
+  },
+  "chart6": {
+    "name": "人口密度",
+    "defaultVisible": 1,
+    "scale": 100,
+    "valueUnit": "人"
+  },
+  "chart7": {
+    "name": "未使用",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart8": {
+    "name": "🏥医療費:1人当たりのGDPに対する割合%",
+    "scale": "@round:0",
+    "showLegend": 1,
+    "keyLabelTemplate": "${scaleVal}％",
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart9": {
+    "name": "💰所得(平均年収):ドル",
+    "scale": 5000,
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart10": {
+    "name": "輸出:1人当たりの輸出:GDPに対する割合%",
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}％",
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart11": {
+    "name": "輸入:1人当たりの輸出:GDPに対する割合%",
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}％",
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart12": {
+    "name": "💰一人当たりのGDP:ドル",
+    "scale": 5000,
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart13": {
+    "name": "📈インフレ:総GDPの年間成長率:%",
+    "scale": "@round:0",
+    "keyLabelTemplate": "${scaleVal}％",
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "layout": {
+    "height": "80%",
+    "panels": {
+      "row": [
+        {
+          "column": [
+            {
+              "row": [
+                {
+                  "panel": "chart1",
+                  "size": 50
+                },
+                {
+                  "panel": "chart2",
+                  "size": 50
+                }
+              ],
+              "size": 36
+            },
+            {
+              "panel": "map",
+              "size": 64
+            }
+          ],
+          "size": 54
+        },
+        {
+          "column": [
+            {
+              "panel": "chart3",
+              "size": 25
+            },
+            {
+              "panel": "chart4",
+              "size": 24
+            },
+            {
+              "panel": "chart5",
+              "size": 22
+            },
+            {
+              "panel": "chart6",
+              "size": 29
+            }
+          ],
+          "size": 46
+        }
+      ]
+    }
+  }
+}

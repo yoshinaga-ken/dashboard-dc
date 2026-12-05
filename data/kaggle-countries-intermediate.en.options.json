@@ -1,0 +1,202 @@
+{
+  "title": "🌏Socio-Economic Indicators of Countries Worldwide",
+  "locale": "en",
+  "description": "A dataset summarizing socio-economic indicators for countries around the world, including population, GDP, healthcare spending, and education levels.",
+  "common": {
+    "cntColumn": "select",
+    "aggregation": {
+      "initial": "avg",
+      "#modes": [
+        "avg",
+        "sum"
+      ],
+      "labels": {
+        "sum": {
+          "name": "📈Inflation: Annual % Growth of Total GDP",
+          "unit": "%"
+        },
+        "avg": {
+          "name": "📈Inflation: Annual % Growth of Total GDP",
+          "unit": "%"
+        }
+      }
+    }
+  },
+  "dataReference": {
+    "🌏 Countries- Intermediate 🗃️ Dataset@kaggle": "https://www.kaggle.com/datasets/samira1992/countries-intermediate-dataset"
+  },
+  "chartMap": {
+    "defaultVisible": true,
+    "mapScope": "world",
+    "zoomOnSelect": 0,
+    "tooltip": "detail"
+  },
+  "chartDate": {
+    "name": "Date",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartYear": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartMonth": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartSeason": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartWeek": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart1": {
+    "name": "Country",
+    "imagePath": "/dashboard-dc/img/icon/world",
+    "imageTooltip": "all",
+    "showLabelFilter": 1
+  },
+  "chart2": {
+    "name": "Region",
+    "imageTooltip": "all",
+    "showLabelFilter": 0
+  },
+  "chart3": {
+    "name": "💔Child Mortality (per 1,000 live births)",
+    "chartType": "bar",
+    "scale": 10,
+    "showLegend": 0,
+    "keyLabelTemplate": "${scaleVal}",
+    "aggregation": "count",
+    "#valueLabelTemplate": "${val}ctry"
+  },
+  "chart4": {
+    "name": "👶Fertility Rate (children per woman)",
+    "scale": 1,
+    "keyLabelTemplate": "${scaleVal} children",
+    "showLegend": true,
+    "valueUnit": " children",
+    "aggregation": "count",
+    "valueLabelTemplate": "${val}ctry"
+  },
+  "chart5": {
+    "name": "Life Expectancy",
+    "scale": "5",
+    "keyLabelTemplate": "${scaleVal} yrs"
+  },
+  "chart6": {
+    "name": "Population Density",
+    "defaultVisible": 1,
+    "scale": 100,
+    "valueUnit": " people/km²"
+  },
+  "chart7": {
+    "name": "Unused",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart8": {
+    "name": "🏥Health Spending (% of GDP per capita)",
+    "scale": "@round:0",
+    "showLegend": 1,
+    "keyLabelTemplate": "${scaleVal}%",
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart9": {
+    "name": "💰Income (Avg. Annual, USD)",
+    "scale": 5000,
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart10": {
+    "name": "Exports (% of GDP per capita)",
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}%",
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart11": {
+    "name": "Imports (% of GDP per capita)",
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}%",
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart12": {
+    "name": "💰GDP per Capita (USD)",
+    "scale": 5000,
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart13": {
+    "name": "📈Inflation (Annual % Growth of Total GDP)",
+    "scale": "@round:0",
+    "keyLabelTemplate": "${scaleVal}%",
+    "showLegend": 1,
+    "margins": {
+      "left": 200
+    }
+  },
+  "layout": {
+    "height": "80%",
+    "panels": {
+      "row": [
+        {
+          "column": [
+            {
+              "row": [
+                {
+                  "panel": "chart1",
+                  "size": 50
+                },
+                {
+                  "panel": "chart2",
+                  "size": 50
+                }
+              ],
+              "size": 36
+            },
+            {
+              "panel": "map",
+              "size": 64
+            }
+          ],
+          "size": 54
+        },
+        {
+          "column": [
+            {
+              "panel": "chart3",
+              "size": 25
+            },
+            {
+              "panel": "chart4",
+              "size": 24
+            },
+            {
+              "panel": "chart5",
+              "size": 22
+            },
+            {
+              "panel": "chart6",
+              "size": 29
+            }
+          ],
+          "size": 46
+        }
+      ]
+    }
+  }
+}

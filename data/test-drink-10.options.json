@@ -1,0 +1,259 @@
+{
+  "locale": "ja",
+  "title": "🥫コンビニ 清涼飲料水 販売数",
+  "description": "飲料種別・店舗規模別・地域別コンビニエンスストア清涼飲料水販売データの多次元分析",
+  "data": {
+    "#url": "/dashboard-dc/data/test-drink-50.csv",
+    "##url": "/dashboard-dc/data/test-drink-5column.csv",
+    "###url": "https://docs.google.com/spreadsheets/d/{DOCUMENT_ID}/edit?usp=sharing",
+    "####url": "https://example.com/sales.csv"
+  },
+  "common": {
+    "#isCntColumnFilteredChart": 1,
+    "cntColumn": "select",
+    "#cntColumnValue": 1,
+    "showStackSelector": 0,
+    "stackedChart": {
+      "emptyFilterSeries": "all",
+      "filterLinkedColumns": [1, 2],
+      "columns": [4, 5],
+      "defaultColumn": 4
+    },
+    "aggregation": {
+      "initial": "sum",
+      "modes": ["sum", "count", "avg"],
+      "labels": {
+        "sum": {
+          "name": "販売数",
+          "unit": "本"
+        },
+        "count": {
+          "name": "販売記録",
+          "unit": "件"
+        },
+        "avg": {
+          "name": "平均販売数",
+          "unit": "本"
+        }
+      }
+    }
+  },
+  "chartTube": {
+    "searchPrefix": "清涼飲料水"
+  },
+  "chartMap": {
+    "defaultVisible": 1,
+    "#mapType": "image",
+    "#mapImageUrl": "http://dq3.opatil.com/data/media/map02.gif",
+    "mapScope": "JP",
+    "zoomOnSelect": false
+  },
+  "chartDate": {
+    "elasticY": false,
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "isRangeChart": true,
+    "isFilterMissingCorrect": false,
+    "valueLabelType": "minMax",
+    "options": {
+      "barWidth": 8
+    }
+  },
+  "chartDate2": {
+    "defaultVisible": 0,
+    "elasticY": true,
+    "#chartType": "stacks",
+    "renderArea": true,
+    "renderDataPoints": true,
+    "isFilterMissingCorrect": true,
+    "valueLabelType": "minMax"
+  },
+  "chartYear": {
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "margins": {
+      "left": 100
+    }
+  },
+  "chartMonth": {
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "margins": {
+      "left": 100
+    }
+  },
+  "chartSeason": {
+    "exclude": 0,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "#showStackSelector": 0,
+    "#chartType": "bar"
+  },
+  "chartWeek": {
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "margins": {
+      "left": 100
+    }
+  },
+  "chart1": {
+    "name": "都道府県",
+    "orderCycle": ["valueDesc", "valueAsc"],
+    "imagePath": null,
+    "#imagePath": "/dashboard-dc/img/world",
+    "showLabelFilter": 0
+  },
+  "chart2": {
+    "name": "商品名",
+    "imageTooltip": "all",
+    "imagePath": null,
+    "#imagePath": "/dashboard-dc/img/drink.png",
+    "orderCycle": ["valueDesc", "valueAsc", "keyDesc", "keyAsc", "dateDesc", "dateAsc"],
+    "#order": "valueAsc",
+    "showLabelFilter": 1,
+    "aggregation": "sum"
+  },
+  "chart3": {
+    "i": 3,
+    "name": "性別",
+    "unit": ["不明", "♂男", "♀女", "HELLO"],
+    "chartType": "sunburst",
+    "options": {
+      "barWidth": 100
+    },
+    "imagePath": "/dashboard-dc/img/drink.png",
+    "#imagePath": "/dashboard-dc/img/${d[6].replace(/(.+)/, '$1IMG')}.png",
+    "showLegend": true,
+    "showLabelFilter": 1,
+    "margins": {
+      "top": 20,
+      "left": 100
+    }
+  },
+  "chart4": {
+    "name": "年齢",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}代",
+    "valueLabelType": "minMax",
+    "showLabelFilter": 1,
+    "options": {
+      "showChartTypeSwitcher": 1
+    }
+  },
+  "chart5": {
+    "name": "評価",
+    "order": "asc",
+    "orderCycle": ["valueAsc", "valueDesc", "keyAsc"],
+    "showStackSelector": 0,
+    "showLabelFilter": 1,
+    "options": {
+      "showChartTypeSwitcher": 0,
+      "renderDataPoints": 1
+    }
+  },
+  "chart6": {
+    "name": "職業",
+    "chartType": "bar",
+    "orderCycle": ["valueDesc"]
+  },
+  "chart7": {
+    "name": "職業カテゴリ",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "unit": [
+      "",
+      "無職",
+      "教職員",
+      "学生",
+      "園児",
+      "入所者",
+      "医師",
+      "看護師",
+      "看護職員",
+      "医療従事者",
+      "介護職員",
+      "福祉事業従事者",
+      "保育園職員",
+      "歯医者勤務",
+      "警察官",
+      "自衛・消防官",
+      "公務員",
+      "団体職員",
+      "経営者・役員",
+      "運転手",
+      "運送業",
+      "飲食業",
+      "飲食店従業員",
+      "接客業",
+      "サービス業",
+      "パート・アルバイト",
+      "自営業",
+      "製造業",
+      "土木建築業",
+      "スポーツ選手",
+      "会社員",
+      "事務職員"
+    ]
+  },
+  "chart8": {
+    "name": "メーカー",
+    "defaultVisible": 1,
+    "chartType": "row",
+    "orderCycle": false
+  },
+  "chart9": {
+    "name": "季節 > メーカー",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "chartType": "sunburst",
+    "showLabelFilter": 1,
+    "#showStackSelector": 1,
+    "aggregation": "count",
+    "options": {
+      "keyIndex": "$season/$8"
+    },
+    "showLegend": false
+  },
+  "chart10": {
+    "name": "価格",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "keyLabelTemplate": "💴${scaleVal}円",
+    "#order": "valueDesc",
+    "#aggregation": "avg",
+    "showLegend": 0,
+    "valueName": "💰価格",
+    "valueUnit": "円",
+    "labels": {
+      "sum": {
+        "name": "💰価格",
+        "unit": "円"
+      },
+      "count": {
+        "name": "価格記録",
+        "unit": "件"
+      },
+      "avg": {
+        "name": "💰平均価格",
+        "unit": "円"
+      }
+    }
+  },
+  "chart11": {
+    "name": "売り上げ",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "chartType": "bar",
+    "orderCycle": false,
+    "scale": 500,
+    "keyLabelTemplate": "${scaleVal}円",
+    "#order": "valueDesc",
+    "showLegend": true,
+    "margins": {
+      "left": 100
+    }
+  }
+}

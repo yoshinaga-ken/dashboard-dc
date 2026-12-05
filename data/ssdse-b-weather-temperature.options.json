@@ -1,0 +1,216 @@
+{
+  "title": "都道府県別の平均気温推移 (期間:2005~2022:18年間)",
+  "dataReference": {
+    "SSDSE-県別推移（SSDSE-B）:人口、経済、教育、労働、医療、福祉など、様々な分野の統計データ @独立行政法人統計センター": "https://www.nstac.go.jp/use/literacy/ssdse/#SSDSE-B",
+    "SSDSE-県別推移の各項目の解説 @独立行政法人統計センター": "https://www.nstac.go.jp/files/kaisetsu-B-2025.pdf"
+  },
+  "common": {
+    "valueUnit": "℃",
+    "stackedChart": {
+      "filterLinkedColumns": [1],
+      "columns": [4, 8, 9],
+      "defaultColumn": 1
+    },
+    "aggregation": {
+      "initial": "avg",
+      "modes": ["avg", "sum", "count"],
+      "labels": {
+        "avg": { "name": "平均気温", "unit": "℃" },
+        "sum": { "name": "合計気温", "unit": "℃" },
+        "count": { "name": "レコード数", "unit": "件" }
+      }
+    }
+  },
+  "data": {
+    "#url": "/dashboard-dc/data/ja-weather-temperature-3-1872.csv",
+    "##url": "/dashboard-dc/data/ja-weather-temperature-3.light.csv",
+    "###url": "/dashboard-dc/data/ja-weather-temperature.csv",
+    "####url": "/dashboard-dc/data/ja-weather-temperature.light.csv",
+    "#####url": "https://docs.google.com/spreadsheets/d/{DOCUMENT_ID}/edit?usp=sharing"
+  },
+  "chartDate": {
+    "elasticY": "minMax",
+    "chartType": "line",
+    "options": {
+      "renderArea": 1
+    },
+    "keyLabelFormatDate": "YYYY",
+    "valueLabelType": "minMax",
+    "#scale": "3months"
+  },
+  "chartYear": {
+    "name": "📅年",
+    "defaultVisible": 1,
+    "showLegend": 1,
+    "showStackSelector": 0,
+    "chartType": "line",
+    "elasticY": "minMax"
+  },
+  "chartMonth": {
+    "defaultVisible": 0,
+    "#chartType": "line"
+  },
+  "chartSeason": {
+    "defaultVisible": 0
+  },
+  "chartWeek": {
+    "defaultVisible": 0
+  },
+  "chart1": {
+    "name": "🗾都道府県",
+    "showLabelFilter": 1,
+    "orderCycle": ["valueDesc", "valueAsc"]
+  },
+  "chart2": {
+    "name": "🏘️市区町村",
+    "exclude": 1
+  },
+  "chart3": {
+    "name": "💧降水量",
+    "chartType": "bar",
+    "scale": 500,
+    "showStackSelector": 0,
+    "showLegend": 0,
+    "aggregation": "count"
+  },
+  "chart4": {
+    "name": "☔降水日数",
+    "defaultVisible": 1,
+    "scale": 30,
+    "showLegend": 0,
+    "aggregation": "count"
+  },
+  "chart5": {
+    "name": "未使用1",
+    "exclude": 1
+  },
+  "chart6": {
+    "name": "未使用2",
+    "exclude": 1
+  },
+  "chart7": {
+    "name": "未使用3",
+    "exclude": 1
+  },
+  "chart8": {
+    "name": "☀️最高気温",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "scale": 2,
+    "showLegend": 0,
+    "aggregation": "count"
+  },
+  "chart9": {
+    "name": "️❄️最低気温",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "scale": 2,
+    "showLegend": 0,
+    "aggregation": "count"
+  },
+  "chart10": {
+    "name": "🗾都道府県 > ☀️最高気温",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$1/$8"
+    }
+  },
+  "chart11": {
+    "name": "🗾都道府県 > ❄️最低気温",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$1/$9"
+    }
+  },
+  "chartMap": {
+    "defaultVisible": true,
+    "zoomOnSelect": 0,
+    "mapScope": "JP"
+  },
+  "chartTube": {
+    "searchPrefix": "都道府県別平均気温"
+  },
+  "layout": {
+    "height": "120%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "panel": "chart1",
+                "size": 46
+              },
+              {
+                "panel": "map",
+                "size": 54
+              }
+            ],
+            "size": 34
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 39
+              },
+              {
+                "panel": "year",
+                "size": 31
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart3",
+                    "size": 47
+                  },
+                  {
+                    "panel": "chart4",
+                    "size": 53
+                  }
+                ],
+                "size": 30
+              }
+            ],
+            "size": 66
+          }
+        ],
+        "size": 49
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 50
+          },
+          {
+            "panel": "chart9",
+            "size": 50
+          }
+        ],
+        "size": 16
+      },
+      {
+        "row": [
+          {
+            "panel": "chart11",
+            "size": 50
+          },
+          {
+            "panel": "chart10",
+            "size": 50
+          }
+        ],
+        "size": 35
+      }
+    ]
+  }
+}
