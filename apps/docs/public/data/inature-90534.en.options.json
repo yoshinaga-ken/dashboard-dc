@@ -1,0 +1,224 @@
+{
+  "title": "🐟Oryzias Observations@iNaturalist",
+  "locale": "en",
+  "description": "Oryzias (ricefish) - iNaturalist observation data (taxon 90534)",
+  "common": {
+    "valueUnit": "records",
+    "valueName": "Observations",
+    "stackedBarChart": {
+      "emptyFilterSeries": "all",
+      "filterLinkedColumns": [1, 2, 6],
+      "columns": [],
+      "defaultColumn": 6
+    },
+    "cntColumnValue": 1
+  },
+  "dataReference": {
+    "Oryzias (taxon 90534)@iNaturalist": "https://www.inaturalist.org/observations?subview=map&taxon_id=90534",
+    "iNaturalist Open Data": "https://github.com/inaturalist/inaturalist-open-data"
+  },
+  "chartTube": {
+    "defaultVisible": 1,
+    "searchPrefix": "medaka",
+    "youtubeApiKey": "---------------------------------------"
+  },
+  "chartMap": {
+    "defaultVisible": 1,
+    "mapType": "world"
+  },
+  "chartDate": {
+    "defaultVisible": 1,
+    "keyLabelFormatDate": "YYYY"
+  },
+  "chartYear": {
+    "defaultVisible": 1,
+    "showLegend": 1,
+    "margins": {
+      "left": 100
+    }
+  },
+  "chartMonth": {
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "defaultVisible": 0
+  },
+  "chart1": {
+    "defaultVisible": 1,
+    "imagePath": "/img/icon/world",
+    "orderCycle": ["valueDesc", "dateAsc", "dateDesc"],
+    "imageTooltip": "img"
+  },
+  "chart2": {
+    "defaultVisible": 1,
+    "imageTooltip": "all",
+    "imagePath": null,
+    "orderCycle": ["valueDesc", "dateAsc", "dateDesc"]
+  },
+  "chart3": {
+    "i": 3,
+    "name": "Name",
+    "defaultVisible": 1,
+    "chartType": "row",
+    "orderCycle": ["dateAsc", "dateDesc"],
+    "order": "dateDesc",
+    "imagePath": "https://inaturalist-open-data.s3.amazonaws.com/photos/${d[7]}/small.${d[10]}",
+    "imageLink": "http://www.inaturalist.org/observations/${d[9]}",
+    "searchPrefixTemplate": "${d[3].replace(/(.+)_(.+)_(.+)/, '$1')}",
+    "imageTooltip": "all",
+    "imageSize": 180
+  },
+  "chart4": {
+    "name": "Unused",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "display": "none"
+  },
+  "chart5": {
+    "name": "Taxon ID",
+    "defaultVisible": 1,
+    "format": "s"
+  },
+  "chart6": {
+    "name": "Scientific Name",
+    "defaultVisible": 1
+  },
+  "chart7": {
+    "name": "ID_IMG",
+    "display": "none"
+  },
+  "chart8": {
+    "name": "Latitude;Longitude",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "format": "s",
+    "display": "detail",
+    "detailTemplate": "${d[8].replace(';',',')}"
+  },
+  "chart9": {
+    "name": "ID_URL",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "format": "s",
+    "display": "none"
+  },
+  "chart10": {
+    "name": "IMG_EXT",
+    "exclude": 0,
+    "defaultVisible": 0,
+    "display": "none"
+  },
+  "chart11": {
+    "name": "Month > ScientificName",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "chartType": "sunburst",
+    "showLegend": 0,
+    "options": {
+      "keyIndex": "$month/$6",
+      "minAngleForLabel": 0.05,
+      "equalRingSizes": true,
+      "#relativeRingSizes": [0.5, 0.8],
+      "#margins": {
+        "left": 200
+      },
+      "#legend": {
+        "x": 2,
+        "y": 2
+      }
+    }
+  },
+  "chart12": {
+    "name": "Season > ScientificName",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$season/$6"
+    }
+  },
+  "chart13": {
+    "name": "Country > ScientificName",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$1/$6"
+    }
+  },
+  "layout": {
+    "panels": [
+      {
+        "row": [
+          {
+            "panel": "chart3",
+            "size": 24
+          },
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 40
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 60
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "tabs": ["map", "tube"],
+                "active": "map",
+                "size": 50
+              }
+            ],
+            "size": 42
+          },
+          {
+            "column": [
+              {
+                "tabs": ["date", "year"],
+                "active": "year",
+                "size": 35
+              },
+              {
+                "tabs": ["month", "season"],
+                "active": "month",
+                "size": 31
+              },
+              {
+                "tabs": ["chart6", "chart5"],
+                "active": "chart6",
+                "size": 34
+              }
+            ],
+            "size": 34
+          }
+        ],
+        "size": 66
+      },
+      {
+        "row": [
+          {
+            "panel": "chart11",
+            "size": 50
+          },
+          {
+            "tabs": ["chart12", "chart13"],
+            "active": "chart13",
+            "size": 50
+          }
+        ],
+        "size": 34
+      }
+    ]
+  }
+}

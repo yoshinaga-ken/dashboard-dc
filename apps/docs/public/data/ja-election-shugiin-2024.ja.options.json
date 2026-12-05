@@ -1,0 +1,374 @@
+{
+  "title": "衆議院選挙 当選者一覧 2026年,2024年,2021年",
+  "locale": "ja",
+  "common": {
+    "valueUnit": "議席",
+    "valueName": "獲得議席",
+    "cntColumnValue": 1
+  },
+  "chartMap": {
+    "i": 1,
+    "defaultVisible": true,
+    "mapType": "JP"
+  },
+  "chartTube": {
+    "defaultVisible": true,
+    "searchPrefix": "衆議院選挙",
+    "youtubeApiKey": "---------------------------------------"
+  },
+  "chartDate": {
+    "defaultVisible": 0,
+    "elasticY": false,
+    "valueLabelType": "none",
+    "keyLabelFormatDate": "YYYY",
+    "margins": {
+      "left": 220
+    }
+  },
+  "chartYear": {
+    "defaultVisible": 1,
+    "showLegend": true,
+    "margins": {
+      "left": 220
+    }
+  },
+  "chartMonth": {
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartSeason": {
+    "defaultVisible": 0
+  },
+  "chartWeek": {
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "imagePath": "/img/icon/jp",
+    "imageExt": "png"
+  },
+  "chart2": {
+    "orderCycle": ["keyAsc", "dateAsc"],
+    "showLabelFilter": 1,
+    "valueLabelTemplate": "",
+    "imagePath": "https://sakanaclub.xsrv.jp/img/person/shugiin/${d[2].slice(0, -5).replace('･', '')}.jpg",
+    "imageSize": 48
+  },
+  "chart3": {
+    "name": "性別",
+    "chartType": "pie"
+  },
+  "chart4": {
+    "name": "年齢",
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}代"
+  },
+  "chart5": {
+    "name": "政党",
+    "defaultVisible": true,
+    "#keyLabelTemplate": "${scaleVal}党",
+    "order": "valueDesc"
+  },
+  "chart6": {
+    "name": "職業",
+    "defaultVisible": true,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart7": {
+    "name": "未使用",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart8": {
+    "name": "得票数",
+    "defaultVisible": 1,
+    "scale": 10000,
+    "showLegend": 0
+  },
+  "chart9": {
+    "name": "得票率(%)",
+    "defaultVisible": 1,
+    "scale": 5,
+    "keyLabelTemplate": "${scaleVal}%",
+    "showLegend": 0
+  },
+  "chart10": {
+    "name": "職業カテゴリ",
+    "defaultVisible": 1,
+    "chartType": "bar",
+    "order": "valueDesc",
+    "showLegend": 1,
+    "showStackSelector": 1,
+    "options": {
+      "barWidth": 10
+    },
+    "margins": {
+      "left": 1000
+    }
+  },
+  "chart11": {
+    "name": "選挙制度",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart12": {
+    "name": "小選挙区",
+    "defaultVisible": 1,
+    "isString": 1,
+    "showLegend": 0,
+    "keyLabelTemplate": "${scaleVal}区"
+  },
+  "chart13": {
+    "name": "現職・元職・新人",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart14": {
+    "name": "当選回数",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "keyLabelTemplate": "${val}回"
+  },
+  "chart15": {
+    "name": "推薦",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart16": {
+    "name": "性別 > 年齢",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$3/$4:10:代",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.05
+    }
+  },
+  "chart17": {
+    "name": "政党 > 性別",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "showLabelFilter": 1,
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$5/$3",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.1
+    }
+  },
+  "chart18": {
+    "name": "政党 > 年齢 > 性別",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "showLabelFilter": 1,
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$5/$4:10:代/$3",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.05
+    }
+  },
+  "chart19": {
+    "name": "政党 > 職業カテゴリ",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showLabelFilter": 1,
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$5/$10",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.05
+    }
+  },
+  "chart20": {
+    "name": "政党 > 都道府県",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showLabelFilter": 1,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$5/$1",
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.05
+    }
+  },
+  "chart21": {
+    "name": "🔖Q.消費税減税",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0
+  },
+  "chart22": {
+    "name": "🔖Q.対米外交",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0
+  },
+  "chart23": {
+    "name": "🔖Q.原子力発電の依存度",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0
+  },
+  "layout": {
+    "height": "250%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 50
+                  }
+                ],
+                "size": 37
+              },
+              {
+                "panel": "map",
+                "size": 39
+              },
+              {
+                "panel": "tube",
+                "size": 24
+              }
+            ],
+            "size": 40
+          },
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "year",
+                    "size": 48
+                  },
+                  {
+                    "panel": "chart11",
+                    "size": 30
+                  },
+                  {
+                    "panel": "chart3",
+                    "size": 22
+                  }
+                ],
+                "size": 31
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart4",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart5",
+                    "size": 50
+                  }
+                ],
+                "size": 31
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart9",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart8",
+                    "size": 50
+                  }
+                ],
+                "size": 38
+              }
+            ],
+            "size": 60
+          }
+        ],
+        "size": 31
+      },
+      {
+        "row": [
+          {
+            "panel": "chart13",
+            "size": 16
+          },
+          {
+            "panel": "chart10",
+            "size": 53
+          },
+          {
+            "panel": "chart6",
+            "size": 31
+          }
+        ],
+        "size": 10
+      },
+      {
+        "row": [
+          {
+            "panel": "chart14",
+            "size": 42
+          },
+          {
+            "panel": "chart12",
+            "size": 58
+          }
+        ],
+        "size": 10
+      },
+      {
+        "row": [
+          {
+            "panel": "chart15",
+            "size": 46
+          },
+          {
+            "panel": "chart16",
+            "size": 54
+          }
+        ],
+        "size": 13
+      },
+      {
+        "row": [
+          {
+            "panel": "chart17",
+            "size": 50
+          },
+          {
+            "panel": "chart18",
+            "size": 50
+          }
+        ],
+        "size": 18
+      },
+      {
+        "row": [
+          {
+            "panel": "chart19",
+            "size": 50
+          },
+          {
+            "panel": "chart20",
+            "size": 50
+          }
+        ],
+        "size": 18
+      }
+    ]
+  }
+}

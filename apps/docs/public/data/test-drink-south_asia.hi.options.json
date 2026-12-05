@@ -1,0 +1,284 @@
+{
+  "title": "पेय पदार्थों की बिक्री",
+  "locale": "hi",
+  "common": {
+    "valueName": "बिक्री इकाइयाँ",
+    "valueUnit": "इकाई",
+    "stackedBarChart": {
+      "columns": [4, 5, 6],
+      "filterLinkedColumns": [1],
+      "defaultColumn": 6
+    },
+    "showStackSelector": 1,
+    "aggregation": {
+      "modes": ["sum", "count", "avg"],
+      "labels": {
+        "sum": {
+          "name": "बिक्री इकाइयाँ",
+          "unit": "इकाई"
+        },
+        "count": {
+          "name": "बिक्री रिकॉर्ड",
+          "unit": "रिकॉर्ड"
+        },
+        "avg": {
+          "name": "औसत बिक्री इकाइयाँ",
+          "unit": "इकाई"
+        }
+      }
+    }
+  },
+  "data": {
+    "#url": "/data/test-drink-50.csv",
+    "##url": "/data/test-drink-5column.csv",
+    "###url": "https://docs.google.com/spreadsheets/d/{DOCUMENT_ID}/edit?usp=sharing",
+    "####url": "https://example.com/sales.csv"
+  },
+  "chartTube": {
+    "defaultVisible": 1,
+    "searchPrefix": "पेय",
+    "searchTriggerColumns": [1, 2, 4, 6, 9, 10, 11],
+    "youtubeApiKey": "---------------------------------------"
+  },
+  "chartMap": {
+    "i": 1,
+    "defaultVisible": 1,
+    "mapType": ["IN", "PK", "BD", "IR", "NP", "AF", "MM"],
+    "zoomOnSelect": false
+  },
+  "chartDate": {
+    "keyLabelFormatDate": "YYYY-MM",
+    "valueLabelType": "minMax",
+    "showLegend": 1,
+    "showStackSelector": 1,
+    "#scale": "week"
+  },
+  "chartYear": {
+    "showLegend": 0,
+    "valueLabelType": "all",
+    "showStackSelector": 0,
+    "options": {
+      "barWidth": 30
+    }
+  },
+  "chartMonth": {
+    "valueLabelType": "all",
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "options": {
+      "barWidth": 20
+    }
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "valueLabelType": "all",
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "i": 1,
+    "name": "राज्य / प्रांत",
+    "orderCycle": ["valueDesc", "dateAsc"],
+    "showLabelFilter": 1
+  },
+  "chart2": {
+    "i": 2,
+    "name": "उत्पाद",
+    "orderCycle": ["valueDesc", "keyAsc", "dateAsc"],
+    "showLabelFilter": 1,
+    "imagePath": "/img/drink.png",
+    "imageTooltip": "all"
+  },
+  "chart3": {
+    "i": 3,
+    "name": "लिंग",
+    "unit": ["अज्ञात", "♂पुरुष", "♀महिला"],
+    "showLegend": 0,
+    "showStackSelector": 0,
+    "chartType": "pie"
+  },
+  "chart4": {
+    "i": 4,
+    "name": "आयु",
+    "showLegend": 1,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal} वर्ष",
+    "chartType": "bar",
+    "valueLabelType": "minMax",
+    "margins": {
+      "left": 200
+    }
+  },
+  "chart5": {
+    "i": 5,
+    "name": "⭐रेटिंग",
+    "showLegend": 0,
+    "chartType": "bar"
+  },
+  "chart6": {
+    "i": 6,
+    "name": "पेशा"
+  },
+  "chart7": {
+    "i": 7,
+    "name": "अप्रयुक्त",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart8": {
+    "i": 8,
+    "name": "🏢निर्माता > 🔖श्रेणी",
+    "chartType": "sunburst",
+    "defaultVisible": 1,
+    "#showLabelFilter": 1,
+    "options": {
+      "keyIndex": "🏢$9/🔖$11"
+    }
+  },
+  "chart9": {
+    "i": 9,
+    "name": "🏢निर्माता",
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "showLegend": 1,
+    "showStackSelector": 1
+  },
+  "chart10": {
+    "i": 10,
+    "name": "❄️ठंडा/🔥गर्म",
+    "defaultVisible": 1,
+    "chartType": "pie"
+  },
+  "chart11": {
+    "i": 11,
+    "name": "🔖श्रेणी",
+    "defaultVisible": 1
+  },
+  "chart12": {
+    "i": 12,
+    "name": "मौसम > पेशा",
+    "defaultVisible": 1,
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$season/$6"
+    }
+  },
+  "layout": {
+    "height": "130%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 37
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 63
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "tabs": ["map", "tube"],
+                "active": "map",
+                "size": 50
+              }
+            ],
+            "size": 33
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 23
+              },
+              {
+                "row": [
+                  {
+                    "panel": "year",
+                    "size": 22
+                  },
+                  {
+                    "tabs": ["month", "season"],
+                    "active": "month",
+                    "size": 43
+                  },
+                  {
+                    "panel": "week",
+                    "size": 35
+                  }
+                ],
+                "size": 24
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart10",
+                    "size": 21
+                  },
+                  {
+                    "panel": "chart3",
+                    "size": 20
+                  },
+                  {
+                    "panel": "chart4",
+                    "size": 59
+                  }
+                ],
+                "size": 26
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart6",
+                    "size": 59
+                  },
+                  {
+                    "panel": "chart5",
+                    "size": 41
+                  }
+                ],
+                "size": 27
+              }
+            ],
+            "size": 67
+          }
+        ],
+        "size": 51
+      },
+      {
+        "row": [
+          {
+            "panel": "chart9",
+            "size": 50
+          },
+          {
+            "panel": "chart11",
+            "size": 50
+          }
+        ],
+        "size": 16
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 50
+          },
+          {
+            "panel": "chart12",
+            "size": 50
+          }
+        ],
+        "size": 33
+      }
+    ]
+  }
+}

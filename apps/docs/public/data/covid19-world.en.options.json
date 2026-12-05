@@ -1,0 +1,159 @@
+{
+  "title": "COVID-19 Global Infection Status (~2021-07)",
+  "common": {
+    "valueName": "",
+    "valueUnit": "",
+    "stackedBarChart": {
+      "columns": [5, 2, 6],
+      "filterLinkedColumns": [1],
+      "defaultColumn": 1
+    }
+  },
+  "chartDate": {
+    "elasticY": true,
+    "keyLabelFormatDate": "YYYY-MM",
+    "valueLabelType": "minMax",
+    "scale": "week"
+  },
+  "chartYear": {
+    "showLegend": true
+  },
+  "chartSeason": {
+    "defaultVisible": false
+  },
+  "chartWeek": {
+    "defaultVisible": false
+  },
+  "chartMap": {
+    "i": 1,
+    "mapType": "world",
+    "defaultVisible": 1
+  },
+  "chart1": {
+    "name": "Country",
+    "imagePath": "/img/icon/world",
+    "showLabelFilter": true
+  },
+  "chart2": {
+    "name": "Region",
+    "imagePath": null
+  },
+  "chart3": {
+    "name": "Sex",
+    "exclude": true,
+    "defaultVisible": false
+  },
+  "chart4": {
+    "name": "Age",
+    "exclude": true,
+    "defaultVisible": false
+  },
+  "chart5": {
+    "name": "Status",
+    "defaultVisible": true,
+    "chartType": "row",
+    "keyLabelTemplate": "${val==='Death'?'🪦Death':'🤒Infected'}"
+  },
+  "chart6": {
+    "name": "Hemisphere",
+    "defaultVisible": true,
+    "chartType": "row",
+    "showStackSelector": 0
+  },
+  "chart7": {
+    "name": "nouse",
+    "exclude": true
+  },
+  "chart8": {
+    "name": "Status > Region",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$5/$2"
+    }
+  },
+  "chart9": {
+    "name": "Region > Country",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "$2/$1"
+    }
+  },
+  "layout": {
+    "height": "120%",
+    "panels": [
+      {
+        "row": [
+          {
+            "panel": "chart1",
+            "size": 20
+          },
+          {
+            "column": [
+              {
+                "panel": "chart5",
+                "size": 25
+              },
+              {
+                "panel": "chart2",
+                "size": 36
+              },
+              {
+                "panel": "chart6",
+                "size": 39
+              }
+            ],
+            "size": 14
+          },
+          {
+            "column": [
+              {
+                "panel": "map",
+                "size": 44
+              },
+              {
+                "panel": "date",
+                "size": 32
+              },
+              {
+                "row": [
+                  {
+                    "panel": "year",
+                    "size": 50
+                  },
+                  {
+                    "panel": "month",
+                    "size": 50
+                  }
+                ],
+                "size": 24
+              }
+            ],
+            "size": 66
+          }
+        ],
+        "size": 67
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 50
+          },
+          {
+            "panel": "chart9",
+            "size": 50
+          }
+        ],
+        "size": 33
+      }
+    ]
+  }
+}

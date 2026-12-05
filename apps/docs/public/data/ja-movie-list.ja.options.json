@@ -1,0 +1,279 @@
+{
+  "title": "🎬日本映画一覧（興行上位＋高評価選）",
+  "locale": "ja",
+  "description": "日本で公開された興行上位と高評価の映画一覧。ジャンル・製作国・種類・区分・監督・脚本・出演者・音楽で分析",
+  "dataReference": {
+    "日本歴代興行成績上位の映画一覧@Wikipedia": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%AD%B4%E4%BB%A3%E8%88%88%E8%A1%8C%E6%88%90%E7%B8%BE%E4%B8%8A%E4%BD%8D%E3%81%AE%E6%98%A0%E7%94%BB%E4%B8%80%E8%A6%A7",
+    "キネマ旬報ベスト・テン@Wikipedia": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%8D%E3%83%9E%E6%97%AC%E5%A0%B1%E3%83%99%E3%82%B9%E3%83%88%E3%83%BB%E3%83%86%E3%83%B3"
+  },
+  "common": {
+    "valueUnit": "作品",
+    "aggregation": {
+      "modes": ["sum", "count"],
+      "syncOrder": true,
+      "labels": {
+        "sum": {
+          "name": "興行収入",
+          "unit": "億円"
+        },
+        "count": {
+          "unit": "作品"
+        }
+      }
+    }
+  },
+  "chartTube": {
+    "exclude": 0,
+    "defaultVisible": 1,
+    "searchPrefix": "映画",
+    "youtubeApiKey": "---------------------------------------"
+  },
+  "chartDate": {
+    "i": 0,
+    "keyLabelFormatDate": "YYYY"
+  },
+  "chartYear": {
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartMonth": {
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 1,
+    "showStackSelector": 1,
+    "margins": {
+      "left": 300
+    }
+  },
+  "chartSeason": {
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "exclude": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "i": 1,
+    "name": "製作国",
+    "defaultVisible": 1,
+    "imagePath": "/img/icon/world",
+    "isAutocompleteData": 1
+  },
+  "chart2": {
+    "i": 2,
+    "name": "作品名",
+    "defaultVisible": 1,
+    "order": "dateDesc",
+    "orderCycle": ["dateDesc", "valueDesc", "keyAsc", "dateAsc"],
+    "aggregation": "sum",
+    "imagePath": "https://upload.wikimedia.org/wikipedia/${d[7]}",
+    "imageLink": "https://ja.wikipedia.org/wiki/${d.key}",
+    "imageSize": 80
+  },
+  "chart3": {
+    "i": 3,
+    "name": "⭐評価点",
+    "defaultVisible": 1,
+    "chartType": "bar"
+  },
+  "chart4": {
+    "i": 4,
+    "name": "種類",
+    "defaultVisible": 1,
+    "showLegend": 0
+  },
+  "chart5": {
+    "i": 5,
+    "name": "ジャンル",
+    "defaultVisible": 1
+  },
+  "chart6": {
+    "i": 6,
+    "name": "🏢配給会社",
+    "defaultVisible": 1
+  },
+  "chart7": {
+    "i": 7,
+    "name": "画像",
+    "defaultVisible": 0,
+    "display": "none"
+  },
+  "chart8": {
+    "i": 8,
+    "name": "区分",
+    "exclude": 0,
+    "defaultVisible": 1
+  },
+  "chart9": {
+    "i": 9,
+    "name": "📣監督",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": false,
+    "isDetailLink": 1,
+    "unit": null
+  },
+  "chart10": {
+    "i": 10,
+    "name": "📝脚本",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": false
+  },
+  "chart11": {
+    "i": 11,
+    "name": "👥出演者1",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": false
+  },
+  "chart12": {
+    "i": 12,
+    "name": "👥出演者2",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": false
+  },
+  "chart13": {
+    "i": 13,
+    "name": "👥出演者3",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": false
+  },
+  "chart14": {
+    "i": 14,
+    "name": "🎵音楽",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": false
+  },
+  "layout": {
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "panel": "chart1",
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 50
+                  }
+                ],
+                "size": 50
+              },
+              {
+                "panel": "tube",
+                "size": 50
+              }
+            ],
+            "size": 40
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 28
+              },
+              {
+                "row": [
+                  {
+                    "panel": "year",
+                    "size": 30
+                  },
+                  {
+                    "tabs": ["month", "season"],
+                    "active": "month",
+                    "size": 44
+                  },
+                  {
+                    "panel": "week",
+                    "size": 26
+                  }
+                ],
+                "size": 27
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart5",
+                    "size": 36
+                  },
+                  {
+                    "panel": "chart3",
+                    "size": 48
+                  },
+                  {
+                    "panel": "chart4",
+                    "size": 16
+                  }
+                ],
+                "size": 25
+              },
+              {
+                "panel": "chart6",
+                "size": 20
+              }
+            ],
+            "size": 60
+          }
+        ],
+        "size": 49
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 20
+          },
+          {
+            "panel": "chart9",
+            "size": 42
+          },
+          {
+            "panel": "chart10",
+            "size": 38
+          }
+        ],
+        "size": 11
+      },
+      {
+        "row": [
+          {
+            "panel": "chart11",
+            "size": 34
+          },
+          {
+            "panel": "chart12",
+            "size": 33
+          },
+          {
+            "panel": "chart13",
+            "size": 33
+          }
+        ],
+        "size": 20
+      },
+      {
+        "panel": "chart14",
+        "size": 20
+      }
+    ]
+  }
+}
