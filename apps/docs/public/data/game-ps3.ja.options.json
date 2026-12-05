@@ -1,0 +1,208 @@
+{
+  "title": "🎮「プレイステーション3」ソフト一覧",
+  "locale": "ja",
+  "common": {
+    "valueUnit": "タイトル",
+    "colorTheme": "dark",
+    "aggregation": {
+      "initial": "count",
+      "modes": ["sum", "count"],
+      "syncOrder": true,
+      "labels": {
+        "sum": {
+          "name": "売上本数",
+          "unit": "万本"
+        },
+        "count": {
+          "name": "タイトル数",
+          "unit": "タイトル"
+        }
+      }
+    }
+  },
+  "dataReference": {
+    "PlayStation 3のゲームタイトル一覧@Wikipedia": "https://ja.wikipedia.org/wiki/PlayStation_3%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E4%B8%80%E8%A6%A7",
+    "PS3歴代ソフト売上ランキングTOP50@ピコピコ大百科": "https://www.gavas.jp/user_data/playstation3_game_ranking.php",
+    "PS3ソフト検索@ピコピコ大百科": "https://www.gavas.jp/products/list.php?category_id=48",
+    "PS3クロスレビュー殿堂@soft-db": "https://ps3.soft-db.net/dendo/dendo_40.html"
+  },
+  "chartTube": {
+    "defaultVisible": 1,
+    "searchPrefix": "プレイステーション3",
+    "searchTriggerColumns": [1, 2, 5, 10, 11, 12, 13, 14, 15],
+    "youtubeApiKey": "---------------------------------------"
+  },
+  "chartMap": {
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chartDate": {
+    "elasticY": false,
+    "valueLabelType": "max",
+    "keyLabelFormatDate": "YYYY",
+    "margins": {
+      "left": 210
+    }
+  },
+  "chartYear": {
+    "defaultVisible": true,
+    "showLegend": true,
+    "margins": {
+      "left": 210
+    }
+  },
+  "chartMonth": {
+    "defaultVisible": 1,
+    "showLegend": 1,
+    "margins": {
+      "left": 210
+    }
+  },
+  "chartSeason": {
+    "defaultVisible": 1
+  },
+  "chartWeek": {
+    "defaultVisible": 1
+  },
+  "chart1": {
+    "name": "メーカー",
+    "exclude": 0,
+    "defaultVisible": 1,
+    "imageTooltip": "img",
+    "orderCycle": ["valueDesc", "dateAsc"]
+  },
+  "chart2": {
+    "name": "タイトル",
+    "imagePath": "${d[7] && d[7] !== '0' ? (String(d[7]).endsWith('_s') ? 'https://www.gavas.jp/upload/save_image/' : 'https://ps3.soft-db.net/best/img/') + d[7] + '.jpg' : ''}",
+    "imageTooltip": "all",
+    "orderCycle": ["dateAsc", "valueDesc", "keyAsc"],
+    "order": "dateAsc",
+    "aggregation": "sum",
+    "imageSize": 40
+  },
+  "chart4": {
+    "name": "価格帯",
+    "unit": null,
+    "margins": {
+      "left": 210
+    }
+  },
+  "chart3": {
+    "defaultVisible": true,
+    "name": "⭐クロスレビュー(評価)",
+    "chartType": "bar",
+    "unit": null,
+    "margins": {
+      "left": 210
+    }
+  },
+  "chart5": {
+    "name": "ジャンル",
+    "defaultVisible": true
+  },
+  "chart6": {
+    "name": "シリーズ",
+    "defaultVisible": true
+  },
+  "chart7": {
+    "exclude": 0,
+    "display": "none"
+  },
+  "chart8": {
+    "name": "ジャンル(詳細)",
+    "defaultVisible": 1,
+    "showLegend": true
+  },
+  "chart9": {
+    "name": "👥クリエイターズ👨‍💼👨‍💻🎨",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "chartType": "sunburst",
+    "options": {
+      "keyIndex": "👨‍💼$10/👨‍💻$11/🎨$12",
+      "width": 600,
+      "height": 600
+    }
+  },
+  "chart10": {
+    "name": "👨‍💼ディレクター",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart11": {
+    "name": "👨‍💻プログラマー",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart12": {
+    "name": "🎨デザイナー/美術",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart13": {
+    "name": "🎵音楽",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart14": {
+    "name": "📝シナリオ",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "chart15": {
+    "name": "💼プロデューサー",
+    "exclude": 1,
+    "defaultVisible": 0,
+    "showLegend": 0,
+    "order": "valueDesc"
+  },
+  "layout": {
+    "height": "90%",
+    "panels": [
+      {
+        "row": [
+          {
+            "panel": "chart1",
+            "size": 13
+          },
+          {
+            "panel": "chart2",
+            "size": 19
+          },
+          {
+            "panel": "tube",
+            "size": 68
+          }
+        ],
+        "size": 68
+      },
+      {
+        "row": [
+          {
+            "tabs": ["chart3", "chart5", "chart8", "chart6", "chart4"],
+            "active": "chart3",
+            "size": 46
+          },
+          {
+            "tabs": ["year", "date", "week", "month", "season"],
+            "active": "year",
+            "size": 54
+          }
+        ],
+        "size": 32
+      }
+    ]
+  }
+}

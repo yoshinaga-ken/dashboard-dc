@@ -1,0 +1,1985 @@
+{
+  "$id": "https://dashboard-dc.local/schema/dataset-options.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "locale": {
+      "description": "UI locale. The code is a filename under packages/core/src/locales. zh_CN is the same as zh-CN. When omitted, the locale is selected from the browser's navigator.language. Unsupported languages fall back to English.",
+      "markdownDescription": "UI locale.\nThe code is a filename under packages/core/src/locales. zh_CN is the same as zh-CN.\nWhen omitted, the locale is selected from the browser's navigator.language. Unsupported languages fall back to English.",
+      "anyOf": [
+        {
+          "enum": [
+            "ja",
+            "en",
+            "zh",
+            "es",
+            "fr",
+            "de",
+            "ko",
+            "it",
+            "pt",
+            "ru",
+            "ar",
+            "id",
+            "hi"
+          ]
+        },
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "title": {
+      "type": "string",
+      "description": "Chart data title. An empty string uses the dataset name.",
+      "markdownDescription": "Chart data title. An empty string uses the dataset name."
+    },
+    "theme": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/BoardTheme"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Dashboard color theme. In dark mode, omitted or \"default\" uses Dockview's default dark palette (black tones), and \"dark-blue\" uses the dark-blue palette.",
+      "markdownDescription": "Dashboard color theme.\nIn dark mode, omitted or \"default\" uses Dockview's default dark palette (black tones), and \"dark-blue\" uses the dark-blue palette."
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/DatasetCsvSource"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Location of the chart data (CSV). Omit url to use /data/{name}.csv. Set url to load a Google Spreadsheet or an external CSV.",
+      "markdownDescription": "Location of the chart data (CSV).\nOmit url to use /data/{name}.csv.\nSet url to load a Google Spreadsheet or an external CSV."
+    },
+    "layout": {
+      "type": "object",
+      "properties": {
+        "height": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Height of the dock area, as a percentage of the viewport height. Both 200 and \"200%\" mean 200. Values of 0 or less, and values that cannot be parsed, fall back to the default. Omitted means 100. When layout itself is absent, the height is 160.",
+          "markdownDescription": "Height of the dock area, as a percentage of the viewport height.\nBoth 200 and \"200%\" mean 200. Values of 0 or less, and values that cannot be parsed, fall back to the default.\nOmitted means 100. When layout itself is absent, the height is 160."
+        },
+        "panels": {
+          "$ref": "#/definitions/DockviewLayoutNode",
+          "description": "Initial placement. A saved layout in localStorage for the same arrangement takes priority. Visible panels that are not listed are appended at the end, at full width.",
+          "markdownDescription": "Initial placement. A saved layout in localStorage for the same arrangement takes priority.\nVisible panels that are not listed are appended at the end, at full width."
+        },
+        "saveStorageKey": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "enum": [
+                false,
+                null
+              ]
+            }
+          ],
+          "description": "localStorage key used to save the layout. ${d} is the dataset name. Omitted means dashboard-dc/data=${d}. An empty string or false disables saving.",
+          "markdownDescription": "localStorage key used to save the layout.\n${d} is the dataset name.\nOmitted means dashboard-dc/data=${d}. An empty string or false disables saving."
+        }
+      },
+      "description": "Layout of each panel. After the layout is edited, the placement saved in localStorage takes priority, so this is the initial layout.",
+      "markdownDescription": "Layout of each panel.\nAfter the layout is edited, the placement saved in localStorage takes priority, so this is the initial layout."
+    },
+    "common": {
+      "type": "object",
+      "properties": {
+        "valueUnit": {
+          "type": "string",
+          "description": "Unit of the aggregated value. Used when the mode-specific aggregation.labels entry has no unit.",
+          "markdownDescription": "Unit of the aggregated value. Used when the mode-specific aggregation.labels entry has no unit."
+        },
+        "valueName": {
+          "type": "string",
+          "description": "Display name of the aggregated value. Used when the mode-specific aggregation.labels entry has no name.",
+          "markdownDescription": "Display name of the aggregated value. Used when the mode-specific aggregation.labels entry has no name."
+        },
+        "cntColumn": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": [
+                  "number",
+                  "string"
+                ]
+              }
+            }
+          ],
+          "description": "Position of the count column. When \"select\", a menu to the left of the aggregation button lists integer and decimal columns and sets the count column. An array lists only those columns.",
+          "markdownDescription": "Position of the count column.\nWhen \"select\", a menu to the left of the aggregation button lists integer and decimal columns and sets the count column.\nAn array lists only those columns."
+        },
+        "cntColumnValue": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "When an integer is set, the CSV count column is not read and every row uses this value.",
+          "markdownDescription": "When an integer is set, the CSV count column is not read and every row uses this value."
+        },
+        "showStackSelector": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Show the stack selector in the panel header, next to the aggregation button, on charts that support stacking. Default is false.",
+          "markdownDescription": "Show the stack selector in the panel header, next to the aggregation button, on charts that support stacking.\nDefault is false."
+        },
+        "showOptionsEditor": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Show a button that edits options.json, to the left of the panel visibility controls. Default is true. false or 0 hides the button.",
+          "markdownDescription": "Show a button that edits options.json, to the left of the panel visibility controls.\nDefault is true. false or 0 hides the button."
+        },
+        "stackedChart": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "columns": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": [
+                          "number",
+                          "string"
+                        ]
+                      }
+                    }
+                  ],
+                  "description": "Columns to stack. Omitted means [4, 5].",
+                  "markdownDescription": "Columns to stack. Omitted means [4, 5]."
+                },
+                "filterLinkedColumns": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": [
+                          "number",
+                          "string"
+                        ]
+                      }
+                    }
+                  ],
+                  "description": "Columns to stack using only the items selected by filters. Omitted means [1]. An empty array disables the link.",
+                  "markdownDescription": "Columns to stack using only the items selected by filters.\nOmitted means [1]. An empty array disables the link."
+                },
+                "emptyFilterSeries": {
+                  "$ref": "#/definitions/EmptyFilterSeries",
+                  "description": "How a stacked chart renders when a filterLinkedColumns column has no matching filters. total: one total series (the legend label is total). This avoids the drawing cost of a column with many items, such as prefectures. all: stack every unique item, the same way columns does. Default is total.",
+                  "markdownDescription": "How a stacked chart renders when a filterLinkedColumns column has no matching filters.\ntotal: one total series (the legend label is total). This avoids the drawing cost of a column with many items, such as prefectures.\nall: stack every unique item, the same way columns does.\nDefault is total."
+                },
+                "defaultColumn": {
+                  "type": [
+                    "number",
+                    "string",
+                    "null"
+                  ],
+                  "description": "Initially selected stack column. Omitted means 5.",
+                  "markdownDescription": "Initially selected stack column. Omitted means 5."
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Configuration for columns used in stacked charts.",
+          "markdownDescription": "Configuration for columns used in stacked charts."
+        },
+        "aggregation": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "initial": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/definitions/AggregationKey"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Initial aggregation mode: sum, count, or avg. When the toolbar is shown, the aggregation URL parameter takes priority. avg is used only when it is included in modes. Default is sum.",
+                  "markdownDescription": "Initial aggregation mode: sum, count, or avg.\nWhen the toolbar is shown, the aggregation URL parameter takes priority.\navg is used only when it is included in modes. Default is sum."
+                },
+                "modes": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/definitions/AggregationKey"
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Aggregation modes shown on the toolbar. Display order is click order. Fewer than 2 entries hides the UI.",
+                  "markdownDescription": "Aggregation modes shown on the toolbar. Display order is click order. Fewer than 2 entries hides the UI."
+                },
+                "syncOrder": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/definitions/BoolLike"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "When true, switch aggregation to sum if another chart's sort becomes valueDesc or valueAsc. Any other sort switches aggregation to count. A panel that sets its own aggregation does not switch. Default is false.",
+                  "markdownDescription": "When true, switch aggregation to sum if another chart's sort becomes valueDesc or valueAsc.\nAny other sort switches aggregation to count.\nA panel that sets its own aggregation does not switch.\nDefault is false."
+                },
+                "labels": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "sum": {
+                          "type": "object",
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "unit": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "count": {
+                          "type": "object",
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "unit": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "avg": {
+                          "type": "object",
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "unit": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Display labels for each aggregation mode, shaped as { name?, unit? }. Example: \"sum\": { \"name\": \"Units sold\", \"unit\": \"bottles\" } renders \"Units sold 12,300 bottles\".",
+                  "markdownDescription": "Display labels for each aggregation mode, shaped as { name?, unit? }.\nExample: \"sum\": { \"name\": \"Units sold\", \"unit\": \"bottles\" } renders \"Units sold 12,300 bottles\"."
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Aggregation mode.",
+          "markdownDescription": "Aggregation mode."
+        },
+        "chartFilterSelectionSingle": {
+          "type": [
+            "boolean",
+            "number",
+            "string"
+          ],
+          "description": "When true, a click selects a single item and a long-press adds to the selection. When false, that is reversed. Default is true.",
+          "markdownDescription": "When true, a click selects a single item and a long-press adds to the selection. When false, that is reversed. Default is true."
+        },
+        "mouseLongClickDuration": {
+          "type": "number",
+          "description": "Milliseconds before a press counts as a long-press. Values of 0 or less, and values that are not numbers, fall back to the default of 300.",
+          "markdownDescription": "Milliseconds before a press counts as a long-press. Values of 0 or less, and values that are not numbers, fall back to the default of 300."
+        },
+        "imageSize": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Image height of row charts, clamped to 20–256. A value set on the chart takes priority. Default is 27.",
+          "markdownDescription": "Image height of row charts, clamped to 20–256.\nA value set on the chart takes priority. Default is 27."
+        }
+      },
+      "description": "Shared options: units, aggregation, stacking, and filter behavior.",
+      "markdownDescription": "Shared options: units, aggregation, stacking, and filter behavior."
+    },
+    "chartDate": {
+      "$ref": "#/definitions/ChartDateOptions",
+      "description": "Settings for the date chart. The corresponding CSV column is column 0.",
+      "markdownDescription": "Settings for the date chart. The corresponding CSV column is column 0."
+    },
+    "chartYear": {
+      "$ref": "#/definitions/PanelOptions",
+      "description": "Settings for the year chart. The corresponding CSV column is column 0.",
+      "markdownDescription": "Settings for the year chart. The corresponding CSV column is column 0."
+    },
+    "chartMonth": {
+      "$ref": "#/definitions/PanelOptions",
+      "description": "Settings for the month chart. The corresponding CSV column is column 0.",
+      "markdownDescription": "Settings for the month chart. The corresponding CSV column is column 0."
+    },
+    "chartSeason": {
+      "$ref": "#/definitions/PanelOptions",
+      "description": "Settings for the season chart. The corresponding CSV column is column 0.",
+      "markdownDescription": "Settings for the season chart. The corresponding CSV column is column 0."
+    },
+    "chartWeek": {
+      "$ref": "#/definitions/PanelOptions",
+      "description": "Settings for the weekday chart. The corresponding CSV column is column 0.",
+      "markdownDescription": "Settings for the weekday chart. The corresponding CSV column is column 0."
+    },
+    "chartTube": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ChartTubeOptions"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "YouTube panel. The panel id is tube, and layout.panels can include \"tube\". A saved dock layout in localStorage takes priority. defaultVisible is used only when no saved visibility exists. When chartTube is omitted, exclude is 1 and the panel is not created. Favorites and a loop range are not part of this option.",
+      "markdownDescription": "YouTube panel.\nThe panel id is tube, and layout.panels can include \"tube\".\nA saved dock layout in localStorage takes priority. defaultVisible is used only when no saved visibility exists.\nWhen chartTube is omitted, exclude is 1 and the panel is not created.\nFavorites and a loop range are not part of this option."
+    },
+    "chartMap": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ChartMapOptions"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Map panel. The panel id is map, and layout.panels can include \"map\". A saved dock layout in localStorage takes priority. defaultVisible is used only when no saved visibility exists. When chartMap is omitted, exclude is 1 and the panel is not created.",
+      "markdownDescription": "Map panel.\nThe panel id is map, and layout.panels can include \"map\".\nA saved dock layout in localStorage takes priority. defaultVisible is used only when no saved visibility exists.\nWhen chartMap is omitted, exclude is 1 and the panel is not created."
+    },
+    "chart1": {
+      "$ref": "#/definitions/PanelOptions",
+      "description": "Settings for each chart. The corresponding CSV columns start at column 1.",
+      "markdownDescription": "Settings for each chart. The corresponding CSV columns start at column 1."
+    },
+    "chart2": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart3": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart4": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart5": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart6": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart7": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart8": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart9": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart10": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart11": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart12": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart13": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart14": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart15": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart16": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart17": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart18": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart19": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart20": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart21": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart22": {
+      "$ref": "#/definitions/PanelOptions"
+    },
+    "chart23": {
+      "$ref": "#/definitions/PanelOptions"
+    }
+  },
+  "additionalProperties": true,
+  "description": "Shape of `{name}.options.json`. The JSON editor schema and the OPTIONS descriptions are taken from this type's JSDoc body. Text written under `@internal` is omitted.",
+  "markdownDescription": "Shape of `{name}.options.json`.\nThe JSON editor schema and the OPTIONS descriptions are taken from this type's JSDoc body.\nText written under `@internal` is omitted.",
+  "definitions": {
+    "BoardTheme": {
+      "type": "string",
+      "enum": [
+        "default",
+        "dark-blue"
+      ]
+    },
+    "DatasetCsvSource": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "URL of the CSV. A Google Spreadsheet sharing URL can be used as well. A path that starts with / is a file on the same site.",
+          "markdownDescription": "URL of the CSV.\nA Google Spreadsheet sharing URL can be used as well.\nA path that starts with / is a file on the same site."
+        },
+        "format": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Currently only csv.",
+                  "markdownDescription": "Currently only csv."
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "DockviewLayoutNode": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/DockviewLayoutNode"
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "panel": {
+              "type": "string",
+              "description": "Panel id: date, year, month, season, week, chart1 through chart23, tube, or map.",
+              "markdownDescription": "Panel id: date, year, month, season, week, chart1 through chart23, tube, or map."
+            },
+            "tabs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Place several panels in one frame and switch them with tabs.",
+              "markdownDescription": "Place several panels in one frame and switch them with tabs."
+            },
+            "active": {
+              "type": "string",
+              "description": "Tab shown initially.",
+              "markdownDescription": "Tab shown initially."
+            },
+            "row": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/DockviewLayoutNode"
+              },
+              "description": "Arrange the children horizontally.",
+              "markdownDescription": "Arrange the children horizontally."
+            },
+            "column": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/DockviewLayoutNode"
+              },
+              "description": "Arrange the children vertically.",
+              "markdownDescription": "Arrange the children vertically."
+            },
+            "size": {
+              "type": "number",
+              "description": "Size ratio among siblings in the same group. Omitted means 1.",
+              "markdownDescription": "Size ratio among siblings in the same group. Omitted means 1."
+            }
+          }
+        }
+      ]
+    },
+    "BoolLike": {
+      "type": [
+        "boolean",
+        "number"
+      ]
+    },
+    "EmptyFilterSeries": {
+      "type": "string",
+      "enum": [
+        "total",
+        "all"
+      ]
+    },
+    "AggregationKey": {
+      "type": "string",
+      "enum": [
+        "sum",
+        "count",
+        "avg"
+      ]
+    },
+    "ChartDateOptions": {
+      "type": "object",
+      "properties": {
+        "scale": {
+          "description": "Period covered by one bar. \"year\" is a year, \"month\" is a month, \"day\" is a day (the default), and \"week\" is a week starting on Monday. \"N months\", \"N weeks\", \"N days\", and \"N years\" set the length. A larger period draws fewer, wider bars that are easier to select. The bar value is this chart's aggregation of the rows in that period.",
+          "markdownDescription": "Period covered by one bar.\n\"year\" is a year, \"month\" is a month, \"day\" is a day (the default), and \"week\" is a week starting on Monday.\n\"N months\", \"N weeks\", \"N days\", and \"N years\" set the length.\nA larger period draws fewer, wider bars that are easier to select.\nThe bar value is this chart's aggregation of the rows in that period.",
+          "defaultSnippets": [
+            {
+              "label": "3 months",
+              "body": "3 months"
+            },
+            {
+              "label": "2 weeks",
+              "body": "2 weeks"
+            },
+            {
+              "label": "20 days",
+              "body": "20 days"
+            },
+            {
+              "label": "2 years",
+              "body": "2 years"
+            }
+          ],
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "year",
+                "month",
+                "day",
+                "week"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^([1-9][0-9]*[ ]*)?([Yy]ears|[Yy]ear|[Mm]onths|[Mm]onth|[Ww]eeks|[Ww]eek|[Dd]ays|[Dd]ay|年間|年|ヶ月|か月|カ月|ヵ月|月|週間|週|日間|日)$"
+            },
+            {
+              "enum": [
+                null
+              ]
+            }
+          ]
+        },
+        "focusChart": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Chart ID of the focus chart. The target is generated with the same chart settings as the range-selection chart.",
+          "markdownDescription": "Chart ID of the focus chart. The target is generated with the same chart settings as the range-selection chart."
+        },
+        "chartType": {
+          "description": "Chart type. barNS is a bar chart without stacking. On a date panel, any other value leaves that panel on its default type. Defaults: date is date, year, month, and weekday are bar, season is pie, chart1 and chart2 are row, and chart3 onward are bar.",
+          "markdownDescription": "Chart type.\nbarNS is a bar chart without stacking.\nOn a date panel, any other value leaves that panel on its default type.\nDefaults: date is date, year, month, and weekday are bar, season is pie, chart1 and chart2 are row, and chart3 onward are bar.",
+          "anyOf": [
+            {
+              "enum": [
+                "row",
+                "bar",
+                "line",
+                "barNS",
+                "pie",
+                "sunburst"
+              ]
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "name": {
+          "type": "string",
+          "description": "Panel title of the chart. An empty value is taken from the CSV header.",
+          "markdownDescription": "Panel title of the chart. An empty value is taken from the CSV header."
+        },
+        "i": {
+          "type": "number",
+          "description": "CSV column to read. Date-based charts are fixed at 0. chart1 through chartN use columns 1 through N.",
+          "markdownDescription": "CSV column to read. Date-based charts are fixed at 0. chart1 through chartN use columns 1 through N."
+        },
+        "keyLabelTemplate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Template for x-axis labels. Variables: ${scaleVal}, ${val}, and ${d[n]}. d3 and dateFormat can also be used. Example: \"${scaleVal}s\" renders \"30s\". On the date chart, d[0] is the YYYY-MM-DD date string. On year, month, and weekday charts, d is empty and val / scaleVal are the calendar key. On all these charts, this takes priority over keyLabelFormatDate.",
+          "markdownDescription": "Template for x-axis labels.\nVariables: ${scaleVal}, ${val}, and ${d[n]}. d3 and dateFormat can also be used.\nExample: \"${scaleVal}s\" renders \"30s\".\nOn the date chart, d[0] is the YYYY-MM-DD date string. On year, month, and weekday charts, d is empty and val / scaleVal are the calendar key.\nOn all these charts, this takes priority over keyLabelFormatDate."
+        },
+        "valueLabelTemplate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Template for the aggregated value on the y-axis. Used on bars, row values, tooltips, and y-axis ticks. Variables: ${val} and d3. Example: \"${val} kg\". An empty string \"\" hides value labels. Tooltips and y-axis ticks still use the default number format.",
+          "markdownDescription": "Template for the aggregated value on the y-axis.\nUsed on bars, row values, tooltips, and y-axis ticks.\nVariables: ${val} and d3. Example: \"${val} kg\".\nAn empty string \"\" hides value labels. Tooltips and y-axis ticks still use the default number format."
+        },
+        "exclude": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "When true, exclude this chart. The column is not loaded from the CSV, and no chart is created. Default is false.",
+          "markdownDescription": "When true, exclude this chart.\nThe column is not loaded from the CSV, and no chart is created.\nDefault is false."
+        },
+        "defaultVisible": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Initial visibility of the chart panel. Panel visibility is saved in localStorage, so this is only the initial state. Dimension, date, year, month, and weekday panels default to true. Season and chart8 onward default to false.",
+          "markdownDescription": "Initial visibility of the chart panel.\nPanel visibility is saved in localStorage, so this is only the initial state.\nDimension, date, year, month, and weekday panels default to true. Season and chart8 onward default to false."
+        },
+        "display": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DisplayType"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "How the column is shown in the UI. none hides everything and does not create a chart. detail does not create a chart and only shows the column in the row-chart image tooltip detail table. Use it for a column that holds hidden data referenced by other charts, such as an image path or an id. Default is all.",
+          "markdownDescription": "How the column is shown in the UI.\nnone hides everything and does not create a chart.\ndetail does not create a chart and only shows the column in the row-chart image tooltip detail table.\nUse it for a column that holds hidden data referenced by other charts, such as an image path or an id.\nDefault is all."
+        },
+        "detailTemplate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Template for the detail value in the row-chart image tooltip. Uses options template expressions such as ${d[n]}. When omitted, the column value is used after unit / scale are applied.",
+          "markdownDescription": "Template for the detail value in the row-chart image tooltip.\nUses options template expressions such as ${d[n]}. When omitted, the column value is used after unit / scale are applied."
+        },
+        "showLegend": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Legend on charts that support stacking. When true, legend items are placed in a row inside the left margin. If they overflow downward, more columns are added, the gap between columns is one character, and margin.left becomes that width. Date, year, month, and chart1 through chart7 default to true. Season, weekday, and chart8 onward default to false.",
+          "markdownDescription": "Legend on charts that support stacking.\nWhen true, legend items are placed in a row inside the left margin.\nIf they overflow downward, more columns are added, the gap between columns is one character, and margin.left becomes that width.\nDate, year, month, and chart1 through chart7 default to true. Season, weekday, and chart8 onward default to false."
+        },
+        "keyLabelFormatDate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date format for x-axis labels on date, year, month, and weekday charts. Tokens such as YYYY, YY, MM, DD, M, D, ddd, and dddd can be used. Text in square brackets is literal. Example: \"YYYY-MM\" renders \"2022-10-12\" as \"2022-10\". The date chart defaults to YYYY-MM-DD; other charts keep their existing labels.",
+          "markdownDescription": "Date format for x-axis labels on date, year, month, and weekday charts.\nTokens such as YYYY, YY, MM, DD, M, D, ddd, and dddd can be used. Text in square brackets is literal.\nExample: \"YYYY-MM\" renders \"2022-10-12\" as \"2022-10\".\nThe date chart defaults to YYYY-MM-DD; other charts keep their existing labels."
+        },
+        "valueLabelType": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ValueLabelOption"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Value labels for bar and line charts. Use a string or specify {bar, line} separately. none hides labels, all shows all, min shows the minimum, max the maximum, and minMax both. Line extrema are calculated separately from positive values in each series. Defaults: bar all, line minMax.",
+          "markdownDescription": "Value labels for bar and line charts. Use a string or specify {bar, line} separately.\nnone hides labels, all shows all, min shows the minimum, max the maximum, and minMax both.\nLine extrema are calculated separately from positive values in each series.\nDefaults: bar all, line minMax."
+        },
+        "margins": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DcChartMargins"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Chart margins. Adjust them when a legend or a similar element is shown. Bars use 16,12,72,48. Charts that support stacking use 36,12,72,48. The date chart uses 16,16,64,48. Rows use 0,4,10,4.",
+          "markdownDescription": "Chart margins. Adjust them when a legend or a similar element is shown.\nBars use 16,12,72,48. Charts that support stacking use 36,12,72,48. The date chart uses 16,16,64,48. Rows use 0,4,10,4."
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Lookup list used when a CSV column value is an index. Example: [\"Unknown\", \"♂ Male\", \"♀ Female\"] shows \"Unknown\" for 0, \"♂ Male\" for 1, and \"♀ Female\" for 2.",
+          "markdownDescription": "Lookup list used when a CSV column value is an index.\nExample: [\"Unknown\", \"♂ Male\", \"♀ Female\"] shows \"Unknown\" for 0, \"♂ Male\" for 1, and \"♀ Female\" for 2."
+        },
+        "valueName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Header name used when this column is selected as the count column. Used when the count-column menu is shown and the selection is not the default column. Used when a mode's labels entry has no name.",
+          "markdownDescription": "Header name used when this column is selected as the count column.\nUsed when the count-column menu is shown and the selection is not the default column.\nUsed when a mode's labels entry has no name."
+        },
+        "valueUnit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Header unit used when this column is selected as the count column. Used when a mode's labels entry has no unit. When omitted, count keeps the common count unit and the other modes use an empty unit.",
+          "markdownDescription": "Header unit used when this column is selected as the count column.\nUsed when a mode's labels entry has no unit.\nWhen omitted, count keeps the common count unit and the other modes use an empty unit."
+        },
+        "labels": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "sum": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "count": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "avg": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Per-aggregation header text used when this column is selected as the count column. Same { name?, unit? } shape as common.aggregation.labels.",
+          "markdownDescription": "Per-aggregation header text used when this column is selected as the count column.\nSame { name?, unit? } shape as common.aggregation.labels."
+        },
+        "order": {
+          "description": "Initial sort. When omitted, an array orderCycle uses its first entry. Otherwise the first entry of the default cycle is used. Rows default to valueDesc. Bars default to keyAsc.",
+          "markdownDescription": "Initial sort.\nWhen omitted, an array orderCycle uses its first entry. Otherwise the first entry of the default cycle is used.\nRows default to valueDesc. Bars default to keyAsc.",
+          "anyOf": [
+            {
+              "enum": [
+                "asc",
+                "desc",
+                "keyAsc",
+                "keyDesc",
+                "intAsc",
+                "intDesc",
+                "dateAsc",
+                "dateDesc",
+                "valueAsc",
+                "valueDesc"
+              ]
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "imagePath": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Path of the thumbnail for a row-chart record. A directory, a file, or a ${...} template. Omitted, null, and an empty string draw nothing. Ignored on charts other than row charts.",
+          "markdownDescription": "Path of the thumbnail for a row-chart record.\nA directory, a file, or a ${...} template.\nOmitted, null, and an empty string draw nothing. Ignored on charts other than row charts."
+        },
+        "imagePathColumn": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "CSV column that contains the thumbnail URL for a row-chart record. When the cell starts with http://, https://, or data:, it takes priority over imagePath.",
+          "markdownDescription": "CSV column that contains the thumbnail URL for a row-chart record.\nWhen the cell starts with http://, https://, or data:, it takes priority over imagePath."
+        },
+        "imageExt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Extension appended to a directory imagePath. Do not include the leading dot. Ignored on charts other than row charts. Default is jpg.",
+          "markdownDescription": "Extension appended to a directory imagePath. Do not include the leading dot.\nIgnored on charts other than row charts. Default is jpg."
+        },
+        "imageLink": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "URL template opened when a row-chart thumbnail is clicked. The contents of ${} are evaluated as JavaScript. d[N] is CSV column N, and d.key is the row key. Default is https://ja.wikipedia.org/wiki/{key}.",
+          "markdownDescription": "URL template opened when a row-chart thumbnail is clicked.\nThe contents of ${} are evaluated as JavaScript. d[N] is CSV column N, and d.key is the row key.\nDefault is https://ja.wikipedia.org/wiki/{key}."
+        },
+        "imageTooltip": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/RowImageTooltipMode"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Tooltip shown when hovering a row-chart image. Omitted means hidden. \"img\" shows only the item name and image. \"all\" shows the item name, image, and a detail table of each column.",
+          "markdownDescription": "Tooltip shown when hovering a row-chart image.\nOmitted means hidden.\n\"img\" shows only the item name and image.\n\"all\" shows the item name, image, and a detail table of each column."
+        },
+        "imageSize": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Image height of the row chart, clamped to 20–256. Default is 27.",
+          "markdownDescription": "Image height of the row chart, clamped to 20–256. Default is 27."
+        },
+        "orderCycle": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/OrderKey"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Sort button, and the cycle used each time the button is pressed. Row charts and bar charts only. When true, the button is shown. Rows cycle through [\"valueDesc\", \"dateAsc\", \"keyAsc\"], and bars cycle through [\"keyAsc\", \"valueDesc\"]. When false, the button is hidden and the sort stays fixed. An array uses that order. When omitted, rows are false and bars are true.",
+          "markdownDescription": "Sort button, and the cycle used each time the button is pressed. Row charts and bar charts only.\nWhen true, the button is shown. Rows cycle through [\"valueDesc\", \"dateAsc\", \"keyAsc\"], and bars cycle through [\"keyAsc\", \"valueDesc\"].\nWhen false, the button is hidden and the sort stays fixed. An array uses that order.\nWhen omitted, rows are false and bars are true."
+        },
+        "showStackSelector": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Whether a chart that supports stacking shows the stack selector in the panel header. Date, year, month, weekday, chart3, chart6, and chart7 default to true. Every other panel defaults to false. pie, sunburst, barNS, and row are false when omitted.",
+          "markdownDescription": "Whether a chart that supports stacking shows the stack selector in the panel header.\nDate, year, month, weekday, chart3, chart6, and chart7 default to true. Every other panel defaults to false.\npie, sunburst, barNS, and row are false when omitted."
+        },
+        "showLabelFilter": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Keyword filter for the items on a row, bar, pie, or sunburst chart. When true, the panel header shows a funnel button that hides items which do not match the keyword. Spaces mean OR, and regular expressions are allowed. It does not change filters on the other charts. Default is false. Date charts stay false.",
+          "markdownDescription": "Keyword filter for the items on a row, bar, pie, or sunburst chart.\nWhen true, the panel header shows a funnel button that hides items which do not match the keyword.\nSpaces mean OR, and regular expressions are allowed. It does not change filters on the other charts.\nDefault is false. Date charts stay false."
+        },
+        "elasticY": {
+          "type": [
+            "boolean",
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Scale the bar or line chart y-axis to fit the current filter. True rescales the axis, false keeps the initial range, and \"minMax\" fits the minimum and maximum. Default is true.",
+          "markdownDescription": "Scale the bar or line chart y-axis to fit the current filter.\nTrue rescales the axis, false keeps the initial range, and \"minMax\" fits the minimum and maximum. Default is true."
+        },
+        "aggregation": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/AggregationKey"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Aggregation mode for this chart only: sum, count, or avg. When set, it takes priority over common.aggregation.initial, the toolbar, and syncOrder, and stays fixed at this mode.",
+          "markdownDescription": "Aggregation mode for this chart only: sum, count, or avg.\nWhen set, it takes priority over common.aggregation.initial, the toolbar, and syncOrder, and stays fixed at this mode."
+        },
+        "options": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SunburstChartOptions"
+            },
+            {
+              "$ref": "#/definitions/BarChartOptions"
+            },
+            {
+              "$ref": "#/definitions/LineChartOptions"
+            },
+            {
+              "$ref": "#/definitions/PieChartOptions"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Options that depend on the chart type. See the chartType section for details.",
+          "markdownDescription": "Options that depend on the chart type. See the chartType section for details."
+        }
+      },
+      "description": "Date chart. scale is the period of one bar. The other fields are the same as PanelOptions.",
+      "markdownDescription": "Date chart. scale is the period of one bar. The other fields are the same as PanelOptions."
+    },
+    "DisplayType": {
+      "type": "string",
+      "enum": [
+        "all",
+        "detail",
+        "none"
+      ]
+    },
+    "ValueLabelOption": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ValueLabelType"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "bar": {
+              "$ref": "#/definitions/ValueLabelType"
+            },
+            "line": {
+              "$ref": "#/definitions/ValueLabelType"
+            }
+          }
+        }
+      ]
+    },
+    "ValueLabelType": {
+      "type": "string",
+      "enum": [
+        "none",
+        "all",
+        "min",
+        "max",
+        "minMax"
+      ]
+    },
+    "DcChartMargins": {
+      "type": "object",
+      "properties": {
+        "top": {
+          "type": "number"
+        },
+        "right": {
+          "type": "number"
+        },
+        "bottom": {
+          "type": "number"
+        },
+        "left": {
+          "type": "number"
+        }
+      }
+    },
+    "RowImageTooltipMode": {
+      "type": "string",
+      "enum": [
+        "img",
+        "all"
+      ]
+    },
+    "OrderKey": {
+      "$ref": "#/definitions/RowChartSortOrder",
+      "description": "One entry of orderCycle in options.json. The order field itself also accepts values such as intAsc.",
+      "markdownDescription": "One entry of orderCycle in options.json. The order field itself also accepts values such as intAsc."
+    },
+    "RowChartSortOrder": {
+      "type": "string",
+      "enum": [
+        "keyAsc",
+        "keyDesc",
+        "valueDesc",
+        "valueAsc",
+        "dateAsc",
+        "dateDesc"
+      ]
+    },
+    "SunburstChartOptions": {
+      "type": "object",
+      "properties": {
+        "keyIndex": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ],
+          "description": "Hierarchy key. Examples: \"$9/$11\" and \"$season/$6\". `$column` is labeled using that column's chart scale, keyLabelTemplate, and unit.",
+          "markdownDescription": "Hierarchy key. Examples: \"$9/$11\" and \"$season/$6\".\n`$column` is labeled using that column's chart scale, keyLabelTemplate, and unit."
+        },
+        "width": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Width in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel.",
+          "markdownDescription": "Width in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel."
+        },
+        "height": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Height in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel.",
+          "markdownDescription": "Height in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel."
+        },
+        "legend": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "isShow": {
+                  "type": [
+                    "boolean",
+                    "number",
+                    "string",
+                    "null"
+                  ],
+                  "description": "Show the legend.",
+                  "markdownDescription": "Show the legend."
+                },
+                "x": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "description": "Legend x.",
+                  "markdownDescription": "Legend x."
+                },
+                "y": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "description": "Legend y.",
+                  "markdownDescription": "Legend y."
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Legend position. Example: { x: 10, y: 30 }.",
+          "markdownDescription": "Legend position. Example: { x: 10, y: 30 }."
+        }
+      }
+    },
+    "BarChartOptions": {
+      "type": "object",
+      "properties": {
+        "barWidth": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Bar width in pixels.",
+          "markdownDescription": "Bar width in pixels."
+        },
+        "showChartTypeSwitcher": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Show the bar/line switch button. Defaults to true for date, year, month and weekday, and false otherwise.",
+          "markdownDescription": "Show the bar/line switch button. Defaults to true for date, year, month and weekday, and false otherwise."
+        },
+        "stacked": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Stack series when switched to a line chart.",
+          "markdownDescription": "Stack series when switched to a line chart."
+        }
+      }
+    },
+    "LineChartOptions": {
+      "type": "object",
+      "properties": {
+        "stacked": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Stack lines cumulatively. When omitted, each series is drawn from zero.",
+          "markdownDescription": "Stack lines cumulatively. When omitted, each series is drawn from zero."
+        },
+        "curve": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Set the line chart curve using a D3 curve-factory template expression. Examples: \"${d3.curveLinear}\", \"${d3.curveBasis}\", and \"${d3.curveCardinal.tension(0.5)}\". The default is d3.curveBasis. See [D3 curve](https://d3js.org/d3-shape/curve) for available curves.",
+          "markdownDescription": "Set the line chart curve using a D3 curve-factory template expression.\nExamples: \"${d3.curveLinear}\", \"${d3.curveBasis}\", and \"${d3.curveCardinal.tension(0.5)}\".\nThe default is d3.curveBasis. See [D3 curve](https://d3js.org/d3-shape/curve) for available curves."
+        },
+        "renderDataPoints": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Show data points on a line chart. Defaults to 0.",
+          "markdownDescription": "Show data points on a line chart. Defaults to 0."
+        },
+        "renderArea": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Fill the area beneath the lines on a line chart. Defaults to 0.",
+          "markdownDescription": "Fill the area beneath the lines on a line chart. Defaults to 0."
+        },
+        "skipZero": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Skip zero-valued points in line charts and connect the surrounding points to avoid jagged lines when filtering. Default is 1.",
+          "markdownDescription": "Skip zero-valued points in line charts and connect the surrounding points to avoid jagged lines when filtering. Default is 1."
+        },
+        "showChartTypeSwitcher": {
+          "type": [
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "Show the bar/line switch on a line chart. Defaults to true for date, year, month, and weekday.",
+          "markdownDescription": "Show the bar/line switch on a line chart. Defaults to true for date, year, month, and weekday."
+        }
+      }
+    },
+    "PieChartOptions": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Width in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel.",
+          "markdownDescription": "Width in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel."
+        },
+        "height": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Height in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel.",
+          "markdownDescription": "Height in pixels. A side that is set uses that many pixels. A side that is omitted fits inside the panel."
+        }
+      }
+    },
+    "PanelOptions": {
+      "type": "object",
+      "properties": {
+        "focusChart": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Chart ID of the focus chart. The target is generated with the same chart settings as the range-selection chart.",
+          "markdownDescription": "Chart ID of the focus chart. The target is generated with the same chart settings as the range-selection chart."
+        },
+        "chartType": {
+          "description": "Chart type. barNS is a bar chart without stacking. On a date panel, any other value leaves that panel on its default type. Defaults: date is date, year, month, and weekday are bar, season is pie, chart1 and chart2 are row, and chart3 onward are bar.",
+          "markdownDescription": "Chart type.\nbarNS is a bar chart without stacking.\nOn a date panel, any other value leaves that panel on its default type.\nDefaults: date is date, year, month, and weekday are bar, season is pie, chart1 and chart2 are row, and chart3 onward are bar.",
+          "anyOf": [
+            {
+              "enum": [
+                "row",
+                "bar",
+                "line",
+                "barNS",
+                "pie",
+                "sunburst"
+              ]
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "name": {
+          "type": "string",
+          "description": "Panel title of the chart. An empty value is taken from the CSV header.",
+          "markdownDescription": "Panel title of the chart. An empty value is taken from the CSV header."
+        },
+        "i": {
+          "type": "number",
+          "description": "CSV column to read. Date-based charts are fixed at 0. chart1 through chartN use columns 1 through N.",
+          "markdownDescription": "CSV column to read. Date-based charts are fixed at 0. chart1 through chartN use columns 1 through N."
+        },
+        "scale": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Scale of the x-axis labels, used as a grouping unit. Use this when a column such as age has too many unique values. Example: 10 groups 12 and 13 as 10, and groups 20, 25, and 28 as 20.",
+          "markdownDescription": "Scale of the x-axis labels, used as a grouping unit.\nUse this when a column such as age has too many unique values.\nExample: 10 groups 12 and 13 as 10, and groups 20, 25, and 28 as 20."
+        },
+        "keyLabelTemplate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Template for x-axis labels. Variables: ${scaleVal}, ${val}, and ${d[n]}. d3 and dateFormat can also be used. Example: \"${scaleVal}s\" renders \"30s\". On the date chart, d[0] is the YYYY-MM-DD date string. On year, month, and weekday charts, d is empty and val / scaleVal are the calendar key. On all these charts, this takes priority over keyLabelFormatDate.",
+          "markdownDescription": "Template for x-axis labels.\nVariables: ${scaleVal}, ${val}, and ${d[n]}. d3 and dateFormat can also be used.\nExample: \"${scaleVal}s\" renders \"30s\".\nOn the date chart, d[0] is the YYYY-MM-DD date string. On year, month, and weekday charts, d is empty and val / scaleVal are the calendar key.\nOn all these charts, this takes priority over keyLabelFormatDate."
+        },
+        "valueLabelTemplate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Template for the aggregated value on the y-axis. Used on bars, row values, tooltips, and y-axis ticks. Variables: ${val} and d3. Example: \"${val} kg\". An empty string \"\" hides value labels. Tooltips and y-axis ticks still use the default number format.",
+          "markdownDescription": "Template for the aggregated value on the y-axis.\nUsed on bars, row values, tooltips, and y-axis ticks.\nVariables: ${val} and d3. Example: \"${val} kg\".\nAn empty string \"\" hides value labels. Tooltips and y-axis ticks still use the default number format."
+        },
+        "exclude": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "When true, exclude this chart. The column is not loaded from the CSV, and no chart is created. Default is false.",
+          "markdownDescription": "When true, exclude this chart.\nThe column is not loaded from the CSV, and no chart is created.\nDefault is false."
+        },
+        "defaultVisible": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Initial visibility of the chart panel. Panel visibility is saved in localStorage, so this is only the initial state. Dimension, date, year, month, and weekday panels default to true. Season and chart8 onward default to false.",
+          "markdownDescription": "Initial visibility of the chart panel.\nPanel visibility is saved in localStorage, so this is only the initial state.\nDimension, date, year, month, and weekday panels default to true. Season and chart8 onward default to false."
+        },
+        "display": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DisplayType"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "How the column is shown in the UI. none hides everything and does not create a chart. detail does not create a chart and only shows the column in the row-chart image tooltip detail table. Use it for a column that holds hidden data referenced by other charts, such as an image path or an id. Default is all.",
+          "markdownDescription": "How the column is shown in the UI.\nnone hides everything and does not create a chart.\ndetail does not create a chart and only shows the column in the row-chart image tooltip detail table.\nUse it for a column that holds hidden data referenced by other charts, such as an image path or an id.\nDefault is all."
+        },
+        "detailTemplate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Template for the detail value in the row-chart image tooltip. Uses options template expressions such as ${d[n]}. When omitted, the column value is used after unit / scale are applied.",
+          "markdownDescription": "Template for the detail value in the row-chart image tooltip.\nUses options template expressions such as ${d[n]}. When omitted, the column value is used after unit / scale are applied."
+        },
+        "showLegend": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Legend on charts that support stacking. When true, legend items are placed in a row inside the left margin. If they overflow downward, more columns are added, the gap between columns is one character, and margin.left becomes that width. Date, year, month, and chart1 through chart7 default to true. Season, weekday, and chart8 onward default to false.",
+          "markdownDescription": "Legend on charts that support stacking.\nWhen true, legend items are placed in a row inside the left margin.\nIf they overflow downward, more columns are added, the gap between columns is one character, and margin.left becomes that width.\nDate, year, month, and chart1 through chart7 default to true. Season, weekday, and chart8 onward default to false."
+        },
+        "keyLabelFormatDate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date format for x-axis labels on date, year, month, and weekday charts. Tokens such as YYYY, YY, MM, DD, M, D, ddd, and dddd can be used. Text in square brackets is literal. Example: \"YYYY-MM\" renders \"2022-10-12\" as \"2022-10\". The date chart defaults to YYYY-MM-DD; other charts keep their existing labels.",
+          "markdownDescription": "Date format for x-axis labels on date, year, month, and weekday charts.\nTokens such as YYYY, YY, MM, DD, M, D, ddd, and dddd can be used. Text in square brackets is literal.\nExample: \"YYYY-MM\" renders \"2022-10-12\" as \"2022-10\".\nThe date chart defaults to YYYY-MM-DD; other charts keep their existing labels."
+        },
+        "valueLabelType": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ValueLabelOption"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Value labels for bar and line charts. Use a string or specify {bar, line} separately. none hides labels, all shows all, min shows the minimum, max the maximum, and minMax both. Line extrema are calculated separately from positive values in each series. Defaults: bar all, line minMax.",
+          "markdownDescription": "Value labels for bar and line charts. Use a string or specify {bar, line} separately.\nnone hides labels, all shows all, min shows the minimum, max the maximum, and minMax both.\nLine extrema are calculated separately from positive values in each series.\nDefaults: bar all, line minMax."
+        },
+        "margins": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DcChartMargins"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Chart margins. Adjust them when a legend or a similar element is shown. Bars use 16,12,72,48. Charts that support stacking use 36,12,72,48. The date chart uses 16,16,64,48. Rows use 0,4,10,4.",
+          "markdownDescription": "Chart margins. Adjust them when a legend or a similar element is shown.\nBars use 16,12,72,48. Charts that support stacking use 36,12,72,48. The date chart uses 16,16,64,48. Rows use 0,4,10,4."
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Lookup list used when a CSV column value is an index. Example: [\"Unknown\", \"♂ Male\", \"♀ Female\"] shows \"Unknown\" for 0, \"♂ Male\" for 1, and \"♀ Female\" for 2.",
+          "markdownDescription": "Lookup list used when a CSV column value is an index.\nExample: [\"Unknown\", \"♂ Male\", \"♀ Female\"] shows \"Unknown\" for 0, \"♂ Male\" for 1, and \"♀ Female\" for 2."
+        },
+        "valueName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Header name used when this column is selected as the count column. Used when the count-column menu is shown and the selection is not the default column. Used when a mode's labels entry has no name.",
+          "markdownDescription": "Header name used when this column is selected as the count column.\nUsed when the count-column menu is shown and the selection is not the default column.\nUsed when a mode's labels entry has no name."
+        },
+        "valueUnit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Header unit used when this column is selected as the count column. Used when a mode's labels entry has no unit. When omitted, count keeps the common count unit and the other modes use an empty unit.",
+          "markdownDescription": "Header unit used when this column is selected as the count column.\nUsed when a mode's labels entry has no unit.\nWhen omitted, count keeps the common count unit and the other modes use an empty unit."
+        },
+        "labels": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "sum": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "count": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "avg": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Per-aggregation header text used when this column is selected as the count column. Same { name?, unit? } shape as common.aggregation.labels.",
+          "markdownDescription": "Per-aggregation header text used when this column is selected as the count column.\nSame { name?, unit? } shape as common.aggregation.labels."
+        },
+        "order": {
+          "description": "Initial sort. When omitted, an array orderCycle uses its first entry. Otherwise the first entry of the default cycle is used. Rows default to valueDesc. Bars default to keyAsc.",
+          "markdownDescription": "Initial sort.\nWhen omitted, an array orderCycle uses its first entry. Otherwise the first entry of the default cycle is used.\nRows default to valueDesc. Bars default to keyAsc.",
+          "anyOf": [
+            {
+              "enum": [
+                "asc",
+                "desc",
+                "keyAsc",
+                "keyDesc",
+                "intAsc",
+                "intDesc",
+                "dateAsc",
+                "dateDesc",
+                "valueAsc",
+                "valueDesc"
+              ]
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "imagePath": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Path of the thumbnail for a row-chart record. A directory, a file, or a ${...} template. Omitted, null, and an empty string draw nothing. Ignored on charts other than row charts.",
+          "markdownDescription": "Path of the thumbnail for a row-chart record.\nA directory, a file, or a ${...} template.\nOmitted, null, and an empty string draw nothing. Ignored on charts other than row charts."
+        },
+        "imagePathColumn": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "CSV column that contains the thumbnail URL for a row-chart record. When the cell starts with http://, https://, or data:, it takes priority over imagePath.",
+          "markdownDescription": "CSV column that contains the thumbnail URL for a row-chart record.\nWhen the cell starts with http://, https://, or data:, it takes priority over imagePath."
+        },
+        "imageExt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Extension appended to a directory imagePath. Do not include the leading dot. Ignored on charts other than row charts. Default is jpg.",
+          "markdownDescription": "Extension appended to a directory imagePath. Do not include the leading dot.\nIgnored on charts other than row charts. Default is jpg."
+        },
+        "imageLink": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "URL template opened when a row-chart thumbnail is clicked. The contents of ${} are evaluated as JavaScript. d[N] is CSV column N, and d.key is the row key. Default is https://ja.wikipedia.org/wiki/{key}.",
+          "markdownDescription": "URL template opened when a row-chart thumbnail is clicked.\nThe contents of ${} are evaluated as JavaScript. d[N] is CSV column N, and d.key is the row key.\nDefault is https://ja.wikipedia.org/wiki/{key}."
+        },
+        "imageTooltip": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/RowImageTooltipMode"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Tooltip shown when hovering a row-chart image. Omitted means hidden. \"img\" shows only the item name and image. \"all\" shows the item name, image, and a detail table of each column.",
+          "markdownDescription": "Tooltip shown when hovering a row-chart image.\nOmitted means hidden.\n\"img\" shows only the item name and image.\n\"all\" shows the item name, image, and a detail table of each column."
+        },
+        "imageSize": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Image height of the row chart, clamped to 20–256. Default is 27.",
+          "markdownDescription": "Image height of the row chart, clamped to 20–256. Default is 27."
+        },
+        "orderCycle": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/OrderKey"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Sort button, and the cycle used each time the button is pressed. Row charts and bar charts only. When true, the button is shown. Rows cycle through [\"valueDesc\", \"dateAsc\", \"keyAsc\"], and bars cycle through [\"keyAsc\", \"valueDesc\"]. When false, the button is hidden and the sort stays fixed. An array uses that order. When omitted, rows are false and bars are true.",
+          "markdownDescription": "Sort button, and the cycle used each time the button is pressed. Row charts and bar charts only.\nWhen true, the button is shown. Rows cycle through [\"valueDesc\", \"dateAsc\", \"keyAsc\"], and bars cycle through [\"keyAsc\", \"valueDesc\"].\nWhen false, the button is hidden and the sort stays fixed. An array uses that order.\nWhen omitted, rows are false and bars are true."
+        },
+        "showStackSelector": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Whether a chart that supports stacking shows the stack selector in the panel header. Date, year, month, weekday, chart3, chart6, and chart7 default to true. Every other panel defaults to false. pie, sunburst, barNS, and row are false when omitted.",
+          "markdownDescription": "Whether a chart that supports stacking shows the stack selector in the panel header.\nDate, year, month, weekday, chart3, chart6, and chart7 default to true. Every other panel defaults to false.\npie, sunburst, barNS, and row are false when omitted."
+        },
+        "showLabelFilter": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Keyword filter for the items on a row, bar, pie, or sunburst chart. When true, the panel header shows a funnel button that hides items which do not match the keyword. Spaces mean OR, and regular expressions are allowed. It does not change filters on the other charts. Default is false. Date charts stay false.",
+          "markdownDescription": "Keyword filter for the items on a row, bar, pie, or sunburst chart.\nWhen true, the panel header shows a funnel button that hides items which do not match the keyword.\nSpaces mean OR, and regular expressions are allowed. It does not change filters on the other charts.\nDefault is false. Date charts stay false."
+        },
+        "elasticY": {
+          "type": [
+            "boolean",
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "Scale the bar or line chart y-axis to fit the current filter. True rescales the axis, false keeps the initial range, and \"minMax\" fits the minimum and maximum. Default is true.",
+          "markdownDescription": "Scale the bar or line chart y-axis to fit the current filter.\nTrue rescales the axis, false keeps the initial range, and \"minMax\" fits the minimum and maximum. Default is true."
+        },
+        "aggregation": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/AggregationKey"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Aggregation mode for this chart only: sum, count, or avg. When set, it takes priority over common.aggregation.initial, the toolbar, and syncOrder, and stays fixed at this mode.",
+          "markdownDescription": "Aggregation mode for this chart only: sum, count, or avg.\nWhen set, it takes priority over common.aggregation.initial, the toolbar, and syncOrder, and stays fixed at this mode."
+        },
+        "options": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SunburstChartOptions"
+            },
+            {
+              "$ref": "#/definitions/BarChartOptions"
+            },
+            {
+              "$ref": "#/definitions/LineChartOptions"
+            },
+            {
+              "$ref": "#/definitions/PieChartOptions"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Options that depend on the chart type. See the chartType section for details.",
+          "markdownDescription": "Options that depend on the chart type. See the chartType section for details."
+        }
+      }
+    },
+    "ChartTubeOptions": {
+      "type": "object",
+      "properties": {
+        "exclude": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "When true, do not create the YouTube panel. When chartTube itself is omitted, this is 1. When chartTube is present, the default is 0.",
+          "markdownDescription": "When true, do not create the YouTube panel.\nWhen chartTube itself is omitted, this is 1.\nWhen chartTube is present, the default is 0."
+        },
+        "defaultVisible": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Initial visibility of the YouTube panel. Omitted means hidden (0). A saved visibility in localStorage takes priority.",
+          "markdownDescription": "Initial visibility of the YouTube panel.\nOmitted means hidden (0).\nA saved visibility in localStorage takes priority."
+        },
+        "searchPrefix": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Text placed before the selected chart item when searching YouTube. The query is this prefix plus the selected label. Example: \"console\" with a selected item \"Famicom\" searches for \"console Famicom\".",
+          "markdownDescription": "Text placed before the selected chart item when searching YouTube.\nThe query is this prefix plus the selected label.\nExample: \"console\" with a selected item \"Famicom\" searches for \"console Famicom\"."
+        },
+        "filterPlayVideoColumn": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "CSV column played when a chart is filtered, if the cell is a video id or a YouTube URL. When omitted, searchPrefix plus the selection is searched, and Auto plays the first result.",
+          "markdownDescription": "CSV column played when a chart is filtered, if the cell is a video id or a YouTube URL.\nWhen omitted, searchPrefix plus the selection is searched, and Auto plays the first result."
+        },
+        "searchTriggerColumns": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CSV columns whose charts run a YouTube search when filtered. Date charts are column 0. chart1 onward starts at column 1. Omitted means every chart except the date charts. An empty array does not search.",
+          "markdownDescription": "CSV columns whose charts run a YouTube search when filtered.\nDate charts are column 0. chart1 onward starts at column 1.\nOmitted means every chart except the date charts.\nAn empty array does not search."
+        },
+        "youtubeApiKey": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "YouTube Data API key. Omitted or an empty string disables search. Not used when a column video is played.",
+          "markdownDescription": "YouTube Data API key.\nOmitted or an empty string disables search.\nNot used when a column video is played."
+        }
+      },
+      "description": "Options for the YouTube panel. Favorites and a loop range are not stored here. Add them later through the player.",
+      "markdownDescription": "Options for the YouTube panel.\nFavorites and a loop range are not stored here. Add them later through the player."
+    },
+    "ChartMapOptions": {
+      "type": "object",
+      "properties": {
+        "i": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ],
+          "description": "CSV column that holds the region name. The map is colored from this column and stays in sync with that column's chart. Omitted means column 1.",
+          "markdownDescription": "CSV column that holds the region name.\nThe map is colored from this column and stays in sync with that column's chart.\nOmitted means column 1."
+        },
+        "exclude": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "When true, do not create the map panel. When chartMap itself is omitted, this is 1. When chartMap is present, the default is 0.",
+          "markdownDescription": "When true, do not create the map panel.\nWhen chartMap itself is omitted, this is 1.\nWhen chartMap is present, the default is 0."
+        },
+        "defaultVisible": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Initial visibility of the map panel. Omitted means hidden (0). A saved visibility in localStorage takes priority.",
+          "markdownDescription": "Initial visibility of the map panel.\nOmitted means hidden (0).\nA saved visibility in localStorage takes priority."
+        },
+        "mapScope": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ChartMapType"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/ChartMapType"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Country code for the map target. An array draws multiple countries' boundaries at once. world draws countries, US draws U.S. states, JP draws prefectures, and CN draws mainland China province-level divisions. For region names by country, see the [regions README](https://github.com/yoshinaga-ken/dashboard-dc/blob/main/packages/core/src/map/regions/README.md). DE/FR/GB/IT/ES/PL/NL/BE/PT/CZ/SE/AT/CH/DK/FI/KR/RU/UA/KZ/NO/BY/AZ/EE/LV/LT/SA/EG/AE/DZ/MA/IQ/QA/KW/JO/BH/ZA/NG/KE/ET/GH/TZ/CI/CD/AO/UG/MZ/CM/IN/PK/BD/IR/MM/AF/NP/MX/CA/GT/HT/DO/HN/CU/KP/TW/SG/HK/ID/PH/VN/TH/MY/KH/BR/CO/AR/PE/CL/VE draw each country's regions. Omitted means US.",
+          "markdownDescription": "Country code for the map target. An array draws multiple countries' boundaries at once.\nworld draws countries, US draws U.S. states, JP draws prefectures, and CN draws mainland China province-level divisions.\nFor region names by country, see the [regions README](https://github.com/yoshinaga-ken/dashboard-dc/blob/main/packages/core/src/map/regions/README.md).\nDE/FR/GB/IT/ES/PL/NL/BE/PT/CZ/SE/AT/CH/DK/FI/KR/RU/UA/KZ/NO/BY/AZ/EE/LV/LT/SA/EG/AE/DZ/MA/IQ/QA/KW/JO/BH/ZA/NG/KE/ET/GH/TZ/CI/CD/AO/UG/MZ/CM/IN/PK/BD/IR/MM/AF/NP/MX/CA/GT/HT/DO/HN/CU/KP/TW/SG/HK/ID/PH/VN/TH/MY/KH/BR/CO/AR/PE/CL/VE draw each country's regions.\nOmitted means US."
+        },
+        "zoomOnSelect": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BoolLike"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "When true, zoom the map to a region selected in the linked chart. Omitted means true.",
+          "markdownDescription": "When true, zoom the map to a region selected in the linked chart.\nOmitted means true."
+        },
+        "tooltip": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/MapTooltipMode"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Tooltip shown when hovering a map region. Omitted shows the region name and total. \"all\" uses the same detail tooltip as a row chart whose imageTooltip is \"all\". \"detail\" uses that same table without the image. When mapScope is \"world\", /img/icon/world/<country name>.jpg is shown to the left of the country name.",
+          "markdownDescription": "Tooltip shown when hovering a map region.\nOmitted shows the region name and total.\n\"all\" uses the same detail tooltip as a row chart whose imageTooltip is \"all\".\n\"detail\" uses that same table without the image.\nWhen mapScope is \"world\", /img/icon/world/<country name>.jpg is shown to the left of the country name."
+        }
+      },
+      "description": "Options for the map panel. Region totals are painted as a color scale, and the chart for the same column stays in sync. The panel id is map, and layout.panels can include \"map\".",
+      "markdownDescription": "Options for the map panel.\nRegion totals are painted as a color scale, and the chart for the same column stays in sync.\nThe panel id is map, and layout.panels can include \"map\"."
+    },
+    "ChartMapType": {
+      "$ref": "#/definitions/MapType"
+    },
+    "MapType": {
+      "type": "string",
+      "enum": [
+        "JP",
+        "world",
+        "US",
+        "CN",
+        "DE",
+        "FR",
+        "GB",
+        "IT",
+        "ES",
+        "PL",
+        "NL",
+        "BE",
+        "PT",
+        "CZ",
+        "SE",
+        "AT",
+        "CH",
+        "DK",
+        "FI",
+        "KR",
+        "RU",
+        "UA",
+        "KZ",
+        "NO",
+        "BY",
+        "AZ",
+        "EE",
+        "LV",
+        "LT",
+        "SA",
+        "EG",
+        "AE",
+        "DZ",
+        "MA",
+        "IQ",
+        "QA",
+        "KW",
+        "JO",
+        "BH",
+        "ZA",
+        "NG",
+        "KE",
+        "ET",
+        "GH",
+        "TZ",
+        "CI",
+        "CD",
+        "AO",
+        "UG",
+        "MZ",
+        "CM",
+        "IN",
+        "PK",
+        "BD",
+        "IR",
+        "MM",
+        "AF",
+        "NP",
+        "MX",
+        "CA",
+        "GT",
+        "HT",
+        "DO",
+        "HN",
+        "CU",
+        "KP",
+        "TW",
+        "SG",
+        "HK",
+        "ID",
+        "PH",
+        "VN",
+        "TH",
+        "MY",
+        "KH",
+        "BR",
+        "CO",
+        "AR",
+        "PE",
+        "CL",
+        "VE"
+      ]
+    },
+    "MapTooltipMode": {
+      "type": "string",
+      "enum": [
+        "all",
+        "detail"
+      ]
+    }
+  },
+  "$comment": "Generated from DatasetOptions in packages/core. Do not edit.",
+  "patternProperties": {
+    "^chart\\d+$": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/PanelOptions"
+        },
+        {
+          "type": "null"
+        },
+        {
+          "not": {}
+        }
+      ]
+    }
+  }
+}

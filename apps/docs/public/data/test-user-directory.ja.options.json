@@ -1,0 +1,254 @@
+{
+  "title": "📁ユーザー別ディレクトリ使用量",
+  "locale": "ja",
+  "description": "各ユーザーのディレクトリ使用量を分析。期間・部署・職種・年齢等の観点から多次元分析。",
+  "common": {
+    "valueUnit": "KB",
+    "valueName": "容量",
+    "aggregation": {
+      "initial": "sum",
+      "modes": ["sum", "count"],
+      "syncOrder": true,
+      "labels": {
+        "sum": {
+          "name": "容量",
+          "unit": "KB"
+        },
+        "count": {
+          "name": "ファイル数",
+          "unit": "件"
+        }
+      }
+    },
+    "stackedChart": {
+      "filterLinkedColumns": [1, 2],
+      "columns": [4, 5],
+      "defaultColumn": 5
+    }
+  },
+  "chartDate": {
+    "i": 0,
+    "name": "日付",
+    "keyLabelFormatDate": "YYYY-MM",
+    "valueLabelType": "minMax",
+    "showLegend": 0,
+    "scale": "week"
+  },
+  "chartYear": {
+    "i": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartMonth": {
+    "i": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartSeason": {
+    "i": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chartWeek": {
+    "i": 0,
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart1": {
+    "i": 1,
+    "name": "🏢部署",
+    "order": "valueDesc",
+    "orderCycle": ["valueDesc", "dateAsc"],
+    "defaultVisible": 1
+  },
+  "chart2": {
+    "i": 2,
+    "name": "🙋ユーザー",
+    "defaultVisible": 1,
+    "order": "valueDesc",
+    "orderCycle": ["valueDesc", "dateAsc"],
+    "showLabelFilter": 1,
+    "imagePath": "${d[10] === '♂' ? '/img/sex-m.png' : '/img/sex-f.png'}",
+    "imageTooltip": "all"
+  },
+  "chart3": {
+    "i": 3,
+    "name": "📁ディレクトリ",
+    "chartType": "sunburst",
+    "defaultVisible": 1,
+    "options": {
+      "keyIndex": "$3",
+      "innerRadius": 36,
+      "equalRingSizes": true,
+      "minAngleForLabel": 0.04,
+      "legend": {
+        "x": 0,
+        "y": 10
+      }
+    }
+  },
+  "chart4": {
+    "i": 4,
+    "name": "年齢",
+    "defaultVisible": 1,
+    "scale": 10,
+    "keyLabelTemplate": "${scaleVal}代",
+    "margins": {
+      "left": 120
+    }
+  },
+  "chart5": {
+    "i": 5,
+    "name": "💼職種",
+    "defaultVisible": 1,
+    "chartType": "row",
+    "showLegend": true,
+    "order": "valueDesc"
+  },
+  "chart6": {
+    "i": 6,
+    "name": "⏳勤続年数",
+    "defaultVisible": 1,
+    "scale": 5,
+    "unit": null,
+    "keyLabelTemplate": "${scaleVal}年",
+    "showLegend": 0,
+    "showStackSelector": 0
+  },
+  "chart7": {
+    "i": 7,
+    "name": "未使用",
+    "exclude": 1,
+    "defaultVisible": 0
+  },
+  "chart8": {
+    "i": 8,
+    "name": "📄ファイルタイプ",
+    "defaultVisible": 1,
+    "showLegend": 0,
+    "order": "valueDesc",
+    "showLabelFilter": 1
+  },
+  "chart9": {
+    "i": 9,
+    "name": "🤖AIトークン使用量",
+    "defaultVisible": 1,
+    "showLegend": true,
+    "order": "intAsc",
+    "margins": {
+      "left": 350
+    }
+  },
+  "chart10": {
+    "i": 10,
+    "name": "性別",
+    "defaultVisible": 1,
+    "chartType": "pie"
+  },
+  "chartDetail": {
+    "exclude": 0,
+    "defaultVisible": 0
+  },
+  "layout": {
+    "height": "100%",
+    "panels": [
+      {
+        "row": [
+          {
+            "column": [
+              {
+                "row": [
+                  {
+                    "column": [
+                      {
+                        "panel": "chart1",
+                        "size": 50
+                      },
+                      {
+                        "panel": "chart5",
+                        "size": 50
+                      }
+                    ],
+                    "size": 50
+                  },
+                  {
+                    "panel": "chart2",
+                    "size": 50
+                  }
+                ],
+                "size": 48
+              },
+              {
+                "panel": "chart3",
+                "size": 52
+              }
+            ],
+            "size": 42
+          },
+          {
+            "column": [
+              {
+                "panel": "date",
+                "size": 34
+              },
+              {
+                "row": [
+                  {
+                    "panel": "year",
+                    "size": 33
+                  },
+                  {
+                    "tabs": ["month", "season"],
+                    "active": "month",
+                    "size": 34
+                  },
+                  {
+                    "panel": "week",
+                    "size": 33
+                  }
+                ],
+                "size": 33
+              },
+              {
+                "row": [
+                  {
+                    "panel": "chart10",
+                    "size": 22
+                  },
+                  {
+                    "panel": "chart4",
+                    "size": 78
+                  }
+                ],
+                "size": 33
+              }
+            ],
+            "size": 58
+          }
+        ],
+        "size": 68
+      },
+      {
+        "row": [
+          {
+            "panel": "chart8",
+            "size": 26
+          },
+          {
+            "panel": "chart6",
+            "size": 33
+          },
+          {
+            "panel": "chart9",
+            "size": 41
+          }
+        ],
+        "size": 32
+      }
+    ]
+  }
+}

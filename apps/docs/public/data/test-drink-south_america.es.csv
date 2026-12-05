@@ -1,0 +1,501 @@
+﻿Date,Región / Estado,Product,Gender,Age,⭐Rating,Occupation,Unused,🏢Manufacturer > 🔖Category,🏢Manufacturer,❄️Cold/🔥Hot,🔖Category,Season > Occupation,Units Sold
+2025-12-02,Santa Fe,Agua San Luis Sin Gas,1,48,4,🧑‍⚕️Personal de salud,,,Arca Continental Lindley,❄️Frío,Agua mineral,,145
+2025-12-04,Ceara,Starbucks Frappuccino Vainilla,2,33,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Café,,105
+2025-12-05,Sao Paulo,Café Pilão Tradicional,2,64,4,🧑‍🍳Ama de casa,,,JDE Peet's,🔥Caliente,Café,,199
+2025-12-05,Sao Paulo,Yerba Mate Taragüi Clásica,2,35,5,🛍️Comercio y servicios,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,81
+2025-12-06,Tocantins,Agua San Luis Sin Gas,1,27,5,🧑‍💼Emprendedor / Comerciante,,,Arca Continental Lindley,❄️Frío,Agua mineral,,145
+2025-12-07,Minas Gerais,Coca-Cola Sin Azúcar,2,45,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,237
+2025-12-07,Neuquén,Jugo Del Valle Naranja,1,49,4,💻Ingeniero / Especialista TI,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,316
+2025-12-07,Cajamarca,Agua Cielo,2,22,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Agua mineral,,244
+2025-12-08,Buenos Aires,Mr. Tea Limón,1,69,3,🧓Jubilado / Pensionado,,,Postobón S.A.,❄️Frío,Té y yerba mate,,172
+2025-12-08,Carabobo,Mate Leão Limón Helado,2,20,5,🧑‍🎓Estudiante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,207
+2025-12-08,Bolívar,Lipton Ice Tea Durazno,1,44,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Té y yerba mate,,210
+2025-12-08,Córdoba,7UP Lima-Limón,2,54,4,🧑‍⚕️Personal de salud,,,PepsiCo,❄️Frío,Bebidas gaseosas,,88
+2025-12-08,Rio de Janeiro,Yerba Mate Playadito,1,27,5,👨‍💼Empleado de oficina,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,222
+2025-12-09,Córdoba,Starbucks Frappuccino Vainilla,1,51,4,🛍️Comercio y servicios,,,PepsiCo,❄️Frío,Café,,207
+2025-12-09,Rio de Janeiro,Agua Minalba Natural,1,42,5,👨‍💼Empleado de oficina,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,249
+2025-12-10,Distrito Capital,Maltín Polar,2,34,5,👨‍💼Empleado de oficina,,,Empresas Polar,❄️Frío,Bebidas de malta,,235
+2025-12-10,Cundinamarca,Agua Villavicencio Natural,1,47,4,👨‍💼Empleado de oficina,,,Danone Argentina,❄️Frío,Agua mineral,,94
+2025-12-10,Maranhao,Jugo Del Valle Naranja,1,18,4,🧑‍🎓Estudiante,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,291
+2025-12-10,Portuguesa,Agua Minalba Natural,2,23,5,💻Ingeniero / Especialista TI,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,218
+2025-12-10,Ucayali,Pepsi Black,1,35,3,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Bebidas gaseosas,,113
+2025-12-10,Atlántico,Bilz y Pap,1,19,5,👨‍💼Empleado de oficina,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,106
+2025-12-10,Maranhao,Starbucks Frappuccino Vainilla,1,46,5,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Café,,177
+2025-12-10,Municipalidad Metropolitana de Lima,Agua Cachantún Con Gas,1,18,4,🧑‍🎓Estudiante,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,201
+2025-12-11,Distrito Federal,Agua Bonafont / Levité,1,19,4,👨‍💼Empleado de oficina,,,Danone,❄️Frío,Agua mineral,,273
+2025-12-11,Chaco,Nescafé Tradición,2,49,5,🧑‍🎓Estudiante,,,Nestlé,🔥Caliente,Café,,81
+2025-12-11,Sao Paulo,Agua Cielo,2,31,5,🏛️Funcionario público,,,Grupo AJE,❄️Frío,Agua mineral,,274
+2025-12-12,Rio de Janeiro,Coca-Cola Original,1,23,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,152
+2025-12-13,San Martín,Jugo Del Valle Naranja,2,26,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,115
+2025-12-13,Goias,Yerba Mate Taragüi Clásica,1,50,5,💻Ingeniero / Especialista TI,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,196
+2025-12-14,Tucumán,Nescafé Tradición,1,21,5,💻Ingeniero / Especialista TI,,,Nestlé,🔥Caliente,Café,,90
+2025-12-14,Buenos Aires,Inca Kola Original,1,34,5,🛍️Comercio y servicios,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,148
+2025-12-16,Pernambuco,Paso de los Toros Pomelo,1,28,4,👨‍💼Empleado de oficina,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,158
+2025-12-17,Bahia,Big Cola,2,27,3,🧑‍⚕️Personal de salud,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,234
+2025-12-17,Mendoza,Monster Energy Green,1,28,4,🛍️Comercio y servicios,,,Monster Beverage,❄️Frío,Bebidas energéticas,,217
+2025-12-17,Minas Gerais,Hit Mango,1,39,5,🧑‍💼Emprendedor / Comerciante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,299
+2025-12-18,Distrito Capital,Red Bull Energy Drink,2,38,5,🛍️Comercio y servicios,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,126
+2025-12-20,Sao Paulo,Manzana Postobón,2,17,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,114
+2025-12-20,Distrito Capital de Bogotá,Bilz y Pap,2,33,4,💻Ingeniero / Especialista TI,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,153
+2025-12-21,Sao Paulo,Agua San Luis Sin Gas,1,31,4,🏛️Funcionario público,,,Arca Continental Lindley,❄️Frío,Agua mineral,,271
+2025-12-21,Bolívar,Agua Cristal Sin Gas,1,27,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,149
+2025-12-21,Distrito Capital,Néctar Watt's Durazno,1,26,4,🧑‍🎓Estudiante,,,Watt's S.A.,❄️Frío,Jugos y néctares,,204
+2025-12-22,Ceara,Speed Unlimited,2,18,5,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,210
+2025-12-22,Lima,Néctar Watt's Durazno,1,54,4,👨‍💼Empleado de oficina,,,Watt's S.A.,❄️Frío,Jugos y néctares,,245
+2025-12-22,Mato Grosso do Sul,Agua San Luis Sin Gas,2,17,5,🛍️Comercio y servicios,,,Arca Continental Lindley,❄️Frío,Agua mineral,,193
+2025-12-22,Corrientes,Big Cola,1,39,4,🧑‍💼Emprendedor / Comerciante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,286
+2025-12-23,Antioquia,Malzbier Brahma Sin Alcohol,1,28,4,🧑‍🎓Estudiante,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,203
+2025-12-25,Neuquén,Paso de los Toros Pomelo,2,35,5,🧑‍🎓Estudiante,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,134
+2025-12-26,Sergipe,Vive 100% Energía,1,39,4,👨‍💼Empleado de oficina,,,Quala S.A.,❄️Frío,Bebidas energéticas,,100
+2025-12-27,La Guajira,Mate Leão Limón Helado,2,32,5,💻Ingeniero / Especialista TI,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,258
+2025-12-27,Rio Grande do Sul,Coca-Cola Sin Azúcar,2,49,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,246
+2025-12-28,Pernambuco,Manzana Postobón,1,18,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,190
+2025-12-28,Parana,Nescafé Tradición,2,49,5,🧑‍🎓Estudiante,,,Nestlé,🔥Caliente,Café,,100
+2025-12-28,Rio Grande do Sul,Speed Unlimited,1,34,4,👨‍💼Empleado de oficina,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,250
+2025-12-29,Distrito Capital de Bogotá,Colombiana La Nuestra,1,32,5,🧑‍💼Emprendedor / Comerciante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,221
+2025-12-29,Mérida,Volt Energy Drink,1,19,4,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas energéticas,,170
+2025-12-30,Miranda,Yerba Mate Playadito,2,40,5,👨‍💼Empleado de oficina,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,82
+2025-12-30,Misiones,Red Bull Energy Drink,1,32,5,🧑‍⚕️Personal de salud,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,271
+2025-12-30,Rio de Janeiro,Bilz y Pap,2,22,4,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,117
+2025-12-31,Santa Catarina,Néctar Watt's Durazno,1,16,4,🧑‍🎓Estudiante,,,Watt's S.A.,❄️Frío,Jugos y néctares,,144
+2025-12-31,Distrito Capital,Agua Villavicencio Natural,1,23,5,🧑‍🎓Estudiante,,,Danone Argentina,❄️Frío,Agua mineral,,227
+2026-01-02,Buenos Aires,Agua Cachantún Con Gas,2,37,5,👨‍💼Empleado de oficina,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,148
+2026-01-02,Nariño,Manzana Postobón,1,22,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,122
+2026-01-03,Cauca,Volt Energy Drink,2,45,4,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas energéticas,,115
+2026-01-04,Ceara,Néctar Watt's Durazno,1,26,5,💻Ingeniero / Especialista TI,,,Watt's S.A.,❄️Frío,Jugos y néctares,,180
+2026-01-05,Ciudad Autónoma de Buenos Aires,Agua Cachantún Con Gas,2,27,5,🧑‍🎓Estudiante,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,109
+2026-01-07,Región del Libertador Bernardo O'Higgins,Mr. Tea Limón,1,34,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Té y yerba mate,,218
+2026-01-07,Región del Libertador Bernardo O'Higgins,Agua Bonafont / Levité,1,14,4,🧑‍🎓Estudiante,,,Danone,❄️Frío,Agua mineral,,215
+2026-01-07,Santa Fe,Agua Cielo,1,19,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Agua mineral,,296
+2026-01-08,Distrito Capital de Bogotá,Inca Kola Original,2,47,4,👨‍💼Empleado de oficina,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,233
+2026-01-08,Sao Paulo,Hit Mango,2,24,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,162
+2026-01-09,Antioquia,Pulp Durazno,1,34,3,🧑‍⚕️Personal de salud,,,Grupo AJE,❄️Frío,Jugos y néctares,,115
+2026-01-10,Región de Valparaíso,Agua Minalba Natural,1,56,5,🧑‍⚕️Personal de salud,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,265
+2026-01-10,Buenos Aires,Volt Energy Drink,1,42,5,🧑‍⚕️Personal de salud,,,Grupo AJE,❄️Frío,Bebidas energéticas,,369
+2026-01-11,Bahia,Nescafé Tradición,1,18,4,🧑‍🎓Estudiante,,,Nestlé,🔥Caliente,Café,,169
+2026-01-11,Roraima,Monster Energy Green,1,20,5,🧑‍🎓Estudiante,,,Monster Beverage,❄️Frío,Bebidas energéticas,,151
+2026-01-12,Miranda,Pepsi Black,2,33,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas gaseosas,,255
+2026-01-13,Sao Paulo,Nescafé Tradición,0,36,5,🛍️Comercio y servicios,,,Nestlé,🔥Caliente,Café,,108
+2026-01-14,Piaui,Malzbier Brahma Sin Alcohol,2,66,4,🧑‍💼Emprendedor / Comerciante,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,85
+2026-01-14,Espirito Santo,Frescolita,2,69,5,🧓Jubilado / Pensionado,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,78
+2026-01-16,Ciudad Autónoma de Buenos Aires,Coca-Cola Original,2,29,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,335
+2026-01-16,Huánuco,Pepsi Black,2,34,3,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Bebidas gaseosas,,286
+2026-01-16,Casanare,Volt Energy Drink,2,37,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas energéticas,,324
+2026-01-17,Bahia,Vive 100% Energía,1,32,4,🛍️Comercio y servicios,,,Quala S.A.,❄️Frío,Bebidas energéticas,,250
+2026-01-17,Mendoza,Gatorade Mandarina,1,21,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas isotónicas,,176
+2026-01-18,Buenos Aires,Agua Cachantún Con Gas,2,14,5,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,110
+2026-01-19,Ceara,Yerba Mate Taragüi Clásica,2,35,4,🧑‍🎓Estudiante,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,174
+2026-01-20,Espirito Santo,Volt Energy Drink,1,28,5,🧑‍🏫Docente / Profesor,,,Grupo AJE,❄️Frío,Bebidas energéticas,,201
+2026-01-20,Sao Paulo,Maltín Polar,2,38,5,💻Ingeniero / Especialista TI,,,Empresas Polar,❄️Frío,Bebidas de malta,,294
+2026-01-21,Goias,Powerade Frutas Tropicales,1,15,4,🧑‍🎓Estudiante,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,124
+2026-01-23,Buenos Aires,Inca Kola Original,2,22,5,🧑‍🎓Estudiante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,343
+2026-01-24,Huila,Mr. Tea Limón,0,68,5,🧑‍💼Emprendedor / Comerciante,,,Postobón S.A.,❄️Frío,Té y yerba mate,,137
+2026-01-24,Ciudad Autónoma de Buenos Aires,Néctar Watt's Durazno,2,25,5,💻Ingeniero / Especialista TI,,,Watt's S.A.,❄️Frío,Jugos y néctares,,276
+2026-01-25,Sao Paulo,Vive 100% Energía,2,37,5,🛍️Comercio y servicios,,,Quala S.A.,❄️Frío,Bebidas energéticas,,179
+2026-01-25,Distrito Capital de Bogotá,Agua Villavicencio Natural,2,58,4,🛍️Comercio y servicios,,,Danone Argentina,❄️Frío,Agua mineral,,223
+2026-01-25,Ayacucho,Agua Cachantún Con Gas,2,39,5,👨‍💼Empleado de oficina,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,266
+2026-01-26,Salta,Suco Do Bem Laranja,1,18,4,🧑‍🎓Estudiante,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,190
+2026-01-26,Monagas,Pulp Durazno,2,55,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Jugos y néctares,,171
+2026-01-26,Zulia,Bilz y Pap,1,72,4,🧓Jubilado / Pensionado,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,97
+2026-01-27,Minas Gerais,Speed Unlimited,1,20,5,🛍️Comercio y servicios,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,123
+2026-01-27,Tumbes,Gatorade Mandarina,1,27,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas isotónicas,,151
+2026-01-27,Aragua,Hit Mango,0,27,4,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Jugos y néctares,,244
+2026-01-27,Paraiba,Hit Mango,2,36,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Jugos y néctares,,271
+2026-01-28,Región de La Araucanía,Agua Villavicencio Natural,1,70,5,🧑‍💼Emprendedor / Comerciante,,,Danone Argentina,❄️Frío,Agua mineral,,227
+2026-01-30,Municipalidad Metropolitana de Lima,Agua Cachantún Con Gas,1,35,5,👨‍💼Empleado de oficina,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,205
+2026-01-30,Zulia,Agua Cachantún Con Gas,1,23,5,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,230
+2026-01-30,Buenos Aires,Agua Villavicencio Natural,2,41,5,🧑‍🏫Docente / Profesor,,,Danone Argentina,❄️Frío,Agua mineral,,254
+2026-01-31,Corrientes,Coca-Cola Sin Azúcar,1,48,4,🧓Jubilado / Pensionado,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,147
+2026-02-01,Minas Gerais,Vive 100% Energía,1,19,4,👨‍💼Empleado de oficina,,,Quala S.A.,❄️Frío,Bebidas energéticas,,111
+2026-02-02,Aragua,Jugo Del Valle Naranja,1,38,4,🧑‍⚕️Personal de salud,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,207
+2026-02-02,Santa Catarina,Sporade Tropical,2,24,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,127
+2026-02-03,San Luis,Agua Bonafont / Levité,2,47,4,👨‍💼Empleado de oficina,,,Danone,❄️Frío,Agua mineral,,191
+2026-02-04,Antioquia,Café Juan Valdez Colina,2,60,5,🧑‍⚕️Personal de salud,,,Procafecol (Juan Valdez),🔥Caliente,Café,,202
+2026-02-04,Goias,Jugo Del Valle Naranja,2,55,5,💻Ingeniero / Especialista TI,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,145
+2026-02-06,Distrito Federal,Hit Mango,1,23,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,173
+2026-02-07,Región Metropolitana de Santiago,Sporade Tropical,1,17,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,171
+2026-02-07,Rio Grande do Norte,Néctar Watt's Durazno,1,21,5,👨‍💼Empleado de oficina,,,Watt's S.A.,❄️Frío,Jugos y néctares,,165
+2026-02-07,Bolívar,Pony Malta,2,25,5,🏛️Funcionario público,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,324
+2026-02-08,Zulia,Suco Do Bem Laranja,1,50,5,🛍️Comercio y servicios,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,279
+2026-02-09,Mérida,Maltín Polar,1,28,4,👨‍💼Empleado de oficina,,,Empresas Polar,❄️Frío,Bebidas de malta,,197
+2026-02-10,Miranda,Agua Cielo,2,39,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Agua mineral,,183
+2026-02-11,Sao Paulo,Volt Energy Drink,2,27,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas energéticas,,254
+2026-02-13,Rio Grande do Sul,Nescafé Tradición,1,39,5,🧑‍💼Emprendedor / Comerciante,,,Nestlé,🔥Caliente,Café,,79
+2026-02-14,Minas Gerais,Big Cola,2,35,5,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,219
+2026-02-15,Ceara,Maltín Polar,2,48,4,🧑‍🎓Estudiante,,,Empresas Polar,❄️Frío,Bebidas de malta,,248
+2026-02-15,Región del Bío-Bío,Starbucks Frappuccino Vainilla,0,28,5,🧓Jubilado / Pensionado,,,PepsiCo,❄️Frío,Café,,79
+2026-02-15,Loreto,Guaraná Antarctica,2,22,5,🧑‍🎓Estudiante,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,196
+2026-02-15,Región de La Araucanía,Volt Energy Drink,1,23,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas energéticas,,238
+2026-02-16,Sao Paulo,Paso de los Toros Pomelo,2,35,5,🧑‍⚕️Personal de salud,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,104
+2026-02-16,Táchira,Sporade Tropical,1,22,4,🛍️Comercio y servicios,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,135
+2026-02-20,Parana,Speed Unlimited,1,23,5,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,92
+2026-02-20,Sao Paulo,Inca Kola Original,1,23,5,🧑‍🎓Estudiante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,201
+2026-02-22,Rio de Janeiro,Bilz y Pap,1,40,5,🧑‍⚕️Personal de salud,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,219
+2026-02-23,Santa Catarina,Sporade Tropical,2,38,4,🧑‍🍳Ama de casa,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,145
+2026-02-25,Tucumán,Coca-Cola Original,1,30,4,💻Ingeniero / Especialista TI,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,333
+2026-02-25,Ceara,Agua Cielo,1,28,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Agua mineral,,200
+2026-02-26,Valle del Cauca,Gatorade Mandarina,1,18,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas isotónicas,,106
+2026-02-26,Miranda,Bilz y Pap,2,38,4,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,180
+2026-02-27,Lima,Café Juan Valdez Colina,1,39,5,👨‍💼Empleado de oficina,,,Procafecol (Juan Valdez),🔥Caliente,Café,,97
+2026-02-28,Bolívar,Sporade Tropical,2,22,3,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,240
+2026-03-03,Amazonas,Monster Energy Green,2,25,5,💻Ingeniero / Especialista TI,,,Monster Beverage,❄️Frío,Bebidas energéticas,,207
+2026-03-03,Sao Paulo,Red Bull Energy Drink,1,33,5,👨‍💼Empleado de oficina,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,226
+2026-03-03,Espirito Santo,Agua San Luis Sin Gas,1,49,5,🧑‍⚕️Personal de salud,,,Arca Continental Lindley,❄️Frío,Agua mineral,,251
+2026-03-04,Región de Los Ríos,Paso de los Toros Pomelo,1,19,5,🧑‍🎓Estudiante,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,285
+2026-03-04,Región de Atacama,Yerba Mate Playadito,1,28,5,👨‍💼Empleado de oficina,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,169
+2026-03-06,Córdoba,Mate Leão Limón Helado,1,55,5,🧓Jubilado / Pensionado,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,137
+2026-03-06,Zulia,Malzbier Brahma Sin Alcohol,2,52,4,🧑‍💼Emprendedor / Comerciante,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,127
+2026-03-07,Rio Grande do Sul,Colombiana La Nuestra,1,23,5,🛍️Comercio y servicios,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,221
+2026-03-08,Norte de Santander,Suco Do Bem Laranja,1,69,4,🧑‍🍳Ama de casa,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,207
+2026-03-08,Quindío,Vive 100% Energía,2,24,5,💻Ingeniero / Especialista TI,,,Quala S.A.,❄️Frío,Bebidas energéticas,,109
+2026-03-10,Minas Gerais,Agua Minalba Natural,2,20,4,🧑‍🎓Estudiante,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,215
+2026-03-11,Goias,Pulp Durazno,1,25,4,🛍️Comercio y servicios,,,Grupo AJE,❄️Frío,Jugos y néctares,,91
+2026-03-12,Municipalidad Metropolitana de Lima,Gatorade Mandarina,0,29,5,🏛️Funcionario público,,,PepsiCo,❄️Frío,Bebidas isotónicas,,179
+2026-03-12,Parana,Suco Do Bem Laranja,1,25,4,🧑‍🎓Estudiante,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,144
+2026-03-14,Distrito Capital,Néctar Watt's Durazno,1,23,5,🛍️Comercio y servicios,,,Watt's S.A.,❄️Frío,Jugos y néctares,,127
+2026-03-17,Maranhao,Gatorade Mandarina,2,29,5,🛍️Comercio y servicios,,,PepsiCo,❄️Frío,Bebidas isotónicas,,188
+2026-03-17,Meta,Agua Cielo,2,15,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Agua mineral,,241
+2026-03-17,Región del Maule,Guaraná Antarctica,2,27,4,👨‍💼Empleado de oficina,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,310
+2026-03-18,Antioquia,Coca-Cola Original,2,23,5,💻Ingeniero / Especialista TI,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,430
+2026-03-19,Córdoba,Monster Energy Green,2,28,4,🧑‍🎓Estudiante,,,Monster Beverage,❄️Frío,Bebidas energéticas,,135
+2026-03-19,Sao Paulo,Manzana Postobón,2,20,5,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,187
+2026-03-21,Anzoátegui,Guaraná Antarctica,0,14,4,🧑‍🎓Estudiante,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,218
+2026-03-24,Buenos Aires,Inca Kola Original,2,35,5,🧓Jubilado / Pensionado,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,218
+2026-03-24,Barinas,Mate Leão Limón Helado,2,65,4,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,233
+2026-03-24,Quindío,Monster Energy Green,2,22,5,👨‍💼Empleado de oficina,,,Monster Beverage,❄️Frío,Bebidas energéticas,,304
+2026-03-25,Buenos Aires,Agua Bonafont / Levité,1,25,4,🧑‍💼Emprendedor / Comerciante,,,Danone,❄️Frío,Agua mineral,,275
+2026-03-25,Bahia,Agua Cachantún Con Gas,2,40,5,🧑‍🏫Docente / Profesor,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,274
+2026-03-26,Santa Catarina,Mr. Tea Limón,2,27,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Té y yerba mate,,87
+2026-03-27,Buenos Aires,Néctar Watt's Durazno,1,23,5,🛍️Comercio y servicios,,,Watt's S.A.,❄️Frío,Jugos y néctares,,277
+2026-03-27,Pernambuco,Big Cola,1,19,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,197
+2026-03-27,Rio de Janeiro,Coca-Cola Original,1,25,4,🧑‍⚕️Personal de salud,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,170
+2026-03-27,Bahia,Malzbier Brahma Sin Alcohol,1,44,4,👨‍💼Empleado de oficina,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,87
+2026-03-27,Ceara,Speed Unlimited,1,15,5,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,260
+2026-03-28,Distrito Capital de Bogotá,Bilz y Pap,1,32,4,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,112
+2026-03-28,Santander,Mate Leão Limón Helado,2,35,5,🧓Jubilado / Pensionado,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,98
+2026-03-31,Entre Ríos,Volt Energy Drink,2,41,5,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas energéticas,,262
+2026-04-02,Para,Agua Cristal Sin Gas,1,33,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,152
+2026-04-03,Atlántico,Agua Minalba Natural,2,25,3,👨‍💼Empleado de oficina,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,170
+2026-04-04,Mato Grosso,Starbucks Frappuccino Vainilla,0,29,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Café,,115
+2026-04-04,San Martín,Jugo Cepita Del Valle Manzana,2,49,4,🏛️Funcionario público,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,115
+2026-04-06,Distrito Capital de Bogotá,Big Cola,1,16,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,152
+2026-04-07,Ciudad Autónoma de Buenos Aires,7UP Lima-Limón,1,55,4,🧑‍🏫Docente / Profesor,,,PepsiCo,❄️Frío,Bebidas gaseosas,,137
+2026-04-07,Valle del Cauca,Volt Energy Drink,1,26,4,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas energéticas,,240
+2026-04-08,Sao Paulo,Mate Leão Limón Helado,2,40,4,🧑‍🎓Estudiante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,138
+2026-04-10,Ciudad Autónoma de Buenos Aires,Starbucks Frappuccino Vainilla,1,30,4,💻Ingeniero / Especialista TI,,,PepsiCo,❄️Frío,Café,,74
+2026-04-10,Distrito Capital de Bogotá,Jugo Del Valle Naranja,1,43,4,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,156
+2026-04-11,Atlántico,Volt Energy Drink,1,25,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas energéticas,,243
+2026-04-12,Piura,Red Bull Energy Drink,2,43,5,🧑‍⚕️Personal de salud,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,139
+2026-04-13,Parana,Agua Cielo,1,21,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Agua mineral,,154
+2026-04-14,Sao Paulo,Pulp Durazno,1,27,4,🧑‍🍳Ama de casa,,,Grupo AJE,❄️Frío,Jugos y néctares,,72
+2026-04-14,Parana,Sporade Tropical,2,17,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,84
+2026-04-15,Región Metropolitana de Santiago,Starbucks Frappuccino Vainilla,1,35,4,🧑‍🏫Docente / Profesor,,,PepsiCo,❄️Frío,Café,,99
+2026-04-15,Goias,Volt Energy Drink,1,16,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas energéticas,,240
+2026-04-16,Buenos Aires,Monster Energy Green,1,37,4,🧑‍💼Emprendedor / Comerciante,,,Monster Beverage,❄️Frío,Bebidas energéticas,,119
+2026-04-16,Mato Grosso,Guaraná Antarctica,1,18,5,🧑‍🎓Estudiante,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,154
+2026-04-18,Parana,Hit Mango,2,52,4,🧓Jubilado / Pensionado,,,Postobón S.A.,❄️Frío,Jugos y néctares,,110
+2026-04-18,Minas Gerais,Pepsi Black,1,26,3,🧑‍🍳Ama de casa,,,PepsiCo,❄️Frío,Bebidas gaseosas,,220
+2026-04-18,Trujillo,Sporade Tropical,2,26,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,93
+2026-04-19,Región de Valparaíso,Speed Unlimited,1,22,3,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,141
+2026-04-19,Mato Grosso,Red Bull Energy Drink,1,27,4,🧑‍⚕️Personal de salud,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,107
+2026-04-19,Ceara,Néctar Watt's Durazno,1,28,4,🧑‍🎓Estudiante,,,Watt's S.A.,❄️Frío,Jugos y néctares,,116
+2026-04-20,Santander,Speed Unlimited,2,18,5,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,146
+2026-04-20,Loreto,Jugo Cepita Del Valle Manzana,1,53,5,🧑‍🎓Estudiante,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,136
+2026-04-22,Piaui,Agua Cielo,1,21,4,🛍️Comercio y servicios,,,Grupo AJE,❄️Frío,Agua mineral,,185
+2026-04-22,Huánuco,Pepsi Black,1,73,5,🧓Jubilado / Pensionado,,,PepsiCo,❄️Frío,Bebidas gaseosas,,153
+2026-04-23,Ceara,Pulp Durazno,2,57,4,🧑‍🏫Docente / Profesor,,,Grupo AJE,❄️Frío,Jugos y néctares,,61
+2026-04-24,Ciudad Autónoma de Buenos Aires,Manzana Postobón,2,57,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,229
+2026-04-24,Parana,Coca-Cola Sin Azúcar,2,32,4,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,220
+2026-04-25,La Guaira,Yerba Mate Playadito,2,54,5,🛍️Comercio y servicios,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,192
+2026-04-25,Sao Paulo,Malzbier Brahma Sin Alcohol,2,40,4,💻Ingeniero / Especialista TI,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,81
+2026-04-26,Barinas,Paso de los Toros Pomelo,1,15,4,🧑‍🎓Estudiante,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,180
+2026-04-27,Lambayeque,Malzbier Brahma Sin Alcohol,2,45,5,🛍️Comercio y servicios,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,100
+2026-04-27,Distrito Capital de Bogotá,Frescolita,2,25,5,🧑‍🍳Ama de casa,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,142
+2026-04-28,Sao Paulo,Inca Kola Original,1,23,5,🧑‍🎓Estudiante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,174
+2026-04-29,Corrientes,Colombiana La Nuestra,2,52,4,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,155
+2026-04-29,Antioquia,Manzana Postobón,2,26,4,🧑‍⚕️Personal de salud,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,95
+2026-04-30,Rio Grande do Sul,Frescolita,2,31,5,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,122
+2026-05-01,Norte de Santander,Mr. Tea Limón,2,53,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Té y yerba mate,,124
+2026-05-02,Región Metropolitana de Santiago,Bilz y Pap,2,33,5,🧑‍🎓Estudiante,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,172
+2026-05-02,Rio de Janeiro,Agua Minalba Natural,2,49,4,🧑‍💼Emprendedor / Comerciante,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,128
+2026-05-03,La Rioja,Pepsi Black,1,27,5,💻Ingeniero / Especialista TI,,,PepsiCo,❄️Frío,Bebidas gaseosas,,228
+2026-05-03,Rio Grande do Norte,Pony Malta,1,58,5,🧑‍💼Emprendedor / Comerciante,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,175
+2026-05-04,Minas Gerais,Jugo Del Valle Naranja,2,17,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,168
+2026-05-05,Sao Paulo,Agua Cristal Sin Gas,1,57,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,179
+2026-05-05,Parana,Powerade Frutas Tropicales,2,16,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,219
+2026-05-06,Pernambuco,Agua Minalba Natural,2,26,5,🧑‍🎓Estudiante,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,117
+2026-05-06,Bahia,Sporade Tropical,2,21,3,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,84
+2026-05-09,Amazonas,Bilz y Pap,2,29,5,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,70
+2026-05-10,Córdoba,Agua San Luis Sin Gas,1,23,4,🧑‍🎓Estudiante,,,Arca Continental Lindley,❄️Frío,Agua mineral,,70
+2026-05-11,Valle del Cauca,Mr. Tea Limón,2,32,4,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Té y yerba mate,,132
+2026-05-11,Carabobo,7UP Lima-Limón,2,49,4,🧑‍🏫Docente / Profesor,,,PepsiCo,❄️Frío,Bebidas gaseosas,,127
+2026-05-12,Rio de Janeiro,Agua Bonafont / Levité,2,18,5,🧑‍🎓Estudiante,,,Danone,❄️Frío,Agua mineral,,174
+2026-05-13,Rio de Janeiro,Agua Cielo,2,65,4,🧓Jubilado / Pensionado,,,Grupo AJE,❄️Frío,Agua mineral,,174
+2026-05-14,Sao Paulo,Suco Do Bem Laranja,2,38,5,🧑‍⚕️Personal de salud,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,182
+2026-05-14,Rio Grande do Sul,Agua Bonafont / Levité,1,26,4,🧑‍⚕️Personal de salud,,,Danone,❄️Frío,Agua mineral,,141
+2026-05-14,Minas Gerais,Pulp Durazno,2,51,4,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Jugos y néctares,,111
+2026-05-15,Lima,Suco Do Bem Laranja,2,26,5,💻Ingeniero / Especialista TI,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,145
+2026-05-19,Distrito Capital,Agua Cristal Sin Gas,2,33,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Agua mineral,,86
+2026-05-20,Municipalidad Metropolitana de Lima,Agua Bonafont / Levité,1,59,4,💻Ingeniero / Especialista TI,,,Danone,❄️Frío,Agua mineral,,187
+2026-05-20,Maranhao,Hit Mango,2,14,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,238
+2026-05-21,Valle del Cauca,Volt Energy Drink,2,36,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas energéticas,,202
+2026-05-21,Mendoza,Café Pilão Tradicional,1,37,5,🧑‍🎓Estudiante,,,JDE Peet's,🔥Caliente,Café,,108
+2026-05-24,Distrito Capital,Agua Cielo,2,20,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Agua mineral,,216
+2026-05-25,Santa Fe,Hit Mango,2,36,4,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Jugos y néctares,,114
+2026-05-26,Minas Gerais,Jugo Cepita Del Valle Manzana,2,54,5,🧑‍🎓Estudiante,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,96
+2026-05-26,Minas Gerais,Frescolita,2,49,4,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,108
+2026-05-28,Lima,Mate Leão Limón Helado,1,48,5,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,94
+2026-05-30,Distrito Capital de Bogotá,Agua Cristal Sin Gas,2,35,4,🛍️Comercio y servicios,,,Postobón S.A.,❄️Frío,Agua mineral,,151
+2026-05-30,Ciudad Autónoma de Buenos Aires,Red Bull Energy Drink,0,16,5,🧑‍🎓Estudiante,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,223
+2026-06-01,Bahia,Pulp Durazno,2,30,5,🏛️Funcionario público,,,Grupo AJE,❄️Frío,Jugos y néctares,,153
+2026-06-01,Buenos Aires,Guaraná Antarctica,2,27,5,👨‍💼Empleado de oficina,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,153
+2026-06-02,Buenos Aires,Big Cola,1,24,4,🏛️Funcionario público,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,81
+2026-06-03,Antioquia,Manzana Postobón,2,35,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,179
+2026-06-04,Goias,Guaraná Antarctica,2,32,5,🧑‍🍳Ama de casa,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,125
+2026-06-04,Sao Paulo,Starbucks Frappuccino Vainilla,2,65,4,🧓Jubilado / Pensionado,,,PepsiCo,❄️Frío,Café,,126
+2026-06-05,Pernambuco,Agua Cristal Sin Gas,2,14,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,108
+2026-06-05,Región Metropolitana de Santiago,7UP Lima-Limón,2,28,5,🧑‍⚕️Personal de salud,,,PepsiCo,❄️Frío,Bebidas gaseosas,,119
+2026-06-05,Mato Grosso do Sul,Lipton Ice Tea Durazno,2,51,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Té y yerba mate,,109
+2026-06-05,Rio Grande do Sul,Néctar Watt's Durazno,1,67,5,🧓Jubilado / Pensionado,,,Watt's S.A.,❄️Frío,Jugos y néctares,,131
+2026-06-05,Minas Gerais,Big Cola,1,46,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,173
+2026-06-06,Región Metropolitana de Santiago,Mr. Tea Limón,2,52,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Té y yerba mate,,81
+2026-06-07,Río Negro,Guaraná Antarctica,1,55,4,🧑‍💼Emprendedor / Comerciante,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,95
+2026-06-09,Región de Valparaíso,Jugo Cepita Del Valle Manzana,1,29,5,👨‍💼Empleado de oficina,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,94
+2026-06-10,Goias,Café Juan Valdez Colina,2,49,5,🧑‍💼Emprendedor / Comerciante,,,Procafecol (Juan Valdez),🔥Caliente,Café,,126
+2026-06-10,Buenos Aires,Big Cola,2,27,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,74
+2026-06-10,Huila,Powerade Frutas Tropicales,1,32,5,🛍️Comercio y servicios,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,90
+2026-06-11,Bolívar,Paso de los Toros Pomelo,1,38,4,🧑‍⚕️Personal de salud,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,164
+2026-06-11,Lima,Manzana Postobón,1,49,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,173
+2026-06-12,Córdoba,Gatorade Mandarina,2,21,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas isotónicas,,84
+2026-06-13,Municipalidad Metropolitana de Lima,Hit Mango,1,28,4,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Jugos y néctares,,193
+2026-06-13,Sao Paulo,Agua San Luis Sin Gas,1,55,5,👨‍💼Empleado de oficina,,,Arca Continental Lindley,❄️Frío,Agua mineral,,160
+2026-06-14,Aragua,Pony Malta,1,29,4,👨‍💼Empleado de oficina,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,109
+2026-06-15,Municipalidad Metropolitana de Lima,Big Cola,2,66,4,🧓Jubilado / Pensionado,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,96
+2026-06-15,Parana,Powerade Frutas Tropicales,1,26,5,🧑‍⚕️Personal de salud,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,163
+2026-06-15,Anzoátegui,7UP Lima-Limón,2,20,5,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Bebidas gaseosas,,134
+2026-06-16,Santa Fe,Mr. Tea Limón,2,68,4,🧓Jubilado / Pensionado,,,Postobón S.A.,❄️Frío,Té y yerba mate,,162
+2026-06-16,Parana,Red Bull Energy Drink,2,27,5,🧑‍⚕️Personal de salud,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,123
+2026-06-17,Apure,Guaraná Antarctica,1,43,5,🧑‍⚕️Personal de salud,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,106
+2026-06-17,Tolima,Agua Cielo,1,48,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Agua mineral,,204
+2026-06-17,Antioquia,Agua Bonafont / Levité,1,41,4,🧑‍💼Emprendedor / Comerciante,,,Danone,❄️Frío,Agua mineral,,129
+2026-06-19,Bahia,Guaraná Antarctica,1,57,5,🧑‍💼Emprendedor / Comerciante,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,207
+2026-06-19,Región de La Araucanía,Hit Mango,1,36,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,159
+2026-06-19,Neuquén,Big Cola,1,57,4,🧑‍⚕️Personal de salud,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,158
+2026-06-19,Rondonia,Powerade Frutas Tropicales,1,17,4,🧑‍🎓Estudiante,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,158
+2026-06-19,Nueva Esparta,Hit Mango,2,47,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,82
+2026-06-23,Región de Valparaíso,Guaraná Antarctica,1,52,5,💻Ingeniero / Especialista TI,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,210
+2026-06-23,Para,7UP Lima-Limón,2,20,5,🛍️Comercio y servicios,,,PepsiCo,❄️Frío,Bebidas gaseosas,,141
+2026-06-25,Cundinamarca,Agua Villavicencio Natural,1,49,5,👨‍💼Empleado de oficina,,,Danone Argentina,❄️Frío,Agua mineral,,75
+2026-06-26,Maranhao,Inca Kola Original,1,25,5,🛍️Comercio y servicios,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,146
+2026-06-27,Ceara,Big Cola,1,35,3,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,106
+2026-06-27,Minas Gerais,Jugo Cepita Del Valle Manzana,2,52,4,👨‍💼Empleado de oficina,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,57
+2026-06-28,Bahia,7UP Lima-Limón,1,69,4,🧑‍💼Emprendedor / Comerciante,,,PepsiCo,❄️Frío,Bebidas gaseosas,,162
+2026-06-30,Ciudad Autónoma de Buenos Aires,Pepsi Black,1,47,4,💻Ingeniero / Especialista TI,,,PepsiCo,❄️Frío,Bebidas gaseosas,,126
+2026-07-01,Rio Grande do Sul,Big Cola,1,28,4,🛍️Comercio y servicios,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,102
+2026-07-01,La Libertad,Big Cola,1,25,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,134
+2026-07-02,Rio Grande do Sul,Agua Cristal Sin Gas,1,19,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,172
+2026-07-02,Minas Gerais,Maltín Polar,2,41,5,🧑‍🎓Estudiante,,,Empresas Polar,❄️Frío,Bebidas de malta,,175
+2026-07-02,Sao Paulo,Pepsi Black,1,39,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Bebidas gaseosas,,99
+2026-07-02,Magdalena,Guaraná Antarctica,1,58,4,👨‍💼Empleado de oficina,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,171
+2026-07-04,Cauca,Red Bull Energy Drink,2,49,4,🛍️Comercio y servicios,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,82
+2026-07-05,Zulia,Mate Leão Limón Helado,1,54,5,🛍️Comercio y servicios,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,76
+2026-07-06,Maranhao,Jugo Cepita Del Valle Manzana,1,36,5,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,126
+2026-07-06,Rio Grande do Sul,Monster Energy Green,1,18,5,🧑‍🎓Estudiante,,,Monster Beverage,❄️Frío,Bebidas energéticas,,82
+2026-07-06,Sao Paulo,Starbucks Frappuccino Vainilla,1,40,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Café,,51
+2026-07-06,Rio de Janeiro,Manzana Postobón,2,19,5,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,78
+2026-07-06,Municipalidad Metropolitana de Lima,Manzana Postobón,2,38,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,149
+2026-07-06,Caldas,Agua Minalba Natural,1,15,5,🧑‍🎓Estudiante,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,111
+2026-07-07,Tocantins,Jugo Del Valle Naranja,1,41,5,🛍️Comercio y servicios,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,211
+2026-07-07,Parana,Coca-Cola Sin Azúcar,2,24,4,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,87
+2026-07-08,Magdalena,Sporade Tropical,2,15,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,180
+2026-07-08,Para,Jugo Del Valle Naranja,1,32,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA,❄️Frío,Jugos y néctares,,202
+2026-07-08,Región de Arica y Parinacota,Jugo Cepita Del Valle Manzana,2,21,4,🧑‍🎓Estudiante,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,115
+2026-07-09,Distrito Capital de Bogotá,Paso de los Toros Pomelo,1,14,4,🧑‍🎓Estudiante,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,122
+2026-07-11,Bolívar,Pulp Durazno,1,17,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Jugos y néctares,,70
+2026-07-11,Pernambuco,Coca-Cola Original,1,39,4,🧑‍🏫Docente / Profesor,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,224
+2026-07-12,Región de Valparaíso,Café Juan Valdez Colina,2,47,5,💻Ingeniero / Especialista TI,,,Procafecol (Juan Valdez),🔥Caliente,Café,,255
+2026-07-14,Misiones,Mate Leão Limón Helado,1,69,4,🧓Jubilado / Pensionado,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,95
+2026-07-15,Rio de Janeiro,Café Pilão Tradicional,1,64,5,🧑‍💼Emprendedor / Comerciante,,,JDE Peet's,🔥Caliente,Café,,87
+2026-07-15,Valle del Cauca,Lipton Ice Tea Durazno,1,46,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Té y yerba mate,,108
+2026-07-16,Lima,Pulp Durazno,1,30,4,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Jugos y néctares,,94
+2026-07-17,Alagoas,Red Bull Energy Drink,2,18,4,🧑‍🎓Estudiante,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,87
+2026-07-18,Anzoátegui,Volt Energy Drink,2,27,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas energéticas,,139
+2026-07-19,Cusco,Agua San Luis Sin Gas,2,38,4,🧓Jubilado / Pensionado,,,Arca Continental Lindley,❄️Frío,Agua mineral,,158
+2026-07-20,Antioquia,Coca-Cola Original,2,28,4,🛍️Comercio y servicios,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,136
+2026-07-21,Ica,Hit Mango,2,22,5,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Jugos y néctares,,109
+2026-07-21,Región de La Araucanía,Inca Kola Original,1,69,5,🧑‍💼Emprendedor / Comerciante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,223
+2026-07-21,Córdoba,Starbucks Frappuccino Vainilla,1,63,5,🧓Jubilado / Pensionado,,,PepsiCo,❄️Frío,Café,,74
+2026-07-23,Salta,Pulp Durazno,2,29,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Jugos y néctares,,168
+2026-07-23,Minas Gerais,Agua Villavicencio Natural,2,20,5,🧑‍🎓Estudiante,,,Danone Argentina,❄️Frío,Agua mineral,,110
+2026-07-27,Dependencias Federales,Pulp Durazno,1,44,4,🏛️Funcionario público,,,Grupo AJE,❄️Frío,Jugos y néctares,,67
+2026-07-28,Bahia,Paso de los Toros Pomelo,2,33,4,🛍️Comercio y servicios,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,90
+2026-07-28,Moquegua,Yerba Mate Taragüi Clásica,1,20,4,🧑‍🎓Estudiante,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,205
+2026-07-30,Región del Libertador Bernardo O'Higgins,Monster Energy Green,2,39,4,🧑‍💼Emprendedor / Comerciante,,,Monster Beverage,❄️Frío,Bebidas energéticas,,183
+2026-07-30,Región de Los Lagos,Mr. Tea Limón,1,43,4,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Té y yerba mate,,50
+2026-07-31,Rio Grande do Sul,Sporade Tropical,1,31,5,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,171
+2026-08-01,Rio Grande do Sul,Volt Energy Drink,2,22,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas energéticas,,186
+2026-08-02,Zulia,Vive 100% Energía,1,28,5,🧑‍⚕️Personal de salud,,,Quala S.A.,❄️Frío,Bebidas energéticas,,90
+2026-08-02,Para,Pepsi Black,1,38,4,🛍️Comercio y servicios,,,PepsiCo,❄️Frío,Bebidas gaseosas,,209
+2026-08-02,Lima,Agua Villavicencio Natural,2,32,5,🛍️Comercio y servicios,,,Danone Argentina,❄️Frío,Agua mineral,,91
+2026-08-02,Amazonas,Agua Cristal Sin Gas,1,48,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,133
+2026-08-03,Amazonas,7UP Lima-Limón,1,36,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas gaseosas,,132
+2026-08-03,Sao Paulo,Manzana Postobón,2,45,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,240
+2026-08-03,Valle del Cauca,Café Juan Valdez Colina,2,42,5,🧑‍🎓Estudiante,,,Procafecol (Juan Valdez),🔥Caliente,Café,,137
+2026-08-04,Minas Gerais,Frescolita,2,40,5,🏛️Funcionario público,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,159
+2026-08-08,Valle del Cauca,Monster Energy Green,1,24,4,🧑‍⚕️Personal de salud,,,Monster Beverage,❄️Frío,Bebidas energéticas,,97
+2026-08-09,Misiones,Volt Energy Drink,2,23,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas energéticas,,213
+2026-08-09,Parana,Coca-Cola Original,2,69,4,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,247
+2026-08-10,Arequipa,Néctar Watt's Durazno,1,37,4,🧑‍⚕️Personal de salud,,,Watt's S.A.,❄️Frío,Jugos y néctares,,201
+2026-08-11,Mato Grosso do Sul,Pony Malta,1,31,4,👨‍💼Empleado de oficina,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,117
+2026-08-12,Junín,Agua Cielo,2,20,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Agua mineral,,126
+2026-08-12,Rondonia,Mr. Tea Limón,2,53,4,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Té y yerba mate,,126
+2026-08-13,Parana,Volt Energy Drink,2,23,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas energéticas,,168
+2026-08-15,Zulia,Yerba Mate Playadito,1,51,5,🧑‍🎓Estudiante,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,240
+2026-08-15,Rio de Janeiro,Paso de los Toros Pomelo,2,24,5,🧑‍🎓Estudiante,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,205
+2026-08-16,La Libertad,Volt Energy Drink,2,39,4,🏛️Funcionario público,,,Grupo AJE,❄️Frío,Bebidas energéticas,,188
+2026-08-17,Zulia,Sporade Tropical,2,35,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,92
+2026-08-17,Atlántico,Frescolita,1,45,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,176
+2026-08-17,Región Metropolitana de Santiago,Mate Leão Limón Helado,1,24,4,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,168
+2026-08-19,Distrito Capital,Bilz y Pap,1,28,5,🏛️Funcionario público,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,63
+2026-08-19,Mérida,Café Juan Valdez Colina,2,34,3,👨‍💼Empleado de oficina,,,Procafecol (Juan Valdez),🔥Caliente,Café,,192
+2026-08-20,Ciudad Autónoma de Buenos Aires,Café Juan Valdez Colina,2,26,5,👨‍💼Empleado de oficina,,,Procafecol (Juan Valdez),🔥Caliente,Café,,166
+2026-08-21,Valle del Cauca,Volt Energy Drink,2,28,4,🛍️Comercio y servicios,,,Grupo AJE,❄️Frío,Bebidas energéticas,,194
+2026-08-23,Región del Maule,Inca Kola Original,1,32,5,🧑‍🎓Estudiante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,244
+2026-08-24,Putumayo,Speed Unlimited,2,44,5,🏛️Funcionario público,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,166
+2026-08-26,Sao Paulo,Colombiana La Nuestra,2,22,5,🛍️Comercio y servicios,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,211
+2026-08-27,Distrito Federal,Starbucks Frappuccino Vainilla,1,28,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Café,,102
+2026-08-27,Barinas,Hit Mango,2,25,5,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Jugos y néctares,,177
+2026-08-28,Municipalidad Metropolitana de Lima,Bilz y Pap,1,67,5,🧓Jubilado / Pensionado,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,171
+2026-08-28,Región del Bío-Bío,Yerba Mate Taragüi Clásica,2,25,4,🧑‍⚕️Personal de salud,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,195
+2026-08-28,Arequipa,Frescolita,2,49,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,186
+2026-09-02,Cundinamarca,Agua San Luis Sin Gas,2,71,4,🧓Jubilado / Pensionado,,,Arca Continental Lindley,❄️Frío,Agua mineral,,121
+2026-09-02,Ancash,Powerade Frutas Tropicales,2,23,4,🧑‍🎓Estudiante,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,125
+2026-09-03,Minas Gerais,Vive 100% Energía,1,26,4,🧑‍💼Emprendedor / Comerciante,,,Quala S.A.,❄️Frío,Bebidas energéticas,,151
+2026-09-04,Nariño,Agua Minalba Natural,2,39,4,💻Ingeniero / Especialista TI,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,94
+2026-09-04,Pernambuco,Mate Leão Limón Helado,2,42,4,🧑‍🎓Estudiante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,192
+2026-09-04,Córdoba,Red Bull Energy Drink,1,17,5,🧑‍🎓Estudiante,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,220
+2026-09-05,Rio de Janeiro,Mr. Tea Limón,1,30,5,🧑‍⚕️Personal de salud,,,Postobón S.A.,❄️Frío,Té y yerba mate,,139
+2026-09-06,Minas Gerais,Red Bull Energy Drink,2,23,5,👨‍💼Empleado de oficina,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,128
+2026-09-06,Goias,Agua Minalba Natural,2,43,5,🏛️Funcionario público,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,87
+2026-09-08,Bahia,Lipton Ice Tea Durazno,1,25,4,💻Ingeniero / Especialista TI,,,PepsiCo,❄️Frío,Té y yerba mate,,162
+2026-09-08,Santa Fe,Vive 100% Energía,1,29,5,🧑‍⚕️Personal de salud,,,Quala S.A.,❄️Frío,Bebidas energéticas,,130
+2026-09-09,Sao Paulo,Colombiana La Nuestra,1,61,4,🏛️Funcionario público,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,78
+2026-09-11,Córdoba,Agua Bonafont / Levité,2,14,5,🧑‍🎓Estudiante,,,Danone,❄️Frío,Agua mineral,,80
+2026-09-12,Rio de Janeiro,Agua Bonafont / Levité,1,40,5,👨‍💼Empleado de oficina,,,Danone,❄️Frío,Agua mineral,,135
+2026-09-12,Lara,Agua San Luis Sin Gas,1,34,5,🏛️Funcionario público,,,Arca Continental Lindley,❄️Frío,Agua mineral,,211
+2026-09-13,Región Metropolitana de Santiago,Sporade Tropical,2,22,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,117
+2026-09-13,Distrito Capital,Starbucks Frappuccino Vainilla,1,26,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Café,,112
+2026-09-15,Córdoba,Yerba Mate Playadito,2,18,5,🧑‍🎓Estudiante,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,90
+2026-09-15,Región Metropolitana de Santiago,Yerba Mate Taragüi Clásica,1,29,5,👨‍💼Empleado de oficina,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,146
+2026-09-17,Córdoba,Hit Mango,2,35,5,🧑‍⚕️Personal de salud,,,Postobón S.A.,❄️Frío,Jugos y néctares,,117
+2026-09-17,Paraiba,Maltín Polar,1,61,5,🧓Jubilado / Pensionado,,,Empresas Polar,❄️Frío,Bebidas de malta,,129
+2026-09-17,Rio Grande do Sul,Agua Cielo,0,73,5,🧑‍🍳Ama de casa,,,Grupo AJE,❄️Frío,Agua mineral,,133
+2026-09-18,Mato Grosso do Sul,Frescolita,1,34,4,🧑‍💼Emprendedor / Comerciante,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,78
+2026-09-19,La Guajira,Agua Cachantún Con Gas,2,45,5,💻Ingeniero / Especialista TI,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,201
+2026-09-20,Distrito Capital de Bogotá,Mate Leão Limón Helado,2,35,4,🧑‍🎓Estudiante,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,84
+2026-09-22,Pernambuco,Powerade Frutas Tropicales,2,36,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA,❄️Frío,Bebidas isotónicas,,124
+2026-09-23,Municipalidad Metropolitana de Lima,Jugo Cepita Del Valle Manzana,1,36,5,🧑‍⚕️Personal de salud,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,134
+2026-09-23,Ceara,Coca-Cola Sin Azúcar,2,34,4,💻Ingeniero / Especialista TI,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,168
+2026-09-23,Río Negro,Pony Malta,1,55,4,🧑‍⚕️Personal de salud,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,165
+2026-09-24,Minas Gerais,Pepsi Black,1,23,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Bebidas gaseosas,,148
+2026-09-24,Tolima,Jugo Cepita Del Valle Manzana,1,23,5,🧑‍🎓Estudiante,,,Coca-Cola Argentina,❄️Frío,Jugos y néctares,,153
+2026-09-25,Valle del Cauca,Agua Villavicencio Natural,2,48,4,👨‍💼Empleado de oficina,,,Danone Argentina,❄️Frío,Agua mineral,,194
+2026-09-27,Neuquén,Yerba Mate Playadito,2,20,5,🧑‍🎓Estudiante,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,140
+2026-09-27,Risaralda,Starbucks Frappuccino Vainilla,2,31,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Café,,135
+2026-09-27,Goias,Frescolita,2,24,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,174
+2026-09-29,Corrientes,Sporade Tropical,2,15,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas isotónicas,,84
+2026-09-29,Sao Paulo,Coca-Cola Original,2,51,5,👨‍💼Empleado de oficina,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,253
+2026-09-29,Rio de Janeiro,Guaraná Antarctica,1,73,5,🧓Jubilado / Pensionado,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,111
+2026-09-30,Puno,Agua San Luis Sin Gas,1,32,5,🛍️Comercio y servicios,,,Arca Continental Lindley,❄️Frío,Agua mineral,,160
+2026-09-30,Región de Valparaíso,Pony Malta,1,16,4,🧑‍🎓Estudiante,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,221
+2026-09-30,Amapa,Gatorade Mandarina,2,16,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas isotónicas,,159
+2026-10-01,Valle del Cauca,Coca-Cola Original,2,33,4,💻Ingeniero / Especialista TI,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,179
+2026-10-01,Parana,Café Juan Valdez Colina,2,47,5,🧑‍⚕️Personal de salud,,,Procafecol (Juan Valdez),🔥Caliente,Café,,157
+2026-10-02,Jujuy,Red Bull Energy Drink,2,39,4,👨‍💼Empleado de oficina,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,170
+2026-10-03,Buenos Aires,Café Juan Valdez Colina,2,36,5,🧑‍🎓Estudiante,,,Procafecol (Juan Valdez),🔥Caliente,Café,,206
+2026-10-03,Huila,Coca-Cola Sin Azúcar,1,21,4,🧑‍🎓Estudiante,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,141
+2026-10-04,Ciudad Autónoma de Buenos Aires,Mate Leão Limón Helado,2,39,5,🛍️Comercio y servicios,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,129
+2026-10-04,Buenos Aires,Café Pilão Tradicional,2,47,5,🧑‍🏫Docente / Profesor,,,JDE Peet's,🔥Caliente,Café,,69
+2026-10-05,Mérida,Yerba Mate Taragüi Clásica,1,29,5,🧑‍💼Emprendedor / Comerciante,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,78
+2026-10-05,Región Metropolitana de Santiago,Bilz y Pap,2,27,4,🧑‍🎓Estudiante,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Bebidas gaseosas,,128
+2026-10-07,Región de Atacama,Néctar Watt's Durazno,2,22,5,🛍️Comercio y servicios,,,Watt's S.A.,❄️Frío,Jugos y néctares,,145
+2026-10-08,Antioquia,Inca Kola Original,1,22,4,🧑‍🎓Estudiante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,163
+2026-10-09,Lara,Pony Malta,1,26,4,🛍️Comercio y servicios,,,Bavaria (AB InBev),❄️Frío,Bebidas de malta,,207
+2026-10-10,Rio de Janeiro,Hit Mango,2,22,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,109
+2026-10-10,Minas Gerais,Agua Minalba Natural,2,24,5,🧑‍🍳Ama de casa,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,219
+2026-10-11,Sao Paulo,Mate Leão Limón Helado,2,56,5,👨‍💼Empleado de oficina,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,186
+2026-10-12,Santa Fe,Vive 100% Energía,2,20,4,👨‍💼Empleado de oficina,,,Quala S.A.,❄️Frío,Bebidas energéticas,,170
+2026-10-14,Tacna,Volt Energy Drink,1,16,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas energéticas,,201
+2026-10-14,Mato Grosso do Sul,Paso de los Toros Pomelo,1,30,4,🛍️Comercio y servicios,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,188
+2026-10-15,Carabobo,Speed Unlimited,1,15,5,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,153
+2026-10-18,Santander,Guaraná Antarctica,1,28,4,🧑‍⚕️Personal de salud,,,Ambev (AB InBev),❄️Frío,Bebidas gaseosas,,264
+2026-10-18,Risaralda,Big Cola,1,37,5,🧑‍🍳Ama de casa,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,84
+2026-10-19,Rio Grande do Norte,Agua San Luis Sin Gas,1,41,4,🛍️Comercio y servicios,,,Arca Continental Lindley,❄️Frío,Agua mineral,,89
+2026-10-21,Lima,Lipton Ice Tea Durazno,2,49,5,🏛️Funcionario público,,,PepsiCo,❄️Frío,Té y yerba mate,,157
+2026-10-21,Córdoba,Café Juan Valdez Colina,1,32,5,🛍️Comercio y servicios,,,Procafecol (Juan Valdez),🔥Caliente,Café,,154
+2026-10-21,Minas Gerais,Agua Cielo,2,53,4,💻Ingeniero / Especialista TI,,,Grupo AJE,❄️Frío,Agua mineral,,85
+2026-10-22,Parana,Paso de los Toros Pomelo,1,30,5,🧑‍💼Emprendedor / Comerciante,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,177
+2026-10-22,Maranhao,Agua Cielo,1,57,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Agua mineral,,159
+2026-10-23,Distrito Capital de Bogotá,Lipton Ice Tea Durazno,2,36,4,🛍️Comercio y servicios,,,PepsiCo,❄️Frío,Té y yerba mate,,155
+2026-10-23,Córdoba,Mr. Tea Limón,2,48,5,🧑‍⚕️Personal de salud,,,Postobón S.A.,❄️Frío,Té y yerba mate,,186
+2026-10-24,Paraiba,Agua Bonafont / Levité,2,14,5,🧑‍🎓Estudiante,,,Danone,❄️Frío,Agua mineral,,151
+2026-10-24,Antioquia,Hit Mango,1,25,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Jugos y néctares,,88
+2026-10-26,Alagoas,Maltín Polar,2,73,5,🧓Jubilado / Pensionado,,,Empresas Polar,❄️Frío,Bebidas de malta,,147
+2026-10-26,Corrientes,Yerba Mate Taragüi Clásica,2,34,5,🧑‍🎓Estudiante,,,Establecimiento Las Marías,🔥Caliente,Té y yerba mate,,192
+2026-10-27,Antioquia,Agua San Luis Sin Gas,2,29,4,🧑‍🎓Estudiante,,,Arca Continental Lindley,❄️Frío,Agua mineral,,167
+2026-10-27,Mato Grosso do Sul,Nescafé Tradición,2,50,4,🧑‍🏫Docente / Profesor,,,Nestlé,🔥Caliente,Café,,180
+2026-10-27,Buenos Aires,Mr. Tea Limón,2,25,5,👨‍💼Empleado de oficina,,,Postobón S.A.,❄️Frío,Té y yerba mate,,103
+2026-10-29,Región del Bío-Bío,Frescolita,1,16,5,🧑‍🎓Estudiante,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,142
+2026-10-30,Chaco,Frescolita,2,28,4,🧑‍🎓Estudiante,,,Coca-Cola FEMSA Venezuela,❄️Frío,Bebidas gaseosas,,82
+2026-10-31,Mato Grosso,Agua Minalba Natural,1,44,5,🧑‍🎓Estudiante,,,Grupo Edson Queiroz (Minalba Brasil),❄️Frío,Agua mineral,,234
+2026-10-31,Ciudad Autónoma de Buenos Aires,Malzbier Brahma Sin Alcohol,2,29,3,🧑‍💼Emprendedor / Comerciante,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,144
+2026-11-01,Apurímac,Nescafé Tradición,1,63,4,🧓Jubilado / Pensionado,,,Nestlé,🔥Caliente,Café,,203
+2026-11-02,Minas Gerais,Suco Do Bem Laranja,2,29,5,👨‍💼Empleado de oficina,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,214
+2026-11-04,Para,Gatorade Mandarina,1,38,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Bebidas isotónicas,,232
+2026-11-04,Río Negro,Yerba Mate Playadito,2,43,5,👨‍💼Empleado de oficina,,,Cooperativa Liebig,🔥Caliente,Té y yerba mate,,145
+2026-11-05,Región Metropolitana de Santiago,Inca Kola Original,2,42,4,💻Ingeniero / Especialista TI,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,201
+2026-11-06,Santander,Agua Bonafont / Levité,2,17,4,🧑‍🎓Estudiante,,,Danone,❄️Frío,Agua mineral,,92
+2026-11-07,Valle del Cauca,Inca Kola Original,0,23,5,🧑‍🎓Estudiante,,,Arca Continental Lindley (Coca-Cola),❄️Frío,Bebidas gaseosas,,230
+2026-11-07,Maranhao,Agua Cachantún Con Gas,1,44,4,👨‍💼Empleado de oficina,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,122
+2026-11-08,Rio de Janeiro,Starbucks Frappuccino Vainilla,2,28,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Café,,140
+2026-11-09,El Callao,Big Cola,1,32,5,🧑‍⚕️Personal de salud,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,211
+2026-11-09,Minas Gerais,Colombiana La Nuestra,2,16,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,210
+2026-11-09,Santander,Agua Villavicencio Natural,2,49,5,🛍️Comercio y servicios,,,Danone Argentina,❄️Frío,Agua mineral,,79
+2026-11-09,Piaui,Coca-Cola Original,2,42,5,🧑‍⚕️Personal de salud,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,264
+2026-11-10,Región del Bío-Bío,Volt Energy Drink,1,31,5,👨‍💼Empleado de oficina,,,Grupo AJE,❄️Frío,Bebidas energéticas,,97
+2026-11-10,Puno,Hit Mango,2,55,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Jugos y néctares,,96
+2026-11-10,Entre Ríos,Vive 100% Energía,1,28,5,🏛️Funcionario público,,,Quala S.A.,❄️Frío,Bebidas energéticas,,240
+2026-11-11,Entre Ríos,Paso de los Toros Pomelo,2,57,5,🛍️Comercio y servicios,,,Cervecería y Maltería Quilmes (AB InBev),❄️Frío,Bebidas gaseosas,,98
+2026-11-12,Distrito Federal,Malzbier Brahma Sin Alcohol,1,24,4,💻Ingeniero / Especialista TI,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,79
+2026-11-14,Córdoba,Manzana Postobón,2,15,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,200
+2026-11-15,Piaui,Lipton Ice Tea Durazno,2,27,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Té y yerba mate,,113
+2026-11-15,Córdoba,Café Pilão Tradicional,1,40,5,👨‍💼Empleado de oficina,,,JDE Peet's,🔥Caliente,Café,,156
+2026-11-15,Antioquia,Agua Cachantún Con Gas,2,49,5,🛍️Comercio y servicios,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,109
+2026-11-15,Sao Paulo,7UP Lima-Limón,1,34,4,👨‍💼Empleado de oficina,,,PepsiCo,❄️Frío,Bebidas gaseosas,,67
+2026-11-15,Ciudad Autónoma de Buenos Aires,Starbucks Frappuccino Vainilla,2,56,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Café,,132
+2026-11-15,Rio Grande do Sul,Speed Unlimited,1,39,4,🧑‍💼Emprendedor / Comerciante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,80
+2026-11-17,Rio de Janeiro,Speed Unlimited,1,18,4,🧑‍🎓Estudiante,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,201
+2026-11-18,Risaralda,Big Cola,2,63,5,🧓Jubilado / Pensionado,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,81
+2026-11-18,Distrito Capital,Agua Villavicencio Natural,2,33,4,🧑‍🎓Estudiante,,,Danone Argentina,❄️Frío,Agua mineral,,115
+2026-11-18,Ciudad Autónoma de Buenos Aires,Agua Villavicencio Natural,2,32,5,👨‍💼Empleado de oficina,,,Danone Argentina,❄️Frío,Agua mineral,,193
+2026-11-18,Región Metropolitana de Santiago,Agua Villavicencio Natural,2,43,4,💻Ingeniero / Especialista TI,,,Danone Argentina,❄️Frío,Agua mineral,,192
+2026-11-18,Para,Colombiana La Nuestra,2,37,5,💻Ingeniero / Especialista TI,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,133
+2026-11-19,Región de Los Ríos,Speed Unlimited,2,21,4,👨‍💼Empleado de oficina,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,80
+2026-11-19,Aragua,Lipton Ice Tea Durazno,1,36,5,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Té y yerba mate,,91
+2026-11-19,Corrientes,Agua Villavicencio Natural,2,20,5,🧑‍🎓Estudiante,,,Danone Argentina,❄️Frío,Agua mineral,,142
+2026-11-20,Región de Los Lagos,Monster Energy Green,2,22,5,👨‍💼Empleado de oficina,,,Monster Beverage,❄️Frío,Bebidas energéticas,,126
+2026-11-21,Tocantins,Big Cola,1,18,5,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,151
+2026-11-22,Catamarca,Mate Leão Limón Helado,2,59,4,🧑‍⚕️Personal de salud,,,Coca-Cola Brasil,❄️Frío,Té y yerba mate,,108
+2026-11-23,Mendoza,Colombiana La Nuestra,2,40,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,206
+2026-11-23,Portuguesa,Starbucks Frappuccino Vainilla,2,25,5,🧓Jubilado / Pensionado,,,PepsiCo,❄️Frío,Café,,91
+2026-11-23,Mato Grosso,Suco Do Bem Laranja,1,27,4,💻Ingeniero / Especialista TI,,,Ambev (AB InBev),❄️Frío,Jugos y néctares,,119
+2026-11-24,Rio de Janeiro,Agua Cristal Sin Gas,2,16,5,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Agua mineral,,146
+2026-11-24,Región Metropolitana de Santiago,Coca-Cola Original,1,20,4,🛍️Comercio y servicios,,,Coca-Cola FEMSA / Andina,❄️Frío,Bebidas gaseosas,,198
+2026-11-25,Antioquia,Starbucks Frappuccino Vainilla,1,21,4,🧑‍🎓Estudiante,,,PepsiCo,❄️Frío,Café,,97
+2026-11-25,Distrito Capital de Bogotá,Speed Unlimited,1,19,5,🛍️Comercio y servicios,,,Rexam / Speed,❄️Frío,Bebidas energéticas,,164
+2026-11-25,Sergipe,Big Cola,1,16,4,🧑‍🎓Estudiante,,,Grupo AJE,❄️Frío,Bebidas gaseosas,,90
+2026-11-27,Minas Gerais,Agua Cachantún Con Gas,2,41,5,💻Ingeniero / Especialista TI,,,CCU (Compañía Cervecerías Unidas),❄️Frío,Agua mineral,,159
+2026-11-28,Rio Grande do Sul,Colombiana La Nuestra,1,31,4,🧑‍🎓Estudiante,,,Postobón S.A.,❄️Frío,Bebidas gaseosas,,173
+2026-11-29,Sao Paulo,Agua Cielo,2,32,4,🧑‍💼Emprendedor / Comerciante,,,Grupo AJE,❄️Frío,Agua mineral,,213
+2026-11-29,Piura,Red Bull Energy Drink,1,38,5,💻Ingeniero / Especialista TI,,,Red Bull GmbH,❄️Frío,Bebidas energéticas,,99
+2026-11-29,Junín,Malzbier Brahma Sin Alcohol,2,20,4,👨‍💼Empleado de oficina,,,Ambev (AB InBev),❄️Frío,Bebidas de malta,,128
